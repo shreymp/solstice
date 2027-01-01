@@ -6,10 +6,6 @@ CloudProbe checks whether a "recovered" reading could have shown the original lo
 
 It is a research prototype built on public recordings. It has not been used at a live site.
 
-## Who made this
-
-The code, analysis, documents and design here were built with **Claude Code, an AI coding agent**, working from a written plan. The protocol's "outside review" was also an AI model, not a person. [docs/AUTHORSHIP.md](docs/AUTHORSHIP.md) lists every tool and what the student team still has to do itself. [docs/BACKGROUND.md](docs/BACKGROUND.md) covers earlier work.
-
 ## Run it
 
 You need Python 3.10 or newer. Nothing to install, no network, no account.
