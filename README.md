@@ -1,122 +1,131 @@
-# CloudProbe
+# Solstice
 
-A solar circuit falls behind its neighbors and an alert opens. A cloud arrives, everyone's output drops, and the circuit suddenly matches its neighbors again. The alert clears. Was the problem fixed, or did the cloud hide it?
+### Finding the clean energy we're losing.
 
-CloudProbe checks whether a "recovered" reading could have shown the original loss at all. If not, it picks a later half hour that could, **before** looking at the circuit again. Then it shows the readings and says what the evidence supports. A person decides what to do.
+![A school roof with four rows of solar panels. Row 3 fades to red and its output drops, while the other three keep producing.](docs/story/hidden-row.gif)
 
-It is a research prototype built on public recordings. It has not been used at a live site.
+It's a sunny day, and the solar panels on the roof are working. Three of the rows are, anyway.
 
-## Run it
+Row 3 has nearly stopped. From the ground, nothing looks wrong. If one of six matching rows goes quiet, the system can still deliver about 83% of its expected power, and a passing cloud is enough to explain away the rest.
 
-You need Python 3.10 or newer. Nothing to install, no network, no account.
+**Solstice finds the row that's falling behind, then works out when to look again to see whether the problem is really gone.**
 
-```bash
-python3 serve.py
-```
+---
 
-Open http://localhost:8765/. Files you load stay in the browser tab.
+## Small losses add up
 
-## Check it
+![A map of the United States made of solar cells, with a dark patch in the middle. Text reads: 2,960,000,000 kWh of clean electricity, if just 1% were lost.](docs/story/one-percent.jpg)
 
-Needs Node 20 or newer. No packages.
+Large solar plants in the United States made [296 billion kilowatt-hours](https://www.eia.gov/todayinenergy/detail.php?id=67367) of electricity in 2025. Lose just one percent of that, and nearly three billion kilowatt-hours have to come from somewhere else.
 
-```bash
-node --test tests/*.test.js
-```
+The one percent is only an example of scale. But the everyday problem behind it is real: someone has to decide which alarms deserve a visit. Close a case too soon, and a fault can go unnoticed for months. Chase every dip, and there's no time left for the real faults.
 
-Recompute an exported record (add your CSV as a second argument if the record came from a file):
+## Then the alarm clears
 
-```bash
-node tools/replay.mjs docs/example-case/record.json
-```
+![A parking canopy in Maryland. As the afternoon passes, a building's shadow slides over one of three solar circuits and its output drops.](docs/story/shadow.gif)
 
-`node tools/example.mjs` writes that example again and shows that changing later readings does not move the retest.
+At a solar parking canopy in Maryland, a building's shadow crosses one circuit late in the day. Its output drops and an alarm goes off.
 
-## v6: spot the defect (experimental)
+Then a cloud passes, or the shadow moves on. The circuit matches its neighbors again and the alarm clears.
 
-One command replays six measured recordings, checks the app against the evaluator, and opens the page:
+Was it fixed? Or did the problem just become impossible to see?
 
-```bash
-npm run demo:v6
-```
+On a chart, **a hidden loss and a finished repair can look exactly the same.** That's the problem Solstice was built around.
 
-One command rebuilds the v6 development benchmark, the reviewer's own files included, in a throwaway copy and compares it with the saved results:
+## The idea: choose the moment, then look
 
-```bash
-npm run bench:v6
-```
+![A chart of one recorded day. The affected circuit's readings are hidden. Solstice picks 3:30 to 4:00 PM, locks it, then reveals that the circuit is still below its neighbors.](docs/story/retest.gif)
 
-The first needs `uv sync`. The second also needs the raw data from "Rebuild the science" and `data/raw/v6/` (sources and checksums in `data/raw/v6/manifest.json`). Results, including the ones that went against us: [docs/V6_1_REPORT.md](docs/V6_1_REPORT.md). [docs/V6_1_MATRIX.md](docs/V6_1_MATRIX.md) lists every audit point, its fix and its test. It also says what is done, what is not, and what an outside audit made us correct on December 27, 2026. Before entering the challenge, read [docs/V6_1_SUBMISSION.md](docs/V6_1_SUBMISSION.md).
+The obvious question is, *"Does this circuit look normal now?"* Solstice asks a different one first: ***"If the problem were still there, would we be able to see it right now?"***
 
-The short version: v6 found all 19 inferred string losses at one California farm with 22 false alarms. A properly built change detector did about as well, and the ordinary 10% alarm was about two hours faster but raised 1,462 false alarms. No trained model runs in the detector or the recovery watch. Nothing here is a blind test, a diagnosis or proof of a repair.
+1. **Hide the readings.** Solstice sets aside the affected circuit's data.
+2. **Lock in a time.** Using the sun's position, estimated brightness and the neighboring circuits, it picks a half hour when a continuing loss should show. The loss has to be visible under four different explanations of what went wrong.
+3. **Look.** If the dip is back, the case stays open. If output is normal when a loss should have shown, that's real evidence of recovery.
 
-The original v6 build and its results are kept unchanged in `archive/v6.0/`, `results/v6/` and `app/data/v6/`. The corrected ones are in `results/v6_1/` and `app/data/v6_1/`.
+Because the time is chosen before anyone sees the answer, the software can't go hunting for a moment that proves it right.
 
-## What is where
+> **What's new here.** Comparing a circuit with its neighbors isn't new, and neither is being wary of an alarm that clears. What we didn't find in the papers and manuals we reviewed was this combination: test whether a loss *would* be visible under several explanations, commit to a time, and only then look. Our search was short and didn't cover patents.
 
-| Path | What it holds |
-|---|---|
-| `app/` | The whole app. Plain HTML, CSS and JavaScript. `src/lib/` has the decision logic, with no screen code |
-| `science/` | Data preparation, training, scoring, exports. Python |
-| `models/` | Trained models. `model_b_pooled` runs live in the app. `model_a_us_coarse` made the stored light estimates |
-| `results/` | Scores and held-out predictions |
-| `docs/` | Protocol, freeze log, findings, data register, model cards, guides, acceptance report |
-| `tests/`, `tools/` | JavaScript checks and the record replay tool |
+### Did the timing matter?
 
-Start with [docs/FINDINGS.md](docs/FINDINGS.md) for results and [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md) for what is and is not done.
+![Bars showing how often one 30-minute check found a continuing loss. Brightest sunlight 0.9%, random observation 18.3%, Solstice 89.7%.](docs/story/timing-results.jpg)
 
-## Rebuild the science
+Across 348 alerts from that one Maryland shadow, each method got a single half hour to look:
 
-Needs [uv](https://docs.astral.sh/uv/), about 12 GB of disk and a network connection for the download. Every raw file has a recorded checksum.
+| When to look | Found the loss |
+|---|---:|
+| When the sunlight is brightest | 0.9% |
+| At a random time | 18.3% |
+| When the sun and neighboring output match the original alarm | 79.3% |
+| **When Solstice says to** | **89.7%** |
 
-```bash
-uv sync
-```
+Against the strongest alternative, Solstice cut missed losses roughly in half, from 20.7% to 10.3%. The time spent looking was the same. Only the moment changed.
 
-Then, from `science/`, in this order:
+---
 
-```text
-../.venv/bin/python acquire.py nist 2107 9069 reunion 2105 9068    download
-../.venv/bin/python acquire.py --verify                            compare checksums
-../.venv/bin/python prep.py nist ca2107 reunion ga9069_dst         prepare tables
-../.venv/bin/python model_a.py train | us | us_late                light model
-../.venv/bin/python model_b.py build, then final                   expected-output model
-../.venv/bin/python benchmark.py                                   retest policy, development sites
-../.venv/bin/python sweep.py                                       sun-distance table (published numbers used rule version 2)
-../.venv/bin/python heattrace.py ; trials.py ; events_minute.py  analyses
-../.venv/bin/python events.py md_ground md_canopy ca_2107         five-minute event search
-../.venv/bin/python score_external.py ga_9069                      the one Georgia score
-../.venv/bin/python trips_external.py ga_9069                      the one Georgia decision test
-../.venv/bin/python ablate.py ; manifest.py ; audit.py ; transitions.py ; pick_georgia.py ; shade_split.py
-../.venv/bin/python fixed_range.py                                 learned against fixed range, about 20 minutes
-../.venv/bin/python export_app.py cases|models|golden|samples|heat|evidence
-```
+## What Solstice does
 
-Training Model B takes about 10 seconds on a 2024 laptop, and `ablate.py` confirms a refit matches the shipped file exactly. Scoring Georgia takes about 13 minutes. Peak memory in `ablate.py` was 3.3 GB. Rerunning a Georgia script repeats the published score. It does not make a second blind test. `results/case_candidates_ca.csv` came from a one-off query while picking cases; no script writes it.
+### Spots the circuit that's falling behind
 
-## v5 recovery watch (experimental)
+Clouds dim every row together. A fault usually doesn't. Solstice compares each circuit with its neighbors at the same moment and flags a shortfall that lasts.
 
-Open http://localhost:8765/#/v5. Start with `docs/V5_STUDY.md`. To rebuild the study, run these in order from the project folder. The sensitivity step takes about a minute and the rest take seconds. If `data/work/v4` is missing, first run `../.venv/bin/python v4_prepare.py ca_2107 ga_9069` from `science`. The last step checks that no earlier file changed.
+On records from a California solar farm, it found all 19 losses we could identify, with 24 false alarms. A basic "10% low for 15 minutes" alarm also found all 19, about two hours sooner, but raised 1,462 false alarms. A carefully tuned change detector did about as well as Solstice.
 
-```bash
-cd science
-../.venv/bin/python v5_audit.py
-node ../tools/v5_benchmark.mjs ca_2107
-node ../tools/v5_benchmark.mjs ga_9069
-../.venv/bin/python v5_score.py
-../.venv/bin/python v5_partial.py prepare
-node ../tools/v5_partial.mjs
-../.venv/bin/python v5_partial.py score
-../.venv/bin/python v5_incidents.py
-../.venv/bin/python v5_queue.py
-../.venv/bin/python v5_sensitivity.py
-node ../tools/v5_export.mjs
-../.venv/bin/python v5_export.py
-../.venv/bin/python v5_manifest.py
-```
+### Sees heat patterns with a neural network
 
-## Two newest pages (experimental)
+![Two solar panels shown in infrared. One has a single hot spot, the other a whole warm section.](docs/story/heat-patterns.gif)
 
-**Thermal photo** (`#/thermal`). A small network trained on RaptorMaps InfraredSolarModules (MIT License, 20,000 photos of single modules) marks modules to inspect, and a fixed table joins that with the electrical evidence. Rebuild: unzip the dataset into `data/raw/thermal/x`, run `science/thermal_train.py` (its first lines give the command), then `node tools/thermal_check.mjs`. Not tested on whole-array photos or on paired electrical and thermal data.
+Production data can point to a row. An infrared photo can point to a panel. Solstice divides the photo into panels, and a trained neural network marks the ones with unusual heat.
 
-**Performance trend** (`#/trend`). Follows each circuit against its neighbors for slow decline. Rebuild: `.venv/bin/python science/trend_export.py`, then `node tools/trend_check.mjs`. It gives no failure date, and it cannot see ageing that every circuit shares.
+![The neural network result. A simple hot-spot rule caught 376 abnormal panels with 7 false alarms. Solstice caught 711 with 16.](docs/story/thermal-network.jpg)
+
+On 3,001 photos it had never seen, a simple hot-spot rule caught 376 of 1,501 abnormal panels. With the network added, Solstice caught **711, or 335 more**, for nine extra false alarms. That still leaves about half unmarked at this strict setting, so a normal photo never closes a case.
+
+### Catches the slow fade
+
+![Fifteen small charts of circuit histories, 13 marked caught and 2 marked missed. Text reads: 13 of 15 declines detected.](docs/story/slow-decline.jpg)
+
+Some losses never set off an alarm. They creep in month by month. Solstice tracks each circuit against its neighbors over the years and separates gradual decline from sudden breaks.
+
+When we added a simulated 2% yearly decline to 15 real circuit histories, it caught 13. It flags a decline. It doesn't predict when a panel will fail.
+
+### Suggests what went wrong, when the data allow it
+
+With separate voltage and current readings, Solstice can tell apart an open circuit, a shorted panel and added resistance. In 28 controlled faults at a research plant in Brazil, it flagged all 28 and named 27 correctly. With power readings alone, it says the cause is unknown.
+
+### Leaves the decision to people
+
+Solstice shows its evidence and can say "cannot judge." It never controls equipment, certifies a repair or closes a case. Production files and photos stay in your browser.
+
+---
+
+## Where it could go
+
+Solstice is meant for any site that already records at least four comparable circuits separately, from a school roof or a warehouse to a solar farm. **Checking production needs no new sensors.** The records may already be there.
+
+- **A school district** could decide which of its campuses' alarms deserve a visit this week.
+- **A maintenance crew** could run the same check after a repair to see whether production came back.
+- **A solar farm** could find the circuits that are quietly slipping before the loss grows.
+
+![Two proposed tools: a carbon emissions calculator and a nationwide solar impact simulator.](docs/story/whats-next.jpg)
+
+Two tools come next. Neither is built yet. A **carbon calculator** would estimate the emissions avoided by an earlier repair, and a **national simulator** would show what better upkeep could mean across the country.
+
+## What we still have to prove
+
+Solstice is a research prototype. It has not run at a live site.
+
+- The timing result comes from one shadow at one site. We had already seen the electrical data while building the method, so it needs a blind test somewhere new.
+- The neural network reads the infrared photos. The electrical alarm and the retest use fixed rules, because trained models didn't improve those decisions in our tests.
+- One known bug can give a false all-clear when output keeps dipping partway. It has to be fixed before any real use.
+- We haven't measured electricity, money or emissions saved.
+
+![A map of the United States made of glowing solar cells. Text reads: Symbolic: the project's goal, not a measured recovery.](docs/story/goal.jpg)
+
+**The panels are already up there. Solstice is about getting everything we can from them.**
+
+---
+
+Want to try it or check the results? See **[RUNNING.md](RUNNING.md)**. For the full evidence, read the [results report](docs/V6_1_REPORT.md).
+
+<sub>Created by Shrey Patel. Images are from the project's animation; 3D scenes are illustrations. Data: U.S. Energy Information Administration, NIST, U.S. Department of Energy PVDAQ, UTFPR and Raptor Maps.</sub>
