@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CloudProbe slides</title>
+<style>
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #f7f2e7; overflow: hidden; }
+body.quiet { cursor: none; }
+#stage { display: block; width: 100%; height: 100%; }
+#ctl { position: fixed; inset: auto 0 0; display: flex; align-items: center; gap: 12px; padding: 9px clamp(12px, 2.5vw, 36px); background: #fffdf7; border-top: 1px solid #1b2430; }
+.quiet #ctl:not(:focus-within) { visibility: hidden; }
+#ctl > button { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 1px solid #1b2430; border-radius: 3px; background: none; color: #1b2430; cursor: pointer; }
+#ctl > button:hover { background: #ede5d3; }
+#ctl > #next { background: #1b2430; color: #fffdf7; } #ctl > #next:hover { background: #33404f; }
+#ctl > button:disabled { border-color: #d9cfb9; color: #8d8675; background: none; cursor: default; }
+svg.icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+#ticks { flex: 1; display: flex; min-width: 0; }
+#ticks button { position: relative; flex: 1; min-width: 0; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+#ticks button::before { content: ""; position: absolute; left: 50%; top: 14px; bottom: 8px; border-left: 1px solid #8d8675; }
+#ticks button:hover::before { border-left: 2px solid #1b2430; }
+#ticks [aria-current]::before { top: 6px; border-left: 2px solid #1b2430; }
+#ticks [aria-current]::after { content: ""; position: absolute; left: calc(50% - 7px); top: 3px; width: 16px; height: 15px; background: #1b2430; clip-path: polygon(0 0, 100% 0, 100% 50%, 50% 100%, 0 50%); }
+:focus-visible { outline: 3px solid #0f6a9c; outline-offset: 2px; border-radius: 2px; }
+</style>
+</head>
+<body>
+<canvas id="stage" role="img"></canvas>
+<div id="ctl">
+<button id="back" aria-label="Back"><svg class="icon" viewBox="0 0 20 20"><path d="M12.500 4.500L7 10l5.500 5.500"/></svg></button>
+<button id="next" aria-label="Next"><svg class="icon" viewBox="0 0 20 20"><path d="M7.500 4.500L13 10l-5.500 5.500"/></svg></button>
+<div id="ticks"></div>
+<button id="full" aria-label="Full screen"><svg class="icon" viewBox="0 0 20 20"><path d="M3 7.500V3h4.500M12.500 3H17v4.500M17 12.500V17h-4.500M7.500 17H3v-4.500"/></svg></button>
+</div>
+<script src="slides.js"></script>
+</body>
+</html>

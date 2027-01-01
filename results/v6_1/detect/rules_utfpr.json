@@ -1,0 +1,1857 @@
+{
+ "both": {
+  "fa0": {
+   "trials": 32,
+   "detected": 21,
+   "median_delay_s": 80.0,
+   "mechanism_right": 20,
+   "false_alarms_strong_light": 0,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 60,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 84.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 82.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 75.0,
+     "named": "unknown"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": 91.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": 90.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": 96.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": 97.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": 85.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": 86.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": 84.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": 80.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    }
+   ]
+  },
+  "native": {
+   "trials": 32,
+   "detected": 31,
+   "median_delay_s": 79.0,
+   "mechanism_right": 30,
+   "false_alarms_strong_light": 53,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 30,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 54.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 72.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 65.0,
+     "named": "unknown"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": 85.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": 81.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": 90.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": 107.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": 86.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": 87.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": 84.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": 75.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": 77.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": 76.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": 74.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": 70.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": 86.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": 82.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    }
+   ]
+  }
+ },
+ "conventional": {
+  "native": {
+   "trials": 32,
+   "detected": 2,
+   "median_delay_s": 875.0,
+   "mechanism_right": 2,
+   "false_alarms_strong_light": 0,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 1,
+   "alarms_in_unverified_shade": 49,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 875.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": 875.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    }
+   ]
+  }
+ },
+ "current": {
+  "fa0": {
+   "trials": 32,
+   "detected": 11,
+   "median_delay_s": 77.0,
+   "mechanism_right": 10,
+   "false_alarms_strong_light": 7,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 30,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 84.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 82.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 75.0,
+     "named": "unknown"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    }
+   ]
+  },
+  "native": {
+   "trials": 32,
+   "detected": 11,
+   "median_delay_s": 77.0,
+   "mechanism_right": 10,
+   "false_alarms_strong_light": 20,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 21,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 84.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 82.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 65.0,
+     "named": "unknown"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": null,
+     "named": null
+    }
+   ]
+  }
+ },
+ "power": {
+  "fa0": {
+   "trials": 32,
+   "detected": 32,
+   "median_delay_s": 83.0,
+   "mechanism_right": 31,
+   "false_alarms_strong_light": 5,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 35,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 84.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 82.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 65.0,
+     "named": "unknown"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": 85.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": 91.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": 90.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": 107.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": 86.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": 87.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": 84.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": 75.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": 87.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": 76.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": 74.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": 80.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": 86.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": 92.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": 69.0,
+     "named": "short_circuit"
+    }
+   ]
+  },
+  "native": {
+   "trials": 32,
+   "detected": 32,
+   "median_delay_s": 84.0,
+   "mechanism_right": 31,
+   "false_alarms_strong_light": 0,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 37,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 84.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 82.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 65.0,
+     "named": "unknown"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": 85.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": 91.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": 90.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": 107.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": 86.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": 87.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": 94.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": 75.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": 87.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": 76.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": 84.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": 80.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": 86.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": 92.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    }
+   ]
+  }
+ },
+ "voltage": {
+  "fa0": {
+   "trials": 32,
+   "detected": 20,
+   "median_delay_s": 80.0,
+   "mechanism_right": 20,
+   "false_alarms_strong_light": 0,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 29,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 84.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 82.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": 91.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": 90.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": 96.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": 97.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": 85.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": 86.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": 84.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": 80.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": null,
+     "named": null
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    }
+   ]
+  },
+  "native": {
+   "trials": 32,
+   "detected": 32,
+   "median_delay_s": 79.5,
+   "mechanism_right": 32,
+   "false_alarms_strong_light": 41,
+   "healthy_strong_hours": 129.52777777777777,
+   "false_alarms_weak_light": 0,
+   "alarms_in_unverified_shade": 25,
+   "healthy_string_blamed_in_a_trial_on_the_other": 0,
+   "trials_detail": [
+    {
+     "id": "utfpr:open_circuit:01",
+     "type": "open_circuit",
+     "delay": 80.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:05",
+     "type": "open_circuit",
+     "delay": 54.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:07",
+     "type": "open_circuit",
+     "delay": 72.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:open_circuit:08",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:01",
+     "type": "series_resistance",
+     "delay": 505.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:02",
+     "type": "series_resistance",
+     "delay": 85.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:03",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:01",
+     "type": "short_circuit",
+     "delay": 81.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:04",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:02",
+     "type": "open_circuit",
+     "delay": 79.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:02",
+     "type": "short_circuit",
+     "delay": 90.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:05",
+     "type": "series_resistance",
+     "delay": 107.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:03",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:03",
+     "type": "short_circuit",
+     "delay": 86.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:06",
+     "type": "series_resistance",
+     "delay": 110.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:04",
+     "type": "open_circuit",
+     "delay": 76.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:04",
+     "type": "short_circuit",
+     "delay": 87.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:07",
+     "type": "series_resistance",
+     "delay": 84.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:05",
+     "type": "short_circuit",
+     "delay": 75.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:08",
+     "type": "series_resistance",
+     "delay": 77.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:06",
+     "type": "open_circuit",
+     "delay": 75.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:06",
+     "type": "short_circuit",
+     "delay": 76.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:09",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:short_circuit:07",
+     "type": "short_circuit",
+     "delay": 74.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:08",
+     "type": "short_circuit",
+     "delay": 70.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:10",
+     "type": "series_resistance",
+     "delay": 86.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:series_resistance:11",
+     "type": "series_resistance",
+     "delay": 89.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:09",
+     "type": "open_circuit",
+     "delay": 77.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:09",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    },
+    {
+     "id": "utfpr:series_resistance:12",
+     "type": "series_resistance",
+     "delay": 82.0,
+     "named": "series_resistance"
+    },
+    {
+     "id": "utfpr:open_circuit:10",
+     "type": "open_circuit",
+     "delay": 78.0,
+     "named": "open_circuit"
+    },
+    {
+     "id": "utfpr:short_circuit:10",
+     "type": "short_circuit",
+     "delay": 79.0,
+     "named": "short_circuit"
+    }
+   ]
+  }
+ }
+}

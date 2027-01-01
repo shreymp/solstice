@@ -1,0 +1,7 @@
+// Scores what the thermal page really does (the model plus the hot-spot rule) on the held-out photos. Writes app/data/thermal/check.json. Run science/thermal_train.py first. usage: node tools/thermal_check.mjs
+import { readFileSync, writeFileSync } from "node:fs";
+import { inspect } from "../app/src/lib/thermal.js";
+const at = (p) => new URL(`../${p}`, import.meta.url), model = JSON.parse(readFileSync(at("app/data/thermal/model.json"), "utf8")), b = readFileSync(at("data/work/thermal_test.bin")), size = 1 + model.w * model.h, n = model.classes.map(() => 0), right = [...n], marked = [...n], strong = [...n];
+for (let i = 0; i < b.length; i += size) { const y = b[i], r = inspect(b.subarray(i + 1, i + size), model.w, model.h, 1, 1, model), kind = r.modules[0]?.kind ?? "normal"; n[y]++; right[y] += (kind === "spot" ? "cell" : kind) === model.classes[y]; marked[y] += kind !== "normal"; strong[y] += r.state === "abnormal"; }
+const sum = (a) => a.reduce((x, y) => x + y, 0), r = (x) => Math.round(x * 1000) / 1000, out = { photos: sum(n), accuracy: r(sum(right) / sum(n)), anomaly_found: r(sum(marked.slice(1)) / sum(n.slice(1))), false_alarm: r(marked[0] / n[0]), strong_found: r(sum(strong.slice(1)) / sum(n.slice(1))), strong_false: r(strong[0] / n[0]), recall: Object.fromEntries(model.classes.map((c, i) => [c, r(right[i] / n[i])])) };
+writeFileSync(at("app/data/thermal/check.json"), JSON.stringify(out)); console.log(JSON.stringify(out));

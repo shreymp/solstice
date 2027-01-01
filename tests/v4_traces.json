@@ -1,0 +1,247 @@
+{
+ "md-shadow:si": {
+  "outcome": "recurred",
+  "why": "At a retest able to show the original loss, the circuit was low again.",
+  "windows": [
+   1520715600,
+   1520802000,
+   1521234300
+  ],
+  "reads": [
+   [
+    1520715600,
+    "low",
+    false
+   ]
+  ]
+ },
+ "md-shadow:match": {
+  "outcome": "recurred",
+  "why": "At a retest able to show the original loss, the circuit was low again.",
+  "windows": [
+   1520802900
+  ],
+  "reads": [
+   [
+    1520802900,
+    "low",
+    false
+   ]
+  ]
+ },
+ "ca-stop:si": {
+  "outcome": "recurred",
+  "why": "At a retest able to show the original loss, the circuit was low again.",
+  "windows": [
+   1580415900,
+   1580675400,
+   1580761800
+  ],
+  "reads": [
+   [
+    1580415900,
+    "low",
+    false
+   ]
+  ]
+ },
+ "ca-stop:match": {
+  "outcome": "recurred",
+  "why": "At a retest able to show the original loss, the circuit was low again.",
+  "windows": [
+   1580331900,
+   1580416800,
+   1580503200,
+   1580590200,
+   1580676000,
+   1580762700
+  ],
+  "reads": [
+   [
+    1580331900,
+    "low",
+    false
+   ]
+  ]
+ },
+ "ca-string:si": {
+  "outcome": "recurred",
+  "why": "At a retest able to show the original loss, the circuit was low again.",
+  "windows": [
+   1595955000,
+   1596040800,
+   1596127500,
+   1596213900,
+   1596300600,
+   1596387300
+  ],
+  "reads": [
+   [
+    1595955000,
+    "low",
+    false
+   ]
+  ]
+ },
+ "ca-string:match": {
+  "outcome": "recurred",
+  "why": "At a retest able to show the original loss, the circuit was low again.",
+  "windows": [
+   1595954100,
+   1596040500,
+   1596126900,
+   1596213300,
+   1596299700,
+   1596386100
+  ],
+  "reads": [
+   [
+    1595954100,
+    "low",
+    false
+   ]
+  ]
+ },
+ "ca-cleared:si": {
+  "outcome": "supported",
+  "why": "Two retests on two days were able to show the original loss, and it was absent both times.",
+  "windows": [
+   1677696600,
+   1677783000
+  ],
+  "reads": [
+   [
+    1677696600,
+    "back",
+    false
+   ],
+   [
+    1677783000,
+    "back",
+    false
+   ]
+  ]
+ },
+ "ca-cleared:match": {
+  "outcome": "unverified",
+  "why": "The neighbors never came back to the same power with the sun in the same place during the seven days.",
+  "windows": [],
+  "reads": []
+ },
+ "ca-nowindow:si": {
+  "outcome": "unverified",
+  "why": "The fair retests gave mixed readings, so they settle nothing.",
+  "windows": [
+   1577744100
+  ],
+  "reads": [
+   [
+    1577744100,
+    "mixed",
+    false
+   ]
+  ]
+ },
+ "ca-nowindow:match": {
+  "outcome": "unverified",
+  "why": "The fair retests gave mixed readings, so they settle nothing.",
+  "windows": [
+   1577744700
+  ],
+  "reads": [
+   [
+    1577744700,
+    "mixed",
+    false
+   ]
+  ]
+ },
+ "ca-unknown:si": {
+  "outcome": "insufficient",
+  "why": "The alert window holds no 15 minutes of clear loss while the neighbors had usable output, so there is nothing to look for later.",
+  "windows": [],
+  "reads": []
+ },
+ "ca-unknown:match": {
+  "outcome": "insufficient",
+  "why": "The alert window holds no 15 minutes of clear loss while the neighbors had usable output, so there is nothing to look for later.",
+  "windows": [],
+  "reads": []
+ },
+ "ga-stop:si": {
+  "outcome": "recurred",
+  "why": "The loss showed itself again between two retests.",
+  "windows": [
+   1473799500,
+   1473885600,
+   1473972300,
+   1474058700
+  ],
+  "reads": [
+   [
+    1473799500,
+    "back",
+    false
+   ],
+   [
+    1473885600,
+    "back",
+    true
+   ]
+  ]
+ },
+ "ga-stop:match": {
+  "outcome": "unverified",
+  "why": "The neighbors never came back to the same power with the sun in the same place during the seven days.",
+  "windows": [],
+  "reads": []
+ },
+ "ga-miss:si": {
+  "outcome": "supported",
+  "why": "Two retests on two days were able to show the original loss, and it was absent both times.",
+  "windows": [
+   1475078700,
+   1475164200,
+   1475249400,
+   1475336400,
+   1475424300,
+   1475510400,
+   1475596500
+  ],
+  "reads": [
+   [
+    1475078700,
+    "back",
+    false
+   ],
+   [
+    1475164200,
+    "back",
+    false
+   ]
+  ]
+ },
+ "ga-miss:match": {
+  "outcome": "supported",
+  "why": "Two retests on two days were able to show the original loss, and it was absent both times.",
+  "windows": [
+   1475076900,
+   1475163300,
+   1475249700,
+   1475336100,
+   1475424300
+  ],
+  "reads": [
+   [
+    1475076900,
+    "back",
+    false
+   ],
+   [
+    1475163300,
+    "back",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+
+ga_9069, 1 day(s): 1184 alerts, 40 inverters, 1124 stopped again within 7 days
+  immediate acceptance           {'false': 244, 'right': 353, 'unresolved': 587, 'false_rate_of_alerts': 0.206, 'false_share_of_closes': 0.409, 'median_hours_to_right_close': 1.75} [0.135, 0.299]
+  wait 24 hours                  {'false': 208, 'right': 364, 'unresolved': 612, 'false_rate_of_alerts': 0.176, 'false_share_of_closes': 0.364, 'median_hours_to_right_close': 26.083} [0.113, 0.255]
+  bright-light rule              {'false': 230, 'right': 349, 'unresolved': 605, 'false_rate_of_alerts': 0.194, 'false_share_of_closes': 0.397, 'median_hours_to_right_close': 3.083} [0.127, 0.281]
+  simple matching                {'false': 83, 'right': 240, 'unresolved': 861, 'false_rate_of_alerts': 0.07, 'false_share_of_closes': 0.257, 'median_hours_to_right_close': 50.208} [0.039, 0.107]
+  expected-output model alone    {'false': 136, 'right': 337, 'unresolved': 711, 'false_rate_of_alerts': 0.115, 'false_share_of_closes': 0.288, 'median_hours_to_right_close': 23.333} [0.074, 0.163]
+  CloudProbe combined            {'false': 109, 'right': 306, 'unresolved': 769, 'false_rate_of_alerts': 0.092, 'false_share_of_closes': 0.263, 'median_hours_to_right_close': 48.875} [0.057, 0.132]
+
+ga_9069, 2 day(s): 1184 alerts, 40 inverters, 1124 stopped again within 7 days
+  immediate acceptance           {'false': 244, 'right': 353, 'unresolved': 587, 'false_rate_of_alerts': 0.206, 'false_share_of_closes': 0.409, 'median_hours_to_right_close': 1.75} [0.135, 0.299]
+  wait 24 hours                  {'false': 208, 'right': 364, 'unresolved': 612, 'false_rate_of_alerts': 0.176, 'false_share_of_closes': 0.364, 'median_hours_to_right_close': 26.083} [0.113, 0.255]
+  bright-light rule              {'false': 230, 'right': 349, 'unresolved': 605, 'false_rate_of_alerts': 0.194, 'false_share_of_closes': 0.397, 'median_hours_to_right_close': 3.083} [0.127, 0.281]
+  simple matching                {'false': 33, 'right': 149, 'unresolved': 1002, 'false_rate_of_alerts': 0.028, 'false_share_of_closes': 0.181, 'median_hours_to_right_close': 74.5} [0.015, 0.043]
+  expected-output model alone    {'false': 85, 'right': 289, 'unresolved': 810, 'false_rate_of_alerts': 0.072, 'false_share_of_closes': 0.227, 'median_hours_to_right_close': 47.5} [0.046, 0.103]
+  CloudProbe combined            {'false': 40, 'right': 202, 'unresolved': 942, 'false_rate_of_alerts': 0.034, 'false_share_of_closes': 0.165, 'median_hours_to_right_close': 74.0} [0.018, 0.053]

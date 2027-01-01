@@ -1,0 +1,116 @@
+{
+ "note": "Development data. The same team wrote the protocol, the methods and the scoring code, and made this lock. No outside witness. Outcomes were partly known: v5's California and Maryland results are published in this project, and the dates of the labelled losses were read before locking. No v6 method had been scored by this agent at lock time.",
+ "locks": [
+  {
+   "locked_utc": "2026-12-27T01:43:50+00:00",
+   "reason": "first lock, before scoring any v6 method",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "e824b42e738dfb371d77516aa125a64eb03b0c3c482dad42ce0c9448e073025c",
+    "science/v6/eval_metrics.py": "c1046a1c2782c421ae680f8d1b825313e60b06fc4f3544d7ca38dc1cc2081072",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "83ccca74aa4c4f54a6bddd83b46f142f0841bc949dfea5be6af00acdee0b9295"
+   },
+   "result_files_already_present": []
+  },
+  {
+   "locked_utc": "2026-12-27T01:47:55+00:00",
+   "reason": "corrections from docs/V6_CONTRACT.md and the episode register; compare() can also resample by outage and calendar. Before scoring any v6 method.",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "0944c01490cece11f22270a471b4d918c81466f8769cc85edf6f321ee1177762",
+    "science/v6/eval_metrics.py": "1f0a9f793bda90d1b204b3ad9b9f85e98559c04ed686fda7749f410fe4f7c98b",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "83ccca74aa4c4f54a6bddd83b46f142f0841bc949dfea5be6af00acdee0b9295",
+    "results/v6/data/episodes.json": "f335dbf3757b4907ffe6767f69558a67f7af7cde62c14a04c7ca33f86974b9df"
+   },
+   "result_files_already_present": [
+    "results/v6/visibility/plan.json",
+    "results/v6/visibility/plan_amendments.json"
+   ]
+  },
+  {
+   "locked_utc": "2026-12-27T01:59:47+00:00",
+   "reason": "which method is v6 and which is the strongest rival, chosen on fit-period data; time-stamp and latch handling of agent 2's file. Before any score-period number.",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "b6756b8c303dfa4d5ffa354ccd791d942a5173c7e0ec86f047fa0d457a6837dd",
+    "science/v6/eval_metrics.py": "1f0a9f793bda90d1b204b3ad9b9f85e98559c04ed686fda7749f410fe4f7c98b",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "83ccca74aa4c4f54a6bddd83b46f142f0841bc949dfea5be6af00acdee0b9295",
+    "results/v6/data/episodes.json": "f335dbf3757b4907ffe6767f69558a67f7af7cde62c14a04c7ca33f86974b9df"
+   },
+   "result_files_already_present": [
+    "results/v6/detect/alarms_ca_2107.parquet",
+    "results/v6/detect/alarms_utfpr.parquet",
+    "results/v6/detect/models_utfpr.json",
+    "results/v6/detect/rules_ca_fit.json",
+    "results/v6/detect/rules_utfpr.json",
+    "results/v6/recovery/decisions.json",
+    "results/v6/recovery/selection.json",
+    "results/v6/recovery/summary.json",
+    "results/v6/visibility/folds.json",
+    "results/v6/visibility/labels.json",
+    "results/v6/visibility/map.json",
+    "results/v6/visibility/plan.json",
+    "results/v6/visibility/plan_amendments.json",
+    "results/v6/visibility/visibility_full.json"
+   ]
+  },
+  {
+   "locked_utc": "2026-12-27T02:00:30+00:00",
+   "reason": "speed only: resampling uses the same random draws without rebuilding tables; a test shows identical ranges. No rule changed. Before any score-period number.",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "b6756b8c303dfa4d5ffa354ccd791d942a5173c7e0ec86f047fa0d457a6837dd",
+    "science/v6/eval_metrics.py": "0397e108b82748524704e1c7e8e02d9941ce834b878c362778c26d34c992efad",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "83ccca74aa4c4f54a6bddd83b46f142f0841bc949dfea5be6af00acdee0b9295",
+    "results/v6/data/episodes.json": "f335dbf3757b4907ffe6767f69558a67f7af7cde62c14a04c7ca33f86974b9df"
+   },
+   "result_files_already_present": [
+    "results/v6/detect/alarms_ca_2107.parquet",
+    "results/v6/detect/alarms_utfpr.parquet",
+    "results/v6/detect/models_ca_fit.json",
+    "results/v6/detect/models_utfpr.json",
+    "results/v6/detect/rules_ca_fit.json",
+    "results/v6/detect/rules_utfpr.json",
+    "results/v6/recovery/decisions.json",
+    "results/v6/recovery/selection.json",
+    "results/v6/recovery/summary.json",
+    "results/v6/visibility/folds.json",
+    "results/v6/visibility/labels.json",
+    "results/v6/visibility/map.json",
+    "results/v6/visibility/plan.json",
+    "results/v6/visibility/plan_amendments.json",
+    "results/v6/visibility/visibility_full.json"
+   ]
+  },
+  {
+   "locked_utc": "2026-12-27T02:06:55+00:00",
+   "reason": "episodes.json changed about 21:02 local: string_restoration 'end' became 14 days of follow-up, old value kept in healthy_until. Checked: putting healthy_until back into 'end' gives the previously locked hash f335dbf3 byte for byte, so nothing else changed (the restorations' split values did not change either). No score of mine reads restorations from this file: California uses string_loss, UTFPR uses its trials, recovery uses v5's frozen labels. This entry comes AFTER the first California and UTFPR scores were computed. No rerun needed, nothing moved.",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "b6756b8c303dfa4d5ffa354ccd791d942a5173c7e0ec86f047fa0d457a6837dd",
+    "science/v6/eval_metrics.py": "0397e108b82748524704e1c7e8e02d9941ce834b878c362778c26d34c992efad",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "83ccca74aa4c4f54a6bddd83b46f142f0841bc949dfea5be6af00acdee0b9295",
+    "results/v6/data/episodes.json": "3e6585d404c4e3d5fa8f644f9f2c089d2aa98d8e3a55a89c29bcfd5917d02d24"
+   },
+   "result_files_already_present": [
+    "results/v6/detect/alarms_ca_2107.parquet",
+    "results/v6/detect/alarms_utfpr.parquet",
+    "results/v6/detect/models_ca_fit.json",
+    "results/v6/detect/models_utfpr.json",
+    "results/v6/detect/rules_ca_fit.json",
+    "results/v6/detect/rules_utfpr.json",
+    "results/v6/detect/transfer.json",
+    "results/v6/recovery/decisions.json",
+    "results/v6/recovery/selection.json",
+    "results/v6/recovery/summary.json",
+    "results/v6/visibility/folds.json",
+    "results/v6/visibility/labels.json",
+    "results/v6/visibility/map.json",
+    "results/v6/visibility/model_d.json",
+    "results/v6/visibility/plan.json",
+    "results/v6/visibility/plan_amendments.json",
+    "results/v6/visibility/visibility_full.json"
+   ]
+  }
+ ]
+}

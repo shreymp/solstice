@@ -1,0 +1,138 @@
+{
+ "version": "v5-1",
+ "created": "2026-12-23",
+ "engine": "v5-watch-1",
+ "note": "Every file that existed before v5 was fingerprinted first (results/v5/integrity_before.sha256) and compared here. data/work/v5 can be rebuilt and is left out. This file is not listed in itself.",
+ "files_checked": 282,
+ "frozen_files_changed": [],
+ "removed": [],
+ "edited_existing": {
+  "PROGRESS.md": {
+   "before": "a485773edc234eb48493d80ad03cb9bc01f28a31b875e9c03a3db16063998105",
+   "after": "1d29bf46e5936afcb9412932c9bf112e10cbe47cfff637f0dc66aa7980e17711"
+  },
+  "README.md": {
+   "before": "5b97d06294e497938ccba686bd3f535aa07ab37babd5f0deabba7440be2fa28b",
+   "after": "5601369737f71d36d92c3c829094ce2becc855ad5d486d916e268562d4fc1d4e"
+  },
+  "app/files/AUTHORSHIP.md": {
+   "before": "c082b7db5149fe33b4d4192a5023803d5a7dd3571db8c4f7b9839d48fe1ed723",
+   "after": "f3712405959ce2fcdc840e5e71b68dcc9b09a68de092a33000ba279c03a0f748"
+  },
+  "app/index.html": {
+   "before": "c180705c5154dcdd87f02fb4573d76e1df5bff60546dca986904b78656cccba8",
+   "after": "026a50af4e508dae5528440b7e9a6505a38d7df36f849006f57e8e4d64f00658"
+  },
+  "app/src/main.js": {
+   "before": "c4f4090eadbdab4607a84395f7459373f950bc9efe0b265ad6cf8d5d9a6d6548",
+   "after": "c49cf182e35d922858818014f4a32e346646a73759f33c2a2cf01111313ba943"
+  },
+  "docs/AUTHORSHIP.md": {
+   "before": "c082b7db5149fe33b4d4192a5023803d5a7dd3571db8c4f7b9839d48fe1ed723",
+   "after": "f3712405959ce2fcdc840e5e71b68dcc9b09a68de092a33000ba279c03a0f748"
+  },
+  "package.json": {
+   "before": "978f4eb0db08edb4815790e39e849e7ee7f722029e3ee90437492fcacaf017d9",
+   "after": "e0483862d8a9883628d41bca189d18a3e360a988dfe14177f79be4035cdf3c0c"
+  }
+ },
+ "new_files": {
+  "app/css/v5.css": "2e7d4633d00b153cb95ea05c96846d71959916443c1b522f9e82f99a6d88d08c",
+  "app/data/v5/cases/march.json": "c7dcc6a7014d32ed8e6be94d431c0ad1f177e08f2aeb757f8593f5c6dd1400c3",
+  "app/data/v5/cases/may.json": "3e22762b74cbd746424af11cefc14be4c6dc6990043950c1950f46072de86c9e",
+  "app/data/v5/cases/miss.json": "6f6c1372be41cf1e7e1ae412a0f56df1405c35557b1ba32e42f5880709cad65f",
+  "app/data/v5/cases/queue-1.json": "5b549764797e27cd8a4e4305794731eb9c825563223058f1b1893e720ceac710",
+  "app/data/v5/cases/queue-11.json": "10ab154bfefe6f3f833d206e38e033e24a4e67696b9977acd3ab1d2bbd03a76f",
+  "app/data/v5/cases/queue-12.json": "698c93bc38448414e26cd5e2b57447b798ad2519f21d2b1a5e7e30449239a560",
+  "app/data/v5/cases/queue-2.json": "6795315905245cd984f1ee8d8ccb1f9fffe849a76edb26d6a0debe2af778db7f",
+  "app/data/v5/cases/queue-4.json": "4b349f8327b31946b9af35b0aadbe00affbc4625f3d43fa05a7d487df6a559e5",
+  "app/data/v5/cases/queue-6.json": "53713cc932f437fd1f012ec42686cf04930aab310e149e6146d9abdd961b30dc",
+  "app/data/v5/cases/queue-7.json": "c4ba7deaf461d89ac69ebd5c7423a5d0140ea8376f6ee836a9f3b2cefa2dc3f0",
+  "app/data/v5/queue.json": "7f1247465204597a27574c7973414c14040ae7f945dc98b3fe51ec0a9512d271",
+  "app/data/v5/summary.json": "0a790cfe3071a467bd57dd3ee84db274cac577c509e181ca5e0ca1dd3198b321",
+  "app/files/V5_DEMO_GUIDE.md": "0b0738d02bc64d38486bf4c7bebbf31e455a6edf8cbfdcffc630df0f05665feb",
+  "app/files/V5_IMPROVEMENT_PLAN.md": "d0239019da1120bdf3ecb5395cd3f689618785d9903164747f4d8287aa4ca4be",
+  "app/files/V5_INDEPENDENT_SITE_PROTOCOL.md": "62c5b135b80bae9f770dddddac65e53e617be3dd98e0a311776f58f559b42180",
+  "app/files/V5_LIMITATIONS.md": "2036a03fce65f4b3e7ff4b07f22b65327728379fad18a9868794ada21d401fb8",
+  "app/files/V5_METHODS.md": "4976768accb56e92b32eb10ac65cf40973a92bb07dc6a3ea53cdbab2e4e3f32c",
+  "app/files/V5_OPERATOR_GUIDE.md": "bc164d40dfdd86e34e6c3fa3c174c0c1b58e1eae930b34821954264a7c927fa0",
+  "app/files/V5_PROTOCOL.md": "b53f37542c0ca5a86e7c14795efa04afe2218493e3ebccd28dcdab270593b678",
+  "app/files/V5_STUDENT_EXERCISES.md": "88108668c4a34ba24c61bd48893993d0d64a345840ac58ff67fe903787fd1d23",
+  "app/files/V5_STUDY.md": "9b6297776088437f2450bbdf135733a67b31332002cecfc613d6e1b861738354",
+  "app/files/V5_USER_TEST_CHECKLIST.md": "71f7dbd7d574b0670f7205b3578a7cc921d3ba4b8de789c1b336856982797e98",
+  "app/files/V5_VALIDATION.md": "70fc5687b06b1a1f65b2fc8ca25722ae8e29d70f850f90de170b34ffa1e6eba1",
+  "app/src/v5/data.js": "3acbe4f36212fc421e7a1d5fbae5d944bea00827c392a845544a789b66580532",
+  "app/src/v5/demo.js": "298b041357c398b13b466530f2bdd3260dfe41725504220a4fc8bafefffbbccb",
+  "app/src/v5/engine.js": "e05ebc7fa8c0ea80e71bb435e1cd782fad915900e5c3b70f274a0963f37559c9",
+  "app/src/v5/index.js": "dc2e39cb650e74d4d08edf6537b2d89099b001df830d489361a3fa66ef0e91c0",
+  "app/src/v5/methods.js": "2ae5840f40b4ad91600e1ff4dac86e5c1406323df2bf7abe8928851f52b884ff",
+  "app/src/v5/parts.js": "5d7fcfa864bcd60ae1e58ddf193aca473a8d701567ee73e1e1e4e482fb732c80",
+  "app/src/v5/queue.js": "319d5631d084df2f8060777d99bb616935f022eb5c1e8a2d544251da3bf44504",
+  "app/src/v5/record.js": "18a8e18963430875239438e45f6b25c6d362eae4a9c4031374f9ef582eb05a0d",
+  "app/src/v5/results.js": "788b8ade70b1441544d98f4605cf39de26f85c0c1ad252eec7892d4c7cc05185",
+  "app/src/v5/timeline.js": "ae777597ab04a5d78bdae8a97eda51a06c58775d52f13a15b42890a65d8dd854",
+  "docs/V5_DEMO_GUIDE.md": "0b0738d02bc64d38486bf4c7bebbf31e455a6edf8cbfdcffc630df0f05665feb",
+  "docs/V5_INDEPENDENT_SITE_PROTOCOL.md": "62c5b135b80bae9f770dddddac65e53e617be3dd98e0a311776f58f559b42180",
+  "docs/V5_LIMITATIONS.md": "2036a03fce65f4b3e7ff4b07f22b65327728379fad18a9868794ada21d401fb8",
+  "docs/V5_METHODS.md": "4976768accb56e92b32eb10ac65cf40973a92bb07dc6a3ea53cdbab2e4e3f32c",
+  "docs/V5_OPERATOR_GUIDE.md": "bc164d40dfdd86e34e6c3fa3c174c0c1b58e1eae930b34821954264a7c927fa0",
+  "docs/V5_PROTOCOL.md": "b53f37542c0ca5a86e7c14795efa04afe2218493e3ebccd28dcdab270593b678",
+  "docs/V5_STUDENT_EXERCISES.md": "88108668c4a34ba24c61bd48893993d0d64a345840ac58ff67fe903787fd1d23",
+  "docs/V5_STUDY.md": "9b6297776088437f2450bbdf135733a67b31332002cecfc613d6e1b861738354",
+  "docs/V5_USER_TEST_CHECKLIST.md": "71f7dbd7d574b0670f7205b3578a7cc921d3ba4b8de789c1b336856982797e98",
+  "docs/V5_VALIDATION.md": "70fc5687b06b1a1f65b2fc8ca25722ae8e29d70f850f90de170b34ffa1e6eba1",
+  "docs/example-case-v5/record.json": "39bdb3a3559673fcfffc8aba7b5a28f3247edbda937924d77b293b53af167d8d",
+  "results/v5/audit.json": "d4ee37408747f70c990c9b3ca5da6449357690acbdec14130e812fd85f91183b",
+  "results/v5/decisions_ca_2107.json": "b2038722efc41407b464ef849fea2c46e9f4ea97bbe73994ea8115081a93a89b",
+  "results/v5/decisions_ga_9069.json": "a84d331aba4e6ed83d6749b970c2ef37991a25348c4f954fd64c0a23aaa64a64",
+  "results/v5/decisions_wide.json": "473ab9aa4888f5c783bbfcfb47bd26177c0702970d672a2fd6d1a9f0f299841a",
+  "results/v5/incidents.json": "4e9810d5b0230ad7f6c47e9edeaab92c092c06a1391faa3be77390003f812f31",
+  "results/v5/integrity_before.sha256": "e8a600e6e7fd5709029dfd37cf16dd20bc71a8c78ca681cc6541ee9f2e05cc31",
+  "results/v5/partial.json": "29af73595e7ddefc3bb92d3070fa25d15d79739812d111b5f76a8992fcf84ea8",
+  "results/v5/partial_decisions.json": "0eef65f1b17f3e7cda7fb61f9239cb48afb9ee07de0ea01da5e2e2bf9df66856",
+  "results/v5/partial_labels.json": "61851402aa105885686e87a074f82000d8cb87d591ac9aeef69b8fadb67de559",
+  "results/v5/protocol_lock.json": "ff97d56e25a60624cb3fa48a6b20bd231d04546109d63b100d5e2316b405bd34",
+  "results/v5/queue.json": "e53532f49de0764340726296b82cd5eb104253857aa7ffa38323ab0b4d34b8be",
+  "results/v5/scores.json": "3c6cc08927c0001795b63ec0d7e5649e4547d6578eff52971a52df88dfce7732",
+  "results/v5/sensitivity.json": "02d61573b38724f3ed18aecac906cfa49f2e07885d4ccb17448c16a4a4ca0ca0",
+  "science/v5_audit.py": "3beec11d6057a3a228ef53b5e2f493abe1ab99617bb2007658595654cd458bf4",
+  "science/v5_export.py": "5c86f740c2a749e28914755a6caef1912a52f0bfae314fcb44586f3d332f5829",
+  "science/v5_incidents.py": "f946d3ee4020772d1f38f496e364af08b17d2c2dc20bc0a8d32d326cdb0d39fa",
+  "science/v5_manifest.py": "0a7211efab2d3d00b72ed39856de4d405ec7d6031ff16e5fe47ea666f23aa97f",
+  "science/v5_partial.py": "42fd19ce7aef15e500de7250eda85edf403ca0b6ae6c76a739c2a63757402bae",
+  "science/v5_queue.py": "e9bfa87fa4e202b01e5e1c29dd07b0fcdd7006a08578702834487421419bbe1c",
+  "science/v5_score.py": "b25c4bb47dd6a76002ab00c4a3eaa468020ecdbad7bc29d3a8164c6381a7d15e",
+  "science/v5_sensitivity.py": "454d6f9d11eba83345ea311af3de6abc9425adb8f2c61b80f4280bc69d680638",
+  "tests/test_v5.py": "dc245ca45dc8cdf499ee9cef9fbca626ac7896b718f8c1237673db838af3e0d2",
+  "tests/v5.test.js": "9d591c590c8b10c0baecd9e0cd80f21713f57ddd6ccc68a446074c10fb368f2f",
+  "tests/v5_view.test.js": "31c2bcbf0e4fc440298d7f84b691a8e005fc3be9dc06c2e43d52c6123e3ccce1",
+  "tools/v5_benchmark.mjs": "83be3d5eb320dbd170b5e83472665df59995a7d5ddb95bcd402e3eef278c80f9",
+  "tools/v5_export.mjs": "156a1a8e438d6deb7464cb18e40fbb123b317b555479fc357ee82a574fde5198",
+  "tools/v5_partial.mjs": "35e034223394b1573e6465fb9fcb73b16ebfeb099a030ef5ce1c298b47df4e24",
+  "tools/v5_replay.mjs": "77861f409aaff521a205d6c00af0debedb5ac0360b9686345b5d1a886c928814"
+ },
+ "software": {
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.16.2",
+  "scikit_learn": "1.7.2",
+  "node": "v26.13.1"
+ },
+ "inputs": {
+  "results/v4/episodes_ca_2107.json": "a31b8281543cb325897ec05162f6117e9beb6affb421e28152243c1ce3127569",
+  "results/v4/episodes_labeled_ca.csv": "cda6fb649aaec337555c0736f25451dbe4ab1261981176756ae343d87b4e814c",
+  "results/v4/episodes_ga_9069.json": "cd3343264e361331428d60f8f6f2ef2f51e47517d82d0966ff6bd9042feb2fa1",
+  "app/data/model_b.json": "17869ebd94ab47d44f13338c33c4cc89153f45b53558e610d79acb5289f3c4a9",
+  "app/src/lib/policy.js": "077b60831c3717b27635fc70bbecf8edce4557de9231bc6d7a61af572e06c5d3",
+  "app/src/lib/decide.js": "4ac6f2be5e136c05895f70459200614d93eb00b5b0cc952494680ef6c0b55b91",
+  "app/src/v4/study.js": "51ce0ef13c2297040628ff944e6ef0d972d97f01f908a9a225a4304c7dca61da"
+ },
+ "seeds": "20261223 in every v5 script",
+ "protocol": {
+  "file": "docs/V5_PROTOCOL.md",
+  "sha256": "b53f37542c0ca5a86e7c14795efa04afe2218493e3ebccd28dcdab270593b678",
+  "locked_utc": "2026-12-23T23:40:36+00:00",
+  "note": "Written before any v5 variant was scored. Same agent wrote protocol, code and lock. No outside witness. California outcomes were already known."
+ }
+}

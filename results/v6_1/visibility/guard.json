@@ -1,0 +1,758 @@
+{
+ "question": "Is the peer-spread guard needed, at the same window length?",
+ "limits": {
+  "spread": 0.25,
+  "swing": 0.25,
+  "false_alarm_target": 0.01
+ },
+ "windows_compared": "36 with 36, 72 with 72",
+ "fit_period": {
+  "spread_guard, 36 readings": {
+   "false_alarms": 165,
+   "healthy_days": 23599,
+   "rate": 0.006991821687359634,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 9.916666666666666,
+   "mean_capped_h": 16.68279569892473,
+   "thresholds": {
+    "0": 0.15363417342613564,
+    "1": 0.11967086212093858,
+    "2": 0.13174692231099863,
+    "3": 0.1093640637217635
+   },
+   "readings_judged": 4432005
+  },
+  "spread_guard, 72 readings": {
+   "false_alarms": 209,
+   "healthy_days": 23599,
+   "rate": 0.008856307470655536,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 10.666666666666666,
+   "mean_capped_h": 16.39516129032258,
+   "thresholds": {
+    "0": 0.10949633341704602,
+    "1": 0.08827274333609167,
+    "2": 0.10208423746302875,
+    "3": 0.09797056989713537
+   },
+   "readings_judged": 4432005
+  },
+  "no_guard, 36 readings": {
+   "false_alarms": 155,
+   "healthy_days": 23599,
+   "rate": 0.006568074918428747,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 9.916666666666666,
+   "mean_capped_h": 16.639784946236556,
+   "thresholds": {
+    "0": 0.14248347167587655,
+    "1": 0.13647494159583096,
+    "2": 0.14100457624533344,
+    "3": 0.1023941378619041
+   },
+   "readings_judged": 4775535
+  },
+  "no_guard, 72 readings": {
+   "false_alarms": 254,
+   "healthy_days": 23599,
+   "rate": 0.010763167930844527,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 10.666666666666666,
+   "mean_capped_h": 16.346774193548388,
+   "thresholds": {
+    "0": 0.10233205720457939,
+    "1": 0.06733225920400245,
+    "2": 0.09563806845121918,
+    "3": 0.08814137860293991
+   },
+   "readings_judged": 4775535
+  },
+  "swing_guard, 36 readings": {
+   "false_alarms": 243,
+   "healthy_days": 23599,
+   "rate": 0.010297046485020552,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 10.166666666666666,
+   "mean_capped_h": 16.400537634408604,
+   "thresholds": {
+    "0": 0.10258919852586082,
+    "1": 0.07374118268452337,
+    "2": 0.1044618758244186,
+    "3": 0.09336495466528291
+   },
+   "readings_judged": 3651931
+  },
+  "swing_guard, 72 readings": {
+   "false_alarms": 236,
+   "healthy_days": 23599,
+   "rate": 0.010000423746768931,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 11.583333333333334,
+   "mean_capped_h": 17.95430107526882,
+   "thresholds": {
+    "0": 0.10314120245519165,
+    "1": 0.07941775986875782,
+    "2": 0.10538406074211573,
+    "3": 0.09420322673691389
+   },
+   "readings_judged": 3651931
+  },
+  "both_guards, 36 readings": {
+   "false_alarms": 234,
+   "healthy_days": 23599,
+   "rate": 0.009915674392982753,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 10.166666666666666,
+   "mean_capped_h": 16.413978494623656,
+   "thresholds": {
+    "0": 0.11020781366941662,
+    "1": 0.088628989979194,
+    "2": 0.09917429750269513,
+    "3": 0.09629064423134892
+   },
+   "readings_judged": 3417868
+  },
+  "both_guards, 72 readings": {
+   "false_alarms": 200,
+   "healthy_days": 23599,
+   "rate": 0.008474935378617737,
+   "episodes": 31,
+   "detected": 30,
+   "median_delay_h": 11.583333333333334,
+   "mean_capped_h": 17.96236559139785,
+   "thresholds": {
+    "0": 0.1117946752361118,
+    "1": 0.08944961156974318,
+    "2": 0.10029628022411391,
+    "3": 0.0902549783811008
+   },
+   "readings_judged": 3417868
+  }
+ },
+ "score_period_post_hoc": {
+  "note": "Descriptive. Looked at after every score was known. No setting is chosen from it.",
+  "methods": {
+   "spread_guard, 36 readings": {
+    "false_per_healthy_day": 0.0015795939858421577,
+    "false_alarms": 27,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 3,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.3888888888888889,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 481,
+    "alarms_on_unknown_days": 773,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9468503937007874,
+    "precision_if_unknown_all_false": 0.375487900078064,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1281
+   },
+   "spread_guard, 72 readings": {
+    "false_per_healthy_day": 0.0013455800620136898,
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 2,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.4479166666666667,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 480,
+    "alarms_on_unknown_days": 899,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9542743538767395,
+    "precision_if_unknown_all_false": 0.34236804564907275,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1402
+   },
+   "no_guard, 36 readings": {
+    "false_per_healthy_day": 0.002223132276370444,
+    "false_alarms": 38,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 3,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.3888888888888889,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 491,
+    "alarms_on_unknown_days": 910,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9281663516068053,
+    "precision_if_unknown_all_false": 0.3412091730368311,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1439
+   },
+   "no_guard, 72 readings": {
+    "false_per_healthy_day": 0.0013455800620136898,
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 2,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.4479166666666667,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 488,
+    "alarms_on_unknown_days": 927,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9549902152641878,
+    "precision_if_unknown_all_false": 0.33936022253129344,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1438
+   },
+   "swing_guard, 36 readings": {
+    "false_per_healthy_day": 0.0013455800620136898,
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 2,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.40625,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 488,
+    "alarms_on_unknown_days": 916,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9549902152641878,
+    "precision_if_unknown_all_false": 0.3419761737911703,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1427
+   },
+   "swing_guard, 72 readings": {
+    "false_per_healthy_day": 0.0013455800620136898,
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 2,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.4722222222222222,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 485,
+    "alarms_on_unknown_days": 914,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9547244094488189,
+    "precision_if_unknown_all_false": 0.3410689170182841,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1422
+   },
+   "both_guards, 36 readings": {
+    "false_per_healthy_day": 0.001228573100099456,
+    "false_alarms": 21,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 2,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.40625,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 482,
+    "alarms_on_unknown_days": 889,
+    "unknown_days": 3434,
+    "precision_known_days": 0.9582504970178927,
+    "precision_if_unknown_all_false": 0.34626436781609193,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1392
+   },
+   "both_guards, 72 readings": {
+    "false_per_healthy_day": 0.0014040835429708068,
+    "false_alarms": 24,
+    "healthy_days": 17093,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 2,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "exact_ci95": [
+     0.8235330881930346,
+     1.0
+    ],
+    "detected": {
+     "1d": 19,
+     "3d": 19,
+     "7d": 19,
+     "14d": 19
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.4722222222222222,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 479,
+    "alarms_on_unknown_days": 886,
+    "unknown_days": 3434,
+    "precision_known_days": 0.952286282306163,
+    "precision_if_unknown_all_false": 0.34485241180705545,
+    "recall_7d": 1.0,
+    "alarms_to_review": 1389
+   }
+  },
+  "paired": {
+   "spread_guard, 36 readings minus no_guard, 36 readings": {
+    "matched": true,
+    "rates": [
+     0.0015795939858421577,
+     0.002223132276370444
+    ],
+    "detected_7d_difference": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "median_delay_difference_days": {
+     "value": 0.0,
+     "ci95": [
+      -0.0034722222222222654,
+      0.00347222222222221
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "false_rate_difference": {
+     "value": -0.0006435382905282865,
+     "ci95": [
+      -0.002187838101834782,
+      0.00023185952883583296
+     ],
+     "groups": 24,
+     "draws": 4000
+    },
+    "detected_7d_difference_other_groups": {
+     "outage": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 19,
+      "draws": 4000
+     },
+     "calendar": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 14,
+      "draws": 4000
+     }
+    },
+    "only_a": [],
+    "only_b": [],
+    "lead_days_where_both_alarmed": {
+     "n": 19,
+     "b_never": 0,
+     "median": 0.0
+    },
+    "verdict": "no advantage shown"
+   },
+   "spread_guard, 36 readings minus swing_guard, 36 readings": {
+    "matched": true,
+    "rates": [
+     0.0015795939858421577,
+     0.0013455800620136898
+    ],
+    "detected_7d_difference": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "median_delay_difference_days": {
+     "value": -0.017361111111111105,
+     "ci95": [
+      -0.02430555555555558,
+      -0.015625
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "false_rate_difference": {
+     "value": 0.00023401392382846778,
+     "ci95": [
+      -0.0003571880379489277,
+      0.0011089104316888154
+     ],
+     "groups": 24,
+     "draws": 4000
+    },
+    "detected_7d_difference_other_groups": {
+     "outage": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 19,
+      "draws": 4000
+     },
+     "calendar": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 14,
+      "draws": 4000
+     }
+    },
+    "only_a": [],
+    "only_b": [],
+    "lead_days_where_both_alarmed": {
+     "n": 19,
+     "b_never": 0,
+     "median": 0.020833333333333315
+    },
+    "verdict": "advantage"
+   },
+   "spread_guard, 36 readings minus both_guards, 36 readings": {
+    "matched": true,
+    "rates": [
+     0.0015795939858421577,
+     0.001228573100099456
+    ],
+    "detected_7d_difference": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "median_delay_difference_days": {
+     "value": -0.017361111111111105,
+     "ci95": [
+      -0.02430555555555558,
+      -0.015625
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "false_rate_difference": {
+     "value": 0.0003510208857427017,
+     "ci95": [
+      -0.00017401695130734674,
+      0.0011150137673249538
+     ],
+     "groups": 24,
+     "draws": 4000
+    },
+    "detected_7d_difference_other_groups": {
+     "outage": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 19,
+      "draws": 4000
+     },
+     "calendar": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 14,
+      "draws": 4000
+     }
+    },
+    "only_a": [],
+    "only_b": [],
+    "lead_days_where_both_alarmed": {
+     "n": 19,
+     "b_never": 0,
+     "median": 0.020833333333333315
+    },
+    "verdict": "advantage"
+   },
+   "spread_guard, 72 readings minus no_guard, 72 readings": {
+    "matched": true,
+    "rates": [
+     0.0013455800620136898,
+     0.0013455800620136898
+    ],
+    "detected_7d_difference": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "median_delay_difference_days": {
+     "value": 0.0,
+     "ci95": [
+      -0.00347222222222221,
+      0.00347222222222221
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "false_rate_difference": {
+     "value": 0.0,
+     "ci95": [
+      -0.00023695805558447922,
+      0.00023179436683901848
+     ],
+     "groups": 24,
+     "draws": 4000
+    },
+    "detected_7d_difference_other_groups": {
+     "outage": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 19,
+      "draws": 4000
+     },
+     "calendar": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 14,
+      "draws": 4000
+     }
+    },
+    "only_a": [],
+    "only_b": [],
+    "lead_days_where_both_alarmed": {
+     "n": 19,
+     "b_never": 0,
+     "median": 0.0
+    },
+    "verdict": "no advantage shown"
+   },
+   "spread_guard, 72 readings minus swing_guard, 72 readings": {
+    "matched": true,
+    "rates": [
+     0.0013455800620136898,
+     0.0013455800620136898
+    ],
+    "detected_7d_difference": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "median_delay_difference_days": {
+     "value": -0.024305555555555525,
+     "ci95": [
+      -0.02777777777777779,
+      -0.017361111111111105
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "false_rate_difference": {
+     "value": 0.0,
+     "ci95": [
+      -0.0004662942266865206,
+      0.00039164081316079533
+     ],
+     "groups": 24,
+     "draws": 4000
+    },
+    "detected_7d_difference_other_groups": {
+     "outage": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 19,
+      "draws": 4000
+     },
+     "calendar": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 14,
+      "draws": 4000
+     }
+    },
+    "only_a": [],
+    "only_b": [],
+    "lead_days_where_both_alarmed": {
+     "n": 19,
+     "b_never": 0,
+     "median": 0.020833333333333315
+    },
+    "verdict": "advantage"
+   },
+   "spread_guard, 72 readings minus both_guards, 72 readings": {
+    "matched": true,
+    "rates": [
+     0.0013455800620136898,
+     0.0014040835429708068
+    ],
+    "detected_7d_difference": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "median_delay_difference_days": {
+     "value": -0.024305555555555525,
+     "ci95": [
+      -0.02777777777777779,
+      -0.017361111111111105
+     ],
+     "groups": 14,
+     "draws": 4000
+    },
+    "false_rate_difference": {
+     "value": -5.8503480957116946e-05,
+     "ci95": [
+      -0.0004114422330952381,
+      0.00028737366344581467
+     ],
+     "groups": 24,
+     "draws": 4000
+    },
+    "detected_7d_difference_other_groups": {
+     "outage": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 19,
+      "draws": 4000
+     },
+     "calendar": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "groups": 14,
+      "draws": 4000
+     }
+    },
+    "only_a": [],
+    "only_b": [],
+    "lead_days_where_both_alarmed": {
+     "n": 19,
+     "b_never": 0,
+     "median": 0.020833333333333315
+    },
+    "verdict": "advantage"
+   }
+  }
+ }
+}

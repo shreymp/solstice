@@ -1,0 +1,18 @@
+{
+ "2.0": {
+  "shade_false": 2,
+  "usable": 3.34
+ },
+ "3.0": {
+  "shade_false": 2,
+  "usable": 3.53
+ },
+ "5.0": {
+  "shade_false": 2,
+  "usable": 3.93
+ },
+ "7.0": {
+  "shade_false": 8,
+  "usable": 4.01
+ }
+}

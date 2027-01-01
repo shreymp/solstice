@@ -1,0 +1,94 @@
+{
+ "session": 1661180400,
+ "picked": "Of the Mondays in the study with at least six inverters open and two ready to close, this is one of two. It was picked because its tickets ended differently.",
+ "tickets": [
+  {
+   "key": "queue-1",
+   "id": "ca_2107:0:504702",
+   "unit": 1,
+   "opened": 1660596000,
+   "stops_in_ticket": 2,
+   "alert": 1660931100,
+   "clear": 1661008500,
+   "stopped_with": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "key": "queue-2",
+   "id": "ca_2107:1:504700",
+   "unit": 2,
+   "opened": 1660596300,
+   "stops_in_ticket": 2,
+   "alert": 1660930500,
+   "clear": 1660959300,
+   "stopped_with": [
+    1,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "key": "queue-4",
+   "id": "ca_2107:3:504700",
+   "unit": 4,
+   "opened": 1660596000,
+   "stops_in_ticket": 2,
+   "alert": 1660930500,
+   "clear": 1661008200,
+   "stopped_with": [
+    1,
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "key": "queue-6",
+   "id": "ca_2107:5:504996",
+   "unit": 6,
+   "opened": 1660595100,
+   "stops_in_ticket": 3,
+   "alert": 1661019300,
+   "clear": 1661039100,
+   "stopped_with": []
+  },
+  {
+   "key": "queue-7",
+   "id": "ca_2107:6:504680",
+   "unit": 7,
+   "opened": 1660594800,
+   "stops_in_ticket": 2,
+   "alert": 1660924500,
+   "clear": 1661039400,
+   "stopped_with": []
+  },
+  {
+   "key": "queue-11",
+   "id": "ca_2107:10:503870",
+   "unit": 11,
+   "opened": 1660681500,
+   "stops_in_ticket": 1,
+   "alert": 1660681500,
+   "clear": 1660685100,
+   "stopped_with": [
+    12
+   ]
+  },
+  {
+   "key": "queue-12",
+   "id": "ca_2107:11:503873",
+   "unit": 12,
+   "opened": 1660682400,
+   "stops_in_ticket": 1,
+   "alert": 1660682400,
+   "clear": 1660685700,
+   "stopped_with": [
+    11
+   ]
+  }
+ ]
+}

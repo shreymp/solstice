@@ -1,0 +1,373 @@
+{
+ "native": {
+  "exclusions": {
+   "sensor minutes": 752204,
+   "low light (<100 W/m2 or sun <10 deg)": 458097,
+   "impossible (diffuse > global)": 1,
+   "no reference power or history": 62197
+  },
+  "split_days": {
+   "train": [
+    "2021-11-09",
+    "2022-10-13",
+    237
+   ],
+   "tune": [
+    "2022-10-21",
+    "2022-12-11",
+    52
+   ],
+   "cal": [
+    "2022-12-19",
+    "2023-02-13",
+    33
+   ],
+   "test": [
+    "2023-02-21",
+    "2023-04-13",
+    52
+   ]
+  },
+  "intervention_days_removed": 23,
+  "conformal": 0.007597390844173077,
+  "la_reunion_test": {
+   "boosted trees": {
+    "mae_pp": 5.545765395261936,
+    "day_mae_ci_pp": [
+     5.056523880477674,
+     6.203930496915568
+    ],
+    "bias_pp": -1.6390940917567294,
+    "share_error_over_20pp": 0.060394173093401886,
+    "rows": 29175,
+    "days": 52,
+    "coverage90": 0.859948586118252,
+    "mean_width_pp": 22.073203023562524
+   },
+   "solar angle and power lookup": {
+    "mae_pp": 9.203838348388672,
+    "day_mae_ci_pp": [
+     8.433649502694607,
+     10.013440046459436
+    ],
+    "bias_pp": -0.6779963374137878,
+    "share_error_over_20pp": 0.13600685518423308,
+    "rows": 29175,
+    "days": 52
+   },
+   "ridge regression": {
+    "mae_pp": 12.766709481182414,
+    "day_mae_ci_pp": [
+     12.089155408833406,
+     13.495020733329788
+    ],
+    "bias_pp": -3.0535922367099335,
+    "share_error_over_20pp": 0.1642159383033419,
+    "rows": 29175,
+    "days": 52
+   },
+   "recent variability rule": {
+    "mae_pp": 24.610639572143555,
+    "day_mae_ci_pp": [
+     23.257788829505444,
+     26.85736745595932
+    ],
+    "bias_pp": -1.5736110210418701,
+    "share_error_over_20pp": 0.45844044558697516,
+    "rows": 29175,
+    "days": 52
+   }
+  }
+ },
+ "fast": {
+  "exclusions": {
+   "sensor minutes": 752204,
+   "low light (<100 W/m2 or sun <10 deg)": 458097,
+   "impossible (diffuse > global)": 1,
+   "no reference power or history": 62197
+  },
+  "split_days": {
+   "train": [
+    "2021-11-09",
+    "2022-10-13",
+    237
+   ],
+   "tune": [
+    "2022-10-21",
+    "2022-12-11",
+    52
+   ],
+   "cal": [
+    "2022-12-19",
+    "2023-02-13",
+    33
+   ],
+   "test": [
+    "2023-02-21",
+    "2023-04-13",
+    52
+   ]
+  },
+  "intervention_days_removed": 23,
+  "conformal": 0.006715131105720941,
+  "la_reunion_test": {
+   "boosted trees": {
+    "mae_pp": 5.841840668844989,
+    "day_mae_ci_pp": [
+     5.335605284157149,
+     6.509536634144142
+    ],
+    "bias_pp": -1.802344444573757,
+    "share_error_over_20pp": 0.06721508140531277,
+    "rows": 29175,
+    "days": 52,
+    "coverage90": 0.8494258783204799,
+    "mean_width_pp": 23.5936143722504
+   },
+   "solar angle and power lookup": {
+    "mae_pp": 9.203838348388672,
+    "day_mae_ci_pp": [
+     8.433649502694607,
+     10.013440046459436
+    ],
+    "bias_pp": -0.6779963374137878,
+    "share_error_over_20pp": 0.13600685518423308,
+    "rows": 29175,
+    "days": 52
+   },
+   "ridge regression": {
+    "mae_pp": 12.914197387827485,
+    "day_mae_ci_pp": [
+     12.229104881698749,
+     13.670501057953608
+    ],
+    "bias_pp": -2.9047031753080894,
+    "share_error_over_20pp": 0.1699400171379606,
+    "rows": 29175,
+    "days": 52
+   },
+   "recent variability rule": {
+    "mae_pp": 24.610639572143555,
+    "day_mae_ci_pp": [
+     23.257788829505444,
+     26.85736745595932
+    ],
+    "bias_pp": -1.5736110210418701,
+    "share_error_over_20pp": 0.45844044558697516,
+    "rows": 29175,
+    "days": 52
+   }
+  },
+  "maryland_exclusions": {
+   "sun-up minutes": 721564,
+   "kept": 677658,
+   "failed beam+diffuse=global check": 21910
+  },
+  "maryland_transfer": {
+   "boosted trees": {
+    "mae_pp": 14.513370801458045,
+    "day_mae_ci_pp": [
+     13.337952914320866,
+     14.36531168457483
+    ],
+    "bias_pp": 1.9228657646987124,
+    "share_error_over_20pp": 0.2087525,
+    "rows": 400000,
+    "days": 1371,
+    "coverage90": 0.445765,
+    "mean_width_pp": 25.519544515675534
+   },
+   "solar angle and power lookup": {
+    "mae_pp": 17.291269786506756,
+    "day_mae_ci_pp": [
+     16.123545548508584,
+     17.082820773668743
+    ],
+    "bias_pp": 4.313049970950722,
+    "share_error_over_20pp": 0.2610325,
+    "rows": 400000,
+    "days": 1371
+   },
+   "ridge regression": {
+    "mae_pp": 19.574093424147016,
+    "day_mae_ci_pp": [
+     18.936369820733027,
+     20.007965291197234
+    ],
+    "bias_pp": 6.956940342315791,
+    "share_error_over_20pp": 0.350685,
+    "rows": 400000,
+    "days": 1371
+   },
+   "recent variability rule": {
+    "mae_pp": 27.338414073591856,
+    "day_mae_ci_pp": [
+     29.088745385100275,
+     30.677231044986573
+    ],
+    "bias_pp": 5.649534973930359,
+    "share_error_over_20pp": 0.49321,
+    "rows": 400000,
+    "days": 1371
+   }
+  },
+  "maryland_mae_pp_by_brightness": {
+   "(100, 300]": 14.11,
+   "(300, 600]": 15.96,
+   "(600, 900]": 14.04,
+   "(900, 1500]": 13.35
+  },
+  "maryland_mae_pp_by_quarter": {
+   "Q1": 11.46,
+   "Q2": 14.08,
+   "Q3": 16.52,
+   "Q4": 14.9
+  }
+ },
+ "coarse": {
+  "exclusions": {
+   "sensor minutes": 150495,
+   "low light (<100 W/m2 or sun <10 deg)": 91509,
+   "impossible (diffuse > global)": 0,
+   "no reference power or history": 12490
+  },
+  "split_days": {
+   "train": [
+    "2021-11-09",
+    "2022-10-13",
+    237
+   ],
+   "tune": [
+    "2022-10-21",
+    "2022-12-11",
+    52
+   ],
+   "cal": [
+    "2022-12-19",
+    "2023-02-13",
+    33
+   ],
+   "test": [
+    "2023-02-21",
+    "2023-04-13",
+    52
+   ]
+  },
+  "intervention_days_removed": 23,
+  "conformal": 0.012017932811856424,
+  "la_reunion_test": {
+   "boosted trees": {
+    "mae_pp": 6.618895379808512,
+    "day_mae_ci_pp": [
+     6.076064965963762,
+     7.265203565546274
+    ],
+    "bias_pp": -2.0312494596655606,
+    "share_error_over_20pp": 0.08127027488475329,
+    "rows": 5857,
+    "days": 52,
+    "coverage90": 0.8869728529964146,
+    "mean_width_pp": 27.032032812643276
+   },
+   "solar angle and power lookup": {
+    "mae_pp": 9.394803047180176,
+    "day_mae_ci_pp": [
+     8.567635826766491,
+     10.294147506356238
+    ],
+    "bias_pp": -0.9494839310646057,
+    "share_error_over_20pp": 0.1570770018780946,
+    "rows": 5857,
+    "days": 52
+   },
+   "ridge regression": {
+    "mae_pp": 12.827690395708203,
+    "day_mae_ci_pp": [
+     12.090247175342888,
+     13.549786645579594
+    ],
+    "bias_pp": -3.3870551877801756,
+    "share_error_over_20pp": 0.16988219224859144,
+    "rows": 5857,
+    "days": 52
+   },
+   "recent variability rule": {
+    "mae_pp": 23.250036239624023,
+    "day_mae_ci_pp": [
+     21.617548279464245,
+     25.706671997904778
+    ],
+    "bias_pp": 1.4523789882659912,
+    "share_error_over_20pp": 0.4710602697626771,
+    "rows": 5857,
+    "days": 52
+   }
+  },
+  "maryland_exclusions": {
+   "sun-up minutes": 144247,
+   "kept": 136332,
+   "failed beam+diffuse=global check": 3472
+  },
+  "maryland_transfer": {
+   "boosted trees": {
+    "mae_pp": 13.66338220816519,
+    "day_mae_ci_pp": [
+     12.600369724313198,
+     13.628855840538662
+    ],
+    "bias_pp": 0.9621327830976849,
+    "share_error_over_20pp": 0.20565237801836692,
+    "rows": 136332,
+    "days": 1367,
+    "coverage90": 0.529648211718452,
+    "mean_width_pp": 29.35462182786312
+   },
+   "solar angle and power lookup": {
+    "mae_pp": 16.2660877956769,
+    "day_mae_ci_pp": [
+     15.179346055757744,
+     16.08094890912964
+    ],
+    "bias_pp": 3.0323579483932024,
+    "share_error_over_20pp": 0.28633776369451047,
+    "rows": 136332,
+    "days": 1367
+   },
+   "ridge regression": {
+    "mae_pp": 17.720602106252827,
+    "day_mae_ci_pp": [
+     16.95386699379356,
+     18.002157116899788
+    ],
+    "bias_pp": 5.281327352189235,
+    "share_error_over_20pp": 0.31662412346331015,
+    "rows": 136332,
+    "days": 1367
+   },
+   "recent variability rule": {
+    "mae_pp": 27.166352878149958,
+    "day_mae_ci_pp": [
+     29.76998561628381,
+     31.650998981545307
+    ],
+    "bias_pp": 9.003798970045676,
+    "share_error_over_20pp": 0.5198045946659625,
+    "rows": 136332,
+    "days": 1367
+   }
+  },
+  "maryland_mae_pp_by_brightness": {
+   "(100, 300]": 13.08,
+   "(300, 600]": 14.95,
+   "(600, 900]": 13.48,
+   "(900, 1500]": 12.52
+  },
+  "maryland_mae_pp_by_quarter": {
+   "Q1": 10.6,
+   "Q2": 13.61,
+   "Q3": 15.67,
+   "Q4": 13.41
+  }
+ },
+ "runtime_s": 93
+}

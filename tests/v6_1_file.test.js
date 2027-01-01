@@ -1,0 +1,47 @@
+// The file page, item 8: one read per file, columns set by hand, nothing late or old can come back, settings fixed when a scan starts.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+class El { constructor(tag) { this.tag = tag; this.kids = []; this.attrs = {}; this.on = {}; this.isConnected = true; } setAttribute(k, v) { this.attrs[k] = String(v); } getAttribute(k) { return this.attrs[k]; } addEventListener(k, f) { this.on[k] = f; } append(...k) { this.kids.push(...k); } replaceChildren(...k) { this.kids = k.filter((x) => x !== null); } focus() {} get value() { return this.attrs.value ?? ""; } set value(v) { this.attrs.value = String(v); }
+  get textContent() { return this.kids.map((k) => (k instanceof El ? k.textContent : String(k))).join(" "); } set textContent(v) { this.kids = [v]; } all(f) { return this.kids.flatMap((k) => (k instanceof El ? [...(f(k) ? [k] : []), ...k.all(f)] : [])); } }
+globalThis.SVGElement = class {}; globalThis.location = { hash: "" }; const live = new El("div"); globalThis.document = { createElement: (t) => new El(t), createElementNS: (n, t) => new El(t), getElementById: () => live };
+const app = (p) => readFileSync(new URL("../app/" + p, import.meta.url), "utf8"), json = (p) => ({ ok: true, json: async () => JSON.parse(app(p)), text: async () => app(p) }); globalThis.fetch = async (p) => json(p);
+const { filePage } = await import("../app/src/v6/file.js"), { ENGINES } = await import("../app/src/v6/engines.js"), { forget, has, keep, openCase } = await import("../app/src/v6/data.js");
+const sample = app("data/v6_1/samples/sample.csv"), id = (n, x) => n.all((e) => e.attrs.id === x)[0], button = (n, words) => n.all((x) => x.tag === "button" && x.textContent.trim().startsWith(words))[0], tick = () => new Promise((r) => setTimeout(r, 5));
+const later = () => { let go; const p = new Promise((r) => { go = r; }); return [p, go]; }, file = (text, name = "my farm.csv") => ({ name, size: text.length, text: async () => text });
+const choose = (n, f) => { const x = id(n, "v6csv"); x.value = "C:\\fakepath\\x.csv"; x.files = [f]; return x.on.change({ target: x }); }, set = (n, k, v) => { const e = id(n, `v6${k}`); e.value = v; e.on.change({ target: e }); };
+const fill = (n) => { for (const [k, v] of [["unit", "kW"], ["tz", "America/Los_Angeles"], ["rated", "37.2"], ["lat", "38.9963"], ["lon", "-122.1341"]]) set(n, k, v); }, ready = async (text = sample) => { const n = filePage(); await choose(n, file(text)); fill(n); assert.ok(n.textContent.includes("Ready to scan"), n.textContent); return n; };
+
+test("the same file can be picked again, and an old recording goes at once", async () => {
+  keep({ c: { key: "yours", upload: { name: "old.csv" } } }); const n = filePage(), [text, give] = later(), done = choose(n, { name: "new.csv", size: 9, text: () => text }); assert.equal(has("yours"), false, "the old recording is dropped before the new file is read"); assert.equal(id(n, "v6csv").value, "", "the input is empty again"); give(sample); await done; assert.ok(n.textContent.includes("new.csv"));
+});
+test("a slow read never replaces a newer file or a page the visitor left", async () => {
+  const n = filePage(), [slow, give] = later(), a = choose(n, { name: "slow.csv", size: 9, text: () => slow }); await choose(n, file(sample, "quick.csv")); give(sample); await a; assert.ok(n.textContent.includes("quick.csv") && !n.textContent.includes("slow.csv"));
+  const [s3, g3] = later(), c = choose(n, { name: "slow3.csv", size: 9, text: () => s3 }); n.isConnected = false; keep({ c: { key: "yours", upload: { name: "kept.csv" } } }); g3(sample); await c; assert.ok(!n.textContent.includes("slow3.csv")); assert.ok(has("yours"), "a late read must not drop a recording made elsewhere"); forget("yours");
+});
+test("a slow sample never replaces a newer file", async () => { const n = filePage(), [r, give] = later(), was = globalThis.fetch; globalThis.fetch = () => r; const a = button(n, "Try a sample").on.click(); await choose(n, file(sample, "mine.csv")); give(json("data/v6_1/samples/sample.csv")); await a; await tick(); globalThis.fetch = was; assert.ok(n.textContent.includes("mine.csv") && !n.textContent.includes("sample.csv")); });
+test("a file that cannot be read, is too big or is no table says so", async () => {
+  const n = filePage(); await choose(n, { name: "x.csv", size: 9, text: async () => { throw new Error("moved"); } }); assert.match(n.textContent, /x\.csv could not be read \(moved\)/); await choose(n, { name: "big.csv", size: 41e6, text: async () => assert.fail("read it") }); assert.match(n.textContent, /over 40 MB/); await choose(n, file("hello")); assert.match(n.textContent, /does not look like a table/);
+});
+test("a scan uses the settings of the moment it was started", async () => {
+  forget("yours"); location.hash = ""; const n = await ready(), was = ENGINES.detect, [wait, give] = later(); ENGINES.detect = () => wait.then(was); set(n, "circuit", "4"); const go = button(n, "Scan this circuit"), run = go.on.click(); assert.equal(go.disabled, true); set(n, "circuit", "1"); set(n, "tilt", "60"); id(n, "v6role9").value = "skip"; id(n, "v6role9").on.change({ target: id(n, "v6role9") }); give(); await run; ENGINES.detect = was;
+  const { c } = await openCase("yours"); assert.deepEqual([c.unit, c.upload.circuit, c.upload.settings.tilt, c.upload.settings.roles[9]], ["Inverter E kW", 4, 20, "power"]); assert.equal(location.hash, "#/v6/case/yours");
+});
+test("clearing or replacing the file while a scan starts stops that scan", async () => {
+  for (const stop of [(n) => button(n, "Clear the file").on.click(), (n) => choose(n, file(sample, "other.csv")), (n) => { n.isConnected = false; }]) { forget("yours"); location.hash = "#/v6/file"; const n = await ready(), was = ENGINES.detect, [wait, give] = later(); ENGINES.detect = () => wait.then(was); const run = button(n, "Scan this circuit").on.click(); await stop(n); give(); await run; ENGINES.detect = was; assert.equal(has("yours"), false); assert.equal(location.hash, "#/v6/file"); }
+});
+test("a scan that fails says why and can be tried again", async () => { forget("yours"); const n = await ready(), was = ENGINES.spec; ENGINES.spec = async () => { throw new Error("gone"); }; await button(n, "Scan this circuit").on.click(); ENGINES.spec = was; assert.match(n.textContent, /The scan could not start: The v6 spec file did not load \(gone\)/); assert.equal(button(n, "Scan this circuit").disabled, false); });
+test("columns can be set by hand, with the first rows as read, and nothing shifts", async () => {
+  const n = await ready(); for (const x of ["Inverter A kW", "2022-06-15 00:00", "2022-06-15 00:10"]) assert.ok(n.textContent.includes(x), x); for (let i = 0; i < 10; i++) { const e = id(n, `v6role${i}`); assert.match(e.attrs["aria-label"], /^Use .+ as$/); assert.deepEqual(e.kids.map((o) => o.textContent), ["Time", "Circuit power", "Total light", "Not used"]); }
+  const role = (i, v) => { const e = id(n, `v6role${i}`); e.value = v; e.on.change({ target: e }); }; set(n, "rated", "31, 32, 33, 34, 35, 36, 37, 38, 39"); set(n, "circuit", "4"); role(1, "skip"); const picked = id(n, "v6circuit").kids.find((o) => o.selected || "selected" in o.attrs); assert.equal(picked.textContent, "Inverter E kW", "still the same circuit"); assert.equal(id(n, "v6rated").value, "32, 33, 34, 35, 36, 37, 38, 39");
+  role(1, "power"); assert.ok(n.textContent.includes("Enter the rated power of Inverter A kW")); role(0, "skip"); assert.ok(n.textContent.includes("Choose which column holds the time")); role(0, "time"); assert.ok(!n.textContent.includes("Choose which column holds the time"));
+});
+test("an edit never replaces the field, list or button a visitor may be on", async () => {
+  const n = await ready(), ids = ["unit", "tz", "rated", "lat", "lon", "tilt", "azimuth", "role0", "role3", "circuit", "start"].map((x) => `v6${x}`), was = ids.map((x) => id(n, x)), go = button(n, "Scan this circuit"); set(n, "tilt", "26"); set(n, "circuit", "2"); set(n, "azimuth", "170"); ids.forEach((x, i) => assert.equal(id(n, x), was[i], x)); assert.equal(button(n, "Scan this circuit"), go);
+  forget("yours"); set(n, "tilt", "33"); await go.on.click(); assert.equal((await openCase("yours")).c.upload.settings.tilt, 33, "a click right after an edit scans with the edit"); set(n, "unit", ""); assert.equal(go.hidden, true); assert.ok(n.textContent.includes("Fix this first")); forget("yours");
+});
+test("a file is parsed once, and picking a circuit or a day does not check it again", async () => {
+  const n = await ready(), was = String.prototype.replace; let parses = 0; String.prototype.replace = function (...a) { if (this.length > 1e5) parses++; return was.apply(this, a); }; const time = (f) => { const t = performance.now(); f(); return performance.now() - t; };
+  const change = time(() => set(n, "tilt", "26")), pick = Math.min(...["3", "4", "5"].map((x) => time(() => set(n, "circuit", x)))); String.prototype.replace = was; assert.equal(parses, 0, "the text was parsed again"); assert.ok(pick < change / 2, `picking a circuit took ${pick} ms, a new setting ${change} ms`);
+});
+test("the page says what an export holds and that nothing is sent", async () => { const t = filePage().textContent; assert.match(t, /never sent anywhere/); assert.match(t, /“Export for replay” is exact, so it holds the file name, your site’s location, the ratings/); assert.match(t, /“Export for sharing” is redacted/); });

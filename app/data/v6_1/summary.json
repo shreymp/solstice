@@ -1,0 +1,527 @@
+{
+ "retest_note": "This retest uses no trained model. In the study it recognized 18 of 23 real returns, and the older v5 rule recognized 20. So it is stricter, not better, at recognizing real returns.",
+ "status": "scored",
+ "headline": "v6 did not beat the simple rules.",
+ "lead": "It found lost strings a day sooner than one change detector, but showed no clear difference from a better built one. It showed no gain over a copy with no trained model when judging recoveries.",
+ "status_note": "Development data. Same team, outcomes partly known, no outside witness. Not a blind test. The scoring rules were first locked at 2026-12-27 01:43 UTC, before any v6 method was scored. The lock file has 4 later entries, each dated with its reason. The last came after the first scores.",
+ "questions": [
+  {
+   "id": "detect",
+   "ask": "Does v6 find a lost string better than a simple rule?",
+   "outcome": "no",
+   "answer": "No. It won 1 of 2 planned comparisons, and a fairer rival then showed no clear difference.",
+   "short": "It found lost strings a day sooner than one change detector, but showed no clear difference from a better built one.",
+   "say": "19 losses on 14 inverters at one California farm, dated from DC current. The rival is the simple rule that did best on earlier data, a change detector. The ordinary 10% alarm was faster than v6, by about 2 hours. It also raised 1,462 false alarms, against 22 for v6. 901 of v6's 1,404 alarms fell on days outside the labelled losses that were not clearly healthy. On 795 of them DC current was also about one string low. Simpler versions of v6 were faster than v6 at a similar false alarm rate: “Fixed window of 36 readings”, by about 1.3 hours, and “Judged against its own usual share”, by about 1.3 hours. After the scores were seen, the change detector was tuned again. v6's lead over it fell to about 1.7 hours, though that version raised 61 false alarms. A reviewer who had not built v6 then found why the rival was slow. Its running sum could climb far past its own limit, so it kept ringing after a long loss had ended. Tuning made up for that with a high limit, and it then could not flag any of the 19 on the first day. Capped at its limit and tuned on earlier data, it found 19 of 19 in 10.6 hours with 30 false alarms. v6 was 5 minutes slower (95% range 10 faster to 35 slower). No advantage was shown. That does not prove the two are equal.",
+   "table": {
+    "caption": "Time runs from midnight of the first labelled day. A false alarm is one on a day when DC current was healthy.",
+    "head": [
+     "Method",
+     "Found within 7 days",
+     "Typical time to alarm",
+     "False alarms, of healthy inverter-days",
+     "Alarms a person must read"
+    ],
+    "rows": [
+     [
+      "v6, strict, set on other inverters (the scored one)",
+      "19 of 19",
+      "11 h",
+      "22 of 17,093",
+      "1,404"
+     ],
+     [
+      "v6 exactly as shipped, set on all inverters’ earlier data",
+      "19 of 19",
+      "11 h",
+      "24 of 17,093",
+      "1,403"
+     ],
+     [
+      "Change detector as first planned, strict",
+      "19 of 19",
+      "35 h",
+      "21 of 17,093",
+      "1,394"
+     ],
+     [
+      "Change detector, capped by the reviewer, strict",
+      "19 of 19",
+      "11 h",
+      "30 of 17,093",
+      "1,440"
+     ],
+     [
+      "v6, loose setting, boosted trees",
+      "19 of 19",
+      "9 h",
+      "445 of 17,093",
+      "1,838"
+     ],
+     [
+      "The plain rule, loose",
+      "19 of 19",
+      "9 h",
+      "1,377 of 17,093",
+      "2,782"
+     ],
+     [
+      "Change detector, loose",
+      "19 of 19",
+      "10 h",
+      "199 of 17,093",
+      "1,642"
+     ],
+     [
+      "Ordinary alarm, 10% for 15 minutes",
+      "19 of 19",
+      "9 h",
+      "1,462 of 17,093",
+      "3,510"
+     ],
+     [
+      "Daily energy, 10% low",
+      "19 of 19",
+      "24 h",
+      "467 of 17,093",
+      "2,324"
+     ]
+    ]
+   },
+   "range": "v6 and the planned change detector match each other, but both missed the target of one false alarm per 100 inverter-days by about 8 times, on the quiet side. If the plan meant matching to that target, there was no matched comparison at all. Strict setting, v6 minus the planned change detector. Losses found: 0 points (95% range 0 points to 0 points). Time to alarm: -1.02 days (95% range -1.07 days to -0.98 days). Loose setting: the two gave very different false alarm rates, so the rule set in advance allows no winner. Averaged over every false alarm rate both can reach, the plain rule found 0.1 points more losses, which is no real difference.",
+   "more": {
+    "caption": "The strict setting again, with one part of v6 swapped. v6 picks its own window length and uses no trained model.",
+    "head": [
+     "Version",
+     "Found within 7 days",
+     "Typical time to alarm",
+     "False alarms, of healthy inverter-days",
+     "Against v6"
+    ],
+    "rows": [
+     [
+      "Fixed window of 36 readings",
+      "19 of 19",
+      "9 h",
+      "27 of 17,093",
+      "Faster than v6"
+     ],
+     [
+      "Judged against its own usual share",
+      "19 of 19",
+      "9 h",
+      "26 of 17,093",
+      "Faster than v6"
+     ],
+     [
+      "No check that neighbors agree",
+      "19 of 19",
+      "9 h",
+      "38 of 17,093",
+      "False alarm rates too different to compare"
+     ],
+     [
+      "Full stops left in",
+      "7 of 19",
+      "Over half missed",
+      "67 of 17,093",
+      "False alarm rates too different to compare"
+     ],
+     [
+      "Model C, simple classifier",
+      "19 of 19",
+      "12 h",
+      "16 of 17,093",
+      "No clear difference"
+     ],
+     [
+      "Model C, boosted trees",
+      "19 of 19",
+      "10 h",
+      "36 of 17,093",
+      "False alarm rates too different to compare"
+     ],
+     [
+      "Model C, boosted trees with Model B",
+      "19 of 19",
+      "10 h",
+      "28 of 17,093",
+      "No clear difference"
+     ]
+    ]
+   },
+   "note": "v6's detector is itself a simple rule: the middle shortfall over the last few hours of usable readings. No trained model runs in the one that ships, and only its strict setting is used. Two versions are counted, and their numbers must not be mixed: the scored one gave 22 false alarms and 1,404 alarms to read, 901 of them on unclear days. The shipped one gave 24, 1,403 and 899. If a gap of 3 or more missing days ends a loss, the same 19 losses and 22 false alarms remain."
+  },
+  {
+   "id": "recover",
+   "ask": "Does v6 judge a recovery better than a simple rule?",
+   "outcome": "no",
+   "answer": "No. The app uses the copy with no trained model.",
+   "short": "It showed no gain over a copy with no trained model when judging recoveries.",
+   "say": "A copy of v6 with every trained model taken out caught the same continuing losses and recognized the same number of returns. The two differ on the 29 unclear Maryland alerts: v6 held 28 and closed 0, the copy held 27 and closed 1. v6 caught 348 of 348 continuing losses in Maryland. The best fixed band that closed none of them by mistake caught 342. A plain seven-day watch for a 10% loss also caught 348 and recognized 17 of 23 California returns. It needs 7.0 days for that, where v6 typically needs 0.9. In California v6 recognized 18 of 23 returns, and the older v5 rule recognized 20. The retest page runs the copy with no trained model.",
+   "table": {
+    "caption": "Continuing losses: 348 alerts from one shaded circuit in Maryland, 7 in California. Returns: 23 in California.",
+    "head": [
+     "Method",
+     "Maryland losses caught",
+     "Continuing losses wrongly closed",
+     "California returns recognized",
+     "Unclear Maryland alerts held for a person",
+     "Not decided in seven days",
+     "Typical wait before a return is recognized"
+    ],
+    "rows": [
+     [
+      "v6",
+      "348 of 348",
+      "0",
+      "18 of 23",
+      "28 of 29",
+      "1",
+      "0.9 days"
+     ],
+     [
+      "v6 with no trained model",
+      "348 of 348",
+      "0",
+      "18 of 23",
+      "27 of 29",
+      "1",
+      "0.9 days"
+     ],
+     [
+      "v5 learned range, neighbor brightness",
+      "336 of 348",
+      "0",
+      "20 of 23",
+      "24 of 29",
+      "12",
+      "0.9 days"
+     ],
+     [
+      "Fixed band, 0.5%",
+      "342 of 348",
+      "0",
+      "18 of 23",
+      "25 of 29",
+      "6",
+      "0.9 days"
+     ],
+     [
+      "Watch five days for any 10% loss",
+      "344 of 348",
+      "4",
+      "18 of 23",
+      "24 of 29",
+      "0",
+      "5.0 days"
+     ],
+     [
+      "Watch seven days for any 10% loss, then three normal readings",
+      "348 of 348",
+      "0",
+      "17 of 23",
+      "28 of 29",
+      "1",
+      "7.0 days"
+     ],
+     [
+      "Accept after 30 minutes of return and three more normal readings",
+      "0 of 348",
+      "350",
+      "23 of 23",
+      "0 of 29",
+      "4",
+      "0.0 days"
+     ],
+     [
+      "Accept at the clearing",
+      "0 of 348",
+      "355",
+      "23 of 23",
+      "0 of 29",
+      "0",
+      "0.0 days"
+     ]
+    ]
+   },
+   "range": "v6 minus the 0.5% band, Maryland losses caught: 1.7 points (95% range 0.5 points to 3.2 points). v6 minus v5, California returns recognized: -8.7 points (95% range -19 points to 0 points).",
+   "note": "Maryland's label means the loss was seen again within seven days, so any seven-day watch finds it almost by definition. Without its own seven-day watch, the copy that the app runs catches 318, fewer than v5. The seven-day watch held 284 of the 348, and a low retest held the other 64. All 348 come from 1 circuit on 1 building over 92 weeks. 86 of them cleared the same day, and in only 33 of those did an instrument see the direct sun go. An earlier version of this page said that the plain seven-day watch recognized 0 returns. That was our error: the study stopped it before its last check. “Not decided” and “wrongly closed” are a person's work and a person's risk. We never timed anyone doing it."
+  },
+  {
+   "id": "trials",
+   "ask": "Can it see a fault someone made on purpose?",
+   "outcome": null,
+   "answer": "Yes, at one small plant.",
+   "say": "A plain rule, power 8% under the other string, flagged 28 of 28 trials and named the right change in 27. Both trained classifiers flagged as many. The simpler one named 28 right in 89 seconds, a little better than the rule. On 28 trials that is too small to settle anything, and the page keeps the plain rule because anyone can check it. This is a case study: one string, 7 days, strong sun, trials run from a script. The ordinary alarm needs 15 minutes of low power, and 26 of the 28 trials lasted less than that. So its 2 of 28 is a limit of the trials. It says nothing about warning earlier. With the limit set on other days, v6 took 94.5 seconds and raised 1 false alarm in 69.11 hours of strong sun. The 8% limit in the app was set after all days were seen: 95.5 seconds and 0. That second count is not held out. A name is only given once the readings settle, three minutes after the alarm. On 23 shade trials at another plant, v6 named an electrical fault 0 times. That is by design: it only names a fault from 10-second readings of two strings. Without that limit it would have called shade a fault.",
+   "table": {
+    "caption": "UTFPR plant, Brazil. False alarms are counted over 69 hours of strong sun with nothing wrong.",
+    "head": [
+     "Method",
+     "Trials flagged",
+     "Change named right",
+     "Typical time to alarm",
+     "False alarms"
+    ],
+    "rows": [
+     [
+      "v6, limit set on the other days",
+      "28 of 28",
+      "27 of 28",
+      "94.5 s",
+      "1"
+     ],
+     [
+      "v6 as shipped, limit set after seeing all days",
+      "28 of 28",
+      "27 of 28",
+      "95.5 s",
+      "0"
+     ],
+     [
+      "Trained classifier",
+      "28 of 28",
+      "28 of 28",
+      "89 s",
+      "1"
+     ],
+     [
+      "Voltage only, 4% low",
+      "28 of 28",
+      "28 of 28",
+      "91.5 s",
+      "15"
+     ],
+     [
+      "No second string to compare with",
+      "2 of 28",
+      "2 of 28",
+      "106.5 s",
+      "0"
+     ],
+     [
+      "Ordinary alarm, 10% for 15 minutes",
+      "2 of 28",
+      "2 of 28",
+      "885 s",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "timing",
+   "ask": "Does it matter when you look?",
+   "outcome": null,
+   "answer": "Yes. But no gain over v5 was shown.",
+   "say": "One look at a planned time found the continuing loss in 90% of alerts. One look at a random time found it in 18%. v6 and v5 found it in the same share, so no gain over v5 is shown here.",
+   "table": {
+    "caption": "348 continuing alerts, one shaded circuit in Maryland, one half-hour look each.",
+    "head": [
+     "When to look",
+     "Loss seen",
+     "95% range"
+    ],
+    "rows": [
+     [
+      "v6 picks",
+      "90%",
+      "85% to 94%"
+     ],
+     [
+      "v5 picks",
+      "90%",
+      "85% to 94%"
+     ],
+     [
+      "Same sun position and output",
+      "79%",
+      "74% to 84%"
+     ],
+     [
+      "Random time",
+      "18%",
+      "16% to 21%"
+     ],
+     [
+      "When output has just swung",
+      "5%",
+      "3% to 8%"
+     ],
+     [
+      "Brightest light",
+      "0.9%",
+      "0.0% to 2%"
+     ]
+    ]
+   }
+  }
+ ],
+ "weakest": "Weakest: California farm, “recognize a return”, 18 of 23. The inverter with the most false alarms is number 20, with 5 of 22.",
+ "sites": {
+  "caption": "Counts, not averages across sites.",
+  "head": [
+   "Site",
+   "Test",
+   "v6",
+   "Simple rule",
+   "Size"
+  ],
+  "rows": [
+   [
+    "California farm",
+    "Find a lost string",
+    "19 of 19",
+    "19 of 19",
+    "14 inverters, 17,093 healthy inverter-days, 3,434 not judged"
+   ],
+   [
+    "California farm",
+    "Recognize a return",
+    "18 of 23",
+    "18 of 23",
+    "14 inverters"
+   ],
+   [
+    "California farm",
+    "Catch a continuing loss",
+    "7 of 7",
+    "7 of 7",
+    "6 inverters"
+   ],
+   [
+    "Maryland canopy",
+    "Catch a continuing loss",
+    "348 of 348",
+    "342 of 348",
+    "One building shadow, one circuit, 92 weeks"
+   ],
+   [
+    "UTFPR plant, Brazil",
+    "Flag a planned fault",
+    "28 of 28",
+    "28 of 28",
+    "One string, 7 days"
+   ]
+  ]
+ },
+ "removed": {
+  "caption": "Each row takes one part out of v6 and runs the recovery test again. Only these three counts are compared. Decisions on unclear alerts can still differ.",
+  "say": "Choosing when to look is the part that matters most. Model C, the trained classifiers, is not used: none of 3 beat v6's plain rule at finding losses. Not tested: temperature, because the California farm has no module temperature. Not used in v6's decisions: how much output has just swung. Looking right after a swing did worse, as the table above shows.",
+  "head": [
+   "Part taken out",
+   "Maryland losses caught",
+   "Losses wrongly closed",
+   "California returns recognized",
+   "Without it"
+  ],
+  "rows": [
+   [
+    "None. This is v6",
+    "348",
+    "0",
+    "18",
+    ""
+   ],
+   [
+    "Choosing when to look",
+    "245",
+    "100",
+    "17",
+    "103 fewer losses caught, 100 more losses wrongly closed, 1 fewer return recognized"
+   ],
+   [
+    "The 10% loss watch",
+    "331",
+    "0",
+    "19",
+    "17 fewer losses caught, 1 more return recognized"
+   ],
+   [
+    "Model A, direct light",
+    "348",
+    "0",
+    "18",
+    "Same three counts"
+   ],
+   [
+    "Model B, learned normal range",
+    "348",
+    "0",
+    "18",
+    "Same three counts"
+   ],
+   [
+    "The visibility table",
+    "348",
+    "0",
+    "18",
+    "Same three counts"
+   ],
+   [
+    "Every trained model",
+    "348",
+    "0",
+    "18",
+    "Same three counts"
+   ]
+  ]
+ },
+ "limits": [
+  "The same team wrote the methods, the scoring rules and the labels. Some outcomes were known before. This is not a blind test.",
+  "California's labels come from DC current. Nobody inspected the inverters.",
+  "With 19 losses on 14 inverters, a gain smaller than about 21 points in losses found cannot be shown. No difference shown does not mean equal.",
+  "Maryland is one building's shadow on one circuit. It is not a defect.",
+  "v6 judges the last usable readings, however old they are. After days without a fair comparison it can raise an alarm from old readings. Recording E shows one.",
+  "A blind test at an untouched site has not been done. One public site, PVDAQ 1202, is a candidate, and nobody here has read its data. A second, 1203, was rejected: it has two inverters and no DC current.",
+  "Nothing here gives a chance that a repair worked, money saved, or how v6 does at other sites."
+ ],
+ "sources": {
+  "caption": "SHA-256, first 12 characters.",
+  "head": [
+   "File",
+   "Fingerprint"
+  ],
+  "rows": [
+   [
+    "results/v6_1/eval/scores.json",
+    "1cc7f43cbecd"
+   ],
+   [
+    "results/v6_1/recovery/selection.json",
+    "30b0229b0d10"
+   ],
+   [
+    "results/v6_1/detect/transfer.json",
+    "b9b4d91d3be2"
+   ],
+   [
+    "results/v6/eval/protocol_lock.json",
+    "df812d61882d"
+   ],
+   [
+    "results/v6_1/challenge/rivals.json",
+    "fa571c32e97b"
+   ],
+   [
+    "results/v6_1/challenge/rule.json",
+    "dc9cdf6a1d53"
+   ],
+   [
+    "results/v6_1/challenge/recovery.json",
+    "33d9da3ed1ae"
+   ],
+   [
+    "results/v6_1/eval/audit.json",
+    "4b2216e42c29"
+   ],
+   [
+    "results/v6_1/data/episodes.json",
+    "3e6585d404c4"
+   ],
+   [
+    "results/v6_1/eval/gaps.json",
+    "076d52f679e2"
+   ]
+  ]
+ }
+}

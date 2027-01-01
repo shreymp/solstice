@@ -1,0 +1,712 @@
+{
+ "note": "Post hoc. Span = time from the oldest to the newest of the readings in the window.",
+ "choice_rule": "fixed here BEFORE the score period was looked at: the smallest age in AGES that loses no fit-period detection and adds under 0.1 h to the fit-period mean capped delay.",
+ "spans": {
+  "rule": {
+   "all_alarms": {
+    "n": 1404,
+    "median": 0.7986111111111112,
+    "over_1d": 167,
+    "over_2d": 58,
+    "over_3d": 33,
+    "over_5d": 19,
+    "over_7d": 17
+   },
+   "false_alarms": {
+    "n": 22,
+    "median": 0.8159722222222222,
+    "over_1d": 5,
+    "over_2d": 5,
+    "over_3d": 4,
+    "over_5d": 2,
+    "over_7d": 2,
+    "list": [
+     {
+      "inverter": 4,
+      "day": "2023-10-03",
+      "span_days": 4.94,
+      "dc_ratio": 0.986
+     },
+     {
+      "inverter": 7,
+      "day": "2021-09-22",
+      "span_days": 2.7,
+      "dc_ratio": 0.997
+     },
+     {
+      "inverter": 9,
+      "day": "2021-07-26",
+      "span_days": 4.24,
+      "dc_ratio": 0.999
+     },
+     {
+      "inverter": 12,
+      "day": "2023-02-23",
+      "span_days": 0.95,
+      "dc_ratio": 0.995
+     },
+     {
+      "inverter": 13,
+      "day": "2021-09-15",
+      "span_days": 0.83,
+      "dc_ratio": 0.999
+     },
+     {
+      "inverter": 13,
+      "day": "2022-09-14",
+      "span_days": 0.25,
+      "dc_ratio": 0.994
+     },
+     {
+      "inverter": 15,
+      "day": "2022-06-04",
+      "span_days": 0.9,
+      "dc_ratio": 0.995
+     },
+     {
+      "inverter": 15,
+      "day": "2022-07-18",
+      "span_days": 0.26,
+      "dc_ratio": 0.98
+     },
+     {
+      "inverter": 16,
+      "day": "2023-08-16",
+      "span_days": 0.25,
+      "dc_ratio": 0.993
+     },
+     {
+      "inverter": 17,
+      "day": "2023-06-15",
+      "span_days": 19.96,
+      "dc_ratio": 0.972
+     },
+     {
+      "inverter": 18,
+      "day": "2022-08-23",
+      "span_days": 0.67,
+      "dc_ratio": 0.993
+     },
+     {
+      "inverter": 18,
+      "day": "2022-11-01",
+      "span_days": 0.86,
+      "dc_ratio": 0.991
+     },
+     {
+      "inverter": 19,
+      "day": "2022-11-01",
+      "span_days": 0.99,
+      "dc_ratio": 0.971
+     },
+     {
+      "inverter": 20,
+      "day": "2022-06-04",
+      "span_days": 0.85,
+      "dc_ratio": 0.997
+     },
+     {
+      "inverter": 20,
+      "day": "2022-06-17",
+      "span_days": 10.06,
+      "dc_ratio": 0.966
+     },
+     {
+      "inverter": 20,
+      "day": "2022-07-18",
+      "span_days": 0.25,
+      "dc_ratio": 0.96
+     },
+     {
+      "inverter": 20,
+      "day": "2022-08-23",
+      "span_days": 0.81,
+      "dc_ratio": 0.989
+     },
+     {
+      "inverter": 20,
+      "day": "2023-09-11",
+      "span_days": 0.25,
+      "dc_ratio": 1.006
+     },
+     {
+      "inverter": 22,
+      "day": "2022-06-04",
+      "span_days": 0.72,
+      "dc_ratio": 0.987
+     },
+     {
+      "inverter": 22,
+      "day": "2023-06-15",
+      "span_days": 0.66,
+      "dc_ratio": 0.994
+     },
+     {
+      "inverter": 24,
+      "day": "2023-06-15",
+      "span_days": 0.79,
+      "dc_ratio": 1.004
+     },
+     {
+      "inverter": 24,
+      "day": "2023-08-01",
+      "span_days": 0.8,
+      "dc_ratio": 1.006
+     }
+    ]
+   },
+   "detections": {
+    "n": 19,
+    "median": 0.7916666666666666,
+    "over_1d": 2,
+    "over_2d": 1,
+    "over_3d": 1,
+    "over_5d": 1,
+    "over_7d": 0
+   }
+  },
+  "shipped": {
+   "all_alarms": {
+    "n": 1403,
+    "median": 0.8194444444444444,
+    "over_1d": 180,
+    "over_2d": 60,
+    "over_3d": 33,
+    "over_5d": 19,
+    "over_7d": 17
+   },
+   "false_alarms": {
+    "n": 24,
+    "median": 0.8506944444444444,
+    "over_1d": 7,
+    "over_2d": 5,
+    "over_3d": 4,
+    "over_5d": 2,
+    "over_7d": 2,
+    "list": [
+     {
+      "inverter": 4,
+      "day": "2023-10-03",
+      "span_days": 4.94,
+      "dc_ratio": 0.986
+     },
+     {
+      "inverter": 7,
+      "day": "2021-09-22",
+      "span_days": 2.7,
+      "dc_ratio": 0.997
+     },
+     {
+      "inverter": 7,
+      "day": "2021-09-30",
+      "span_days": 1.65,
+      "dc_ratio": 0.998
+     },
+     {
+      "inverter": 9,
+      "day": "2021-07-26",
+      "span_days": 4.24,
+      "dc_ratio": 0.999
+     },
+     {
+      "inverter": 12,
+      "day": "2023-02-23",
+      "span_days": 0.95,
+      "dc_ratio": 0.995
+     },
+     {
+      "inverter": 13,
+      "day": "2021-09-15",
+      "span_days": 0.83,
+      "dc_ratio": 0.999
+     },
+     {
+      "inverter": 13,
+      "day": "2022-09-14",
+      "span_days": 0.25,
+      "dc_ratio": 0.994
+     },
+     {
+      "inverter": 15,
+      "day": "2022-06-04",
+      "span_days": 0.9,
+      "dc_ratio": 0.995
+     },
+     {
+      "inverter": 15,
+      "day": "2022-07-18",
+      "span_days": 0.26,
+      "dc_ratio": 0.98
+     },
+     {
+      "inverter": 16,
+      "day": "2023-08-16",
+      "span_days": 0.25,
+      "dc_ratio": 0.993
+     },
+     {
+      "inverter": 17,
+      "day": "2023-06-15",
+      "span_days": 19.96,
+      "dc_ratio": 0.972
+     },
+     {
+      "inverter": 18,
+      "day": "2022-08-23",
+      "span_days": 0.81,
+      "dc_ratio": 0.993
+     },
+     {
+      "inverter": 18,
+      "day": "2022-11-01",
+      "span_days": 1.02,
+      "dc_ratio": 0.991
+     },
+     {
+      "inverter": 18,
+      "day": "2022-11-30",
+      "span_days": 0.91,
+      "dc_ratio": 1.001
+     },
+     {
+      "inverter": 19,
+      "day": "2022-11-01",
+      "span_days": 0.99,
+      "dc_ratio": 0.971
+     },
+     {
+      "inverter": 20,
+      "day": "2022-06-04",
+      "span_days": 0.85,
+      "dc_ratio": 0.997
+     },
+     {
+      "inverter": 20,
+      "day": "2022-06-17",
+      "span_days": 10.06,
+      "dc_ratio": 0.966
+     },
+     {
+      "inverter": 20,
+      "day": "2022-07-18",
+      "span_days": 0.25,
+      "dc_ratio": 0.96
+     },
+     {
+      "inverter": 20,
+      "day": "2022-08-23",
+      "span_days": 0.81,
+      "dc_ratio": 0.989
+     },
+     {
+      "inverter": 20,
+      "day": "2023-09-11",
+      "span_days": 0.25,
+      "dc_ratio": 1.006
+     },
+     {
+      "inverter": 22,
+      "day": "2022-06-04",
+      "span_days": 0.85,
+      "dc_ratio": 0.987
+     },
+     {
+      "inverter": 22,
+      "day": "2023-06-15",
+      "span_days": 0.79,
+      "dc_ratio": 0.994
+     },
+     {
+      "inverter": 24,
+      "day": "2023-06-15",
+      "span_days": 0.79,
+      "dc_ratio": 1.004
+     },
+     {
+      "inverter": 24,
+      "day": "2023-08-01",
+      "span_days": 0.8,
+      "dc_ratio": 1.006
+     }
+    ]
+   },
+   "detections": {
+    "n": 19,
+    "median": 0.8090277777777778,
+    "over_1d": 2,
+    "over_2d": 1,
+    "over_3d": 1,
+    "over_5d": 1,
+    "over_7d": 0
+   }
+  }
+ },
+ "max_age": {
+  "rule": {
+   "chosen_days_on_fit": null,
+   "fit": {
+    "1": {
+     "false_alarms": 138,
+     "alarms_in_loss": 960,
+     "alarms_unknown_day": 2021,
+     "alarms": 3119,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.083333333333334,
+     "mean_capped_h": 19.986559139784955,
+     "healthy_days_with_any_over_limit_reading": 164
+    },
+    "1.5": {
+     "false_alarms": 147,
+     "alarms_in_loss": 1006,
+     "alarms_unknown_day": 2157,
+     "alarms": 3310,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.083333333333334,
+     "mean_capped_h": 18.74731182795699,
+     "healthy_days_with_any_over_limit_reading": 171
+    },
+    "2": {
+     "false_alarms": 156,
+     "alarms_in_loss": 1018,
+     "alarms_unknown_day": 2203,
+     "alarms": 3377,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.083333333333334,
+     "mean_capped_h": 18.68010752688172,
+     "healthy_days_with_any_over_limit_reading": 182
+    },
+    "3": {
+     "false_alarms": 157,
+     "alarms_in_loss": 1035,
+     "alarms_unknown_day": 2257,
+     "alarms": 3449,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 17.60752688172043,
+     "healthy_days_with_any_over_limit_reading": 182
+    },
+    "5": {
+     "false_alarms": 158,
+     "alarms_in_loss": 1039,
+     "alarms_unknown_day": 2274,
+     "alarms": 3471,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 17.60752688172043,
+     "healthy_days_with_any_over_limit_reading": 182
+    },
+    "7": {
+     "false_alarms": 160,
+     "alarms_in_loss": 1039,
+     "alarms_unknown_day": 2275,
+     "alarms": 3474,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 17.60752688172043,
+     "healthy_days_with_any_over_limit_reading": 184
+    },
+    "14": {
+     "false_alarms": 162,
+     "alarms_in_loss": 1040,
+     "alarms_unknown_day": 2283,
+     "alarms": 3485,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 17.60752688172043,
+     "healthy_days_with_any_over_limit_reading": 186
+    },
+    "None": {
+     "false_alarms": 165,
+     "alarms_in_loss": 1040,
+     "alarms_unknown_day": 2286,
+     "alarms": 3491,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 10.833333333333334,
+     "mean_capped_h": 17.419354838709673,
+     "healthy_days_with_any_over_limit_reading": 191
+    }
+   },
+   "score_POST_HOC": {
+    "1": {
+     "false_alarms": 19,
+     "alarms_in_loss": 447,
+     "alarms_unknown_day": 838,
+     "alarms": 1304,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.807017543859649,
+     "healthy_days_with_any_over_limit_reading": 28
+    },
+    "1.5": {
+     "false_alarms": 19,
+     "alarms_in_loss": 470,
+     "alarms_unknown_day": 864,
+     "alarms": 1353,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.657894736842106,
+     "healthy_days_with_any_over_limit_reading": 28
+    },
+    "2": {
+     "false_alarms": 19,
+     "alarms_in_loss": 476,
+     "alarms_unknown_day": 878,
+     "alarms": 1373,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.653508771929825,
+     "healthy_days_with_any_over_limit_reading": 29
+    },
+    "3": {
+     "false_alarms": 20,
+     "alarms_in_loss": 480,
+     "alarms_unknown_day": 884,
+     "alarms": 1384,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.653508771929825,
+     "healthy_days_with_any_over_limit_reading": 30
+    },
+    "5": {
+     "false_alarms": 21,
+     "alarms_in_loss": 481,
+     "alarms_unknown_day": 891,
+     "alarms": 1393,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.653508771929825,
+     "healthy_days_with_any_over_limit_reading": 32
+    },
+    "7": {
+     "false_alarms": 21,
+     "alarms_in_loss": 481,
+     "alarms_unknown_day": 892,
+     "alarms": 1394,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.666666666666666,
+     "mean_capped_h": 10.482456140350878,
+     "healthy_days_with_any_over_limit_reading": 32
+    },
+    "14": {
+     "false_alarms": 22,
+     "alarms_in_loss": 481,
+     "alarms_unknown_day": 900,
+     "alarms": 1403,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.666666666666666,
+     "mean_capped_h": 10.482456140350878,
+     "healthy_days_with_any_over_limit_reading": 33
+    },
+    "None": {
+     "false_alarms": 22,
+     "alarms_in_loss": 481,
+     "alarms_unknown_day": 901,
+     "alarms": 1404,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.666666666666666,
+     "mean_capped_h": 10.482456140350878,
+     "healthy_days_with_any_over_limit_reading": 33
+    }
+   }
+  },
+  "shipped": {
+   "chosen_days_on_fit": null,
+   "fit": {
+    "1": {
+     "false_alarms": 169,
+     "alarms_in_loss": 922,
+     "alarms_unknown_day": 2029,
+     "alarms": 3120,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 19.02956989247312,
+     "healthy_days_with_any_over_limit_reading": 202
+    },
+    "1.5": {
+     "false_alarms": 190,
+     "alarms_in_loss": 995,
+     "alarms_unknown_day": 2264,
+     "alarms": 3449,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 17.79032258064516,
+     "healthy_days_with_any_over_limit_reading": 216
+    },
+    "2": {
+     "false_alarms": 203,
+     "alarms_in_loss": 1008,
+     "alarms_unknown_day": 2336,
+     "alarms": 3547,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 11.0,
+     "mean_capped_h": 17.720430107526884,
+     "healthy_days_with_any_over_limit_reading": 229
+    },
+    "3": {
+     "false_alarms": 205,
+     "alarms_in_loss": 1035,
+     "alarms_unknown_day": 2421,
+     "alarms": 3661,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 16.64784946236559,
+     "healthy_days_with_any_over_limit_reading": 231
+    },
+    "5": {
+     "false_alarms": 208,
+     "alarms_in_loss": 1041,
+     "alarms_unknown_day": 2452,
+     "alarms": 3701,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 16.64784946236559,
+     "healthy_days_with_any_over_limit_reading": 235
+    },
+    "7": {
+     "false_alarms": 209,
+     "alarms_in_loss": 1041,
+     "alarms_unknown_day": 2453,
+     "alarms": 3703,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 16.64784946236559,
+     "healthy_days_with_any_over_limit_reading": 236
+    },
+    "14": {
+     "false_alarms": 212,
+     "alarms_in_loss": 1042,
+     "alarms_unknown_day": 2462,
+     "alarms": 3716,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 16.64784946236559,
+     "healthy_days_with_any_over_limit_reading": 239
+    },
+    "None": {
+     "false_alarms": 214,
+     "alarms_in_loss": 1042,
+     "alarms_unknown_day": 2465,
+     "alarms": 3721,
+     "found": 30,
+     "of": 31,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 16.459677419354836,
+     "healthy_days_with_any_over_limit_reading": 243
+    }
+   },
+   "score_POST_HOC": {
+    "1": {
+     "false_alarms": 20,
+     "alarms_in_loss": 444,
+     "alarms_unknown_day": 829,
+     "alarms": 1293,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.833333333333334,
+     "mean_capped_h": 11.17982456140351,
+     "healthy_days_with_any_over_limit_reading": 28
+    },
+    "1.5": {
+     "false_alarms": 22,
+     "alarms_in_loss": 469,
+     "alarms_unknown_day": 856,
+     "alarms": 1347,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.833333333333334,
+     "mean_capped_h": 11.030701754385966,
+     "healthy_days_with_any_over_limit_reading": 29
+    },
+    "2": {
+     "false_alarms": 22,
+     "alarms_in_loss": 475,
+     "alarms_unknown_day": 872,
+     "alarms": 1369,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.833333333333334,
+     "mean_capped_h": 11.026315789473685,
+     "healthy_days_with_any_over_limit_reading": 30
+    },
+    "3": {
+     "false_alarms": 23,
+     "alarms_in_loss": 479,
+     "alarms_unknown_day": 880,
+     "alarms": 1382,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.833333333333334,
+     "mean_capped_h": 11.026315789473685,
+     "healthy_days_with_any_over_limit_reading": 31
+    },
+    "5": {
+     "false_alarms": 24,
+     "alarms_in_loss": 480,
+     "alarms_unknown_day": 887,
+     "alarms": 1391,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.833333333333334,
+     "mean_capped_h": 11.026315789473685,
+     "healthy_days_with_any_over_limit_reading": 33
+    },
+    "7": {
+     "false_alarms": 24,
+     "alarms_in_loss": 480,
+     "alarms_unknown_day": 888,
+     "alarms": 1392,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.850877192982455,
+     "healthy_days_with_any_over_limit_reading": 33
+    },
+    "14": {
+     "false_alarms": 24,
+     "alarms_in_loss": 480,
+     "alarms_unknown_day": 898,
+     "alarms": 1402,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.850877192982455,
+     "healthy_days_with_any_over_limit_reading": 34
+    },
+    "None": {
+     "false_alarms": 24,
+     "alarms_in_loss": 480,
+     "alarms_unknown_day": 899,
+     "alarms": 1403,
+     "found": 19,
+     "of": 19,
+     "median_delay_h": 10.75,
+     "mean_capped_h": 10.850877192982455,
+     "healthy_days_with_any_over_limit_reading": 34
+    }
+   }
+  }
+ }
+}

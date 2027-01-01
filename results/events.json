@@ -1,0 +1,50 @@
+{
+ "md_ground": {
+  "circuits": 7,
+  "circuit_days_with_good_light": 8634,
+  "events": 12,
+  "distinct_circuits": 6,
+  "distinct_days": 11,
+  "light_returned_within_2h": 2,
+  "loss_back": 1,
+  "loss_gone": 0,
+  "between": 1,
+  "own_power_fell": 8
+ },
+ "md_canopy": {
+  "circuits": 7,
+  "circuit_days_with_good_light": 8869,
+  "events": 44,
+  "distinct_circuits": 3,
+  "distinct_days": 44,
+  "light_returned_within_2h": 18,
+  "loss_back": 0,
+  "loss_gone": 15,
+  "between": 3,
+  "own_power_fell": 42
+ },
+ "ca_2107": {
+  "circuits": 24,
+  "circuit_days_with_good_light": 49245,
+  "events": 562,
+  "distinct_circuits": 22,
+  "distinct_days": 360,
+  "light_returned_within_2h": 138,
+  "loss_back": 75,
+  "loss_gone": 52,
+  "between": 11,
+  "own_power_fell": 322
+ },
+ "ga_9069": {
+  "circuits": 40,
+  "circuit_days_with_good_light": 94532,
+  "events": 1710,
+  "distinct_circuits": 40,
+  "distinct_days": 733,
+  "light_returned_within_2h": 919,
+  "loss_back": 118,
+  "loss_gone": 757,
+  "between": 44,
+  "own_power_fell": 1343
+ }
+}

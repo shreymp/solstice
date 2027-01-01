@@ -1,0 +1,352 @@
+{
+ "cases": {
+  "a": {
+   "unit": 2,
+   "start": 1319380,
+   "replay_differences": [],
+   "app_alarms": 1,
+   "saved_alarms": 1,
+   "equal": true,
+   "only_app": [],
+   "only_saved": [],
+   "lead_seconds": null,
+   "v6_after_label_start_s": 99,
+   "title": "There was a loss. It is easy to miss.",
+   "lead": "The experimenters added a resistance to this string. v6 flagged it. The ordinary alarm could not fire in a trial this short, so there is no lead time to claim."
+  },
+  "b": {
+   "unit": 13,
+   "start": 1625641200,
+   "replay_differences": [],
+   "app_alarms": 0,
+   "saved_alarms": 0,
+   "equal": true,
+   "only_app": [],
+   "only_saved": [],
+   "lead_seconds": null,
+   "v6_after_label_start_s": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised no alarm."
+  },
+  "c": {
+   "unit": 13,
+   "start": 1628233200,
+   "replay_differences": [],
+   "app_alarms": 4,
+   "saved_alarms": 4,
+   "equal": true,
+   "only_app": [],
+   "only_saved": [],
+   "lead_seconds": -8400,
+   "v6_after_label_start_s": 39300,
+   "title": "There was a loss. It is easy to miss.",
+   "lead": "One string's worth of current went missing. The ordinary alarm came first, 2 h 20 min before v6."
+  },
+  "d": {
+   "unit": 2,
+   "start": 1317170,
+   "replay_differences": [],
+   "app_alarms": 0,
+   "saved_alarms": 0,
+   "equal": true,
+   "only_app": [],
+   "only_saved": [],
+   "lead_seconds": null,
+   "v6_after_label_start_s": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "Nothing was done to this string here. v6 raised no alarm."
+  },
+  "e": {
+   "unit": 9,
+   "start": 1625209200,
+   "replay_differences": [],
+   "app_alarms": 1,
+   "saved_alarms": 1,
+   "equal": true,
+   "only_app": [],
+   "only_saved": [],
+   "lead_seconds": null,
+   "v6_after_label_start_s": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised a false alarm."
+  },
+  "f": {
+   "unit": 9,
+   "start": 1623913200,
+   "replay_differences": [],
+   "app_alarms": 2,
+   "saved_alarms": 2,
+   "equal": true,
+   "only_app": [],
+   "only_saved": [],
+   "lead_seconds": -7200,
+   "v6_after_label_start_s": 37500,
+   "title": "There was a loss. It is easy to miss.",
+   "lead": "One string's worth of current went missing. The ordinary alarm came first, 2 h before v6."
+  }
+ },
+ "broken": {
+  "case B as shipped, for comparison": {
+   "v6_alarms": 0,
+   "v6_stops": 1,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 1029,
+    "common_cause": 528,
+    "watching": 452,
+    "clipped": 2,
+    "neighbours_disagree": 2,
+    "warming_up": 2,
+    "stopped": 1
+   },
+   "top_hypothesis": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "abstain",
+    "code": "common_cause",
+    "route": "stop-watch"
+   }
+  },
+  "inverter dead from day 3 to the end": {
+   "v6_alarms": 0,
+   "v6_stops": 6,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 1029,
+    "common_cause": 528,
+    "watching": 141,
+    "clipped": 2,
+    "neighbours_disagree": 1,
+    "warming_up": 14,
+    "stopped": 301
+   },
+   "top_hypothesis": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "abstain",
+    "code": "common_cause",
+    "route": "stop-watch"
+   }
+  },
+  "inverter dead for one day, then normal": {
+   "v6_alarms": 0,
+   "v6_stops": 2,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 1029,
+    "common_cause": 528,
+    "watching": 446,
+    "clipped": 2,
+    "neighbours_disagree": 2,
+    "warming_up": 4,
+    "stopped": 5
+   },
+   "top_hypothesis": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "abstain",
+    "code": "common_cause",
+    "route": "stop-watch"
+   }
+  },
+  "all inverters at zero for 2 h around midday": {
+   "v6_alarms": 0,
+   "v6_stops": 1,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 1029,
+    "common_cause": 528,
+    "watching": 452,
+    "clipped": 2,
+    "neighbours_disagree": 2,
+    "warming_up": 2,
+    "stopped": 1
+   },
+   "top_hypothesis": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "abstain",
+    "code": "common_cause",
+    "route": "stop-watch"
+   }
+  },
+  "all inverters at zero for one day": {
+   "v6_alarms": 0,
+   "v6_stops": 1,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 1033,
+    "common_cause": 530,
+    "watching": 446,
+    "clipped": 2,
+    "neighbours_disagree": 2,
+    "warming_up": 2,
+    "stopped": 1
+   },
+   "top_hypothesis": null,
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "abstain",
+    "code": "common_cause",
+    "route": "stop-watch"
+   }
+  },
+  "one string low for two days with a one hour stop inside, then normal": {
+   "v6_alarms": 3,
+   "v6_stops": 2,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 1029,
+    "common_cause": 528,
+    "watching": 321,
+    "loss": 121,
+    "clipped": 2,
+    "neighbours_disagree": 2,
+    "stopped": 11,
+    "warming_up": 2
+   },
+   "top_hypothesis": "shading",
+   "title": "Right. Nothing is labelled wrong here.",
+   "lead": "DC current was normal on every day that could be judged. v6 raised a false alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "hold",
+    "code": "loss",
+    "route": "retest"
+   }
+  },
+  "upload: the shipped sample, its own inverter": {
+   "stops": [],
+   "notes": [
+    "Every circuit read zero at once for 1625 daytime minutes. That is a shared outage or curtailment, not a circuit fault.",
+    "Output sits flat at the top for long stretches, which looks like inverter clipping or curtailment. A small loss can hide there."
+   ],
+   "v6_alarms": 5,
+   "v6_stops": 1,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 953,
+    "common_cause": 113,
+    "watching": 306,
+    "warming_up": 2,
+    "loss": 601,
+    "neighbours_disagree": 1,
+    "stopped": 1,
+    "clipped": 39
+   },
+   "top_hypothesis": "string_loss",
+   "title": "Your answer beside the methods.",
+   "lead": "v6 raised an alarm.",
+   "retest_offered": true,
+   "decision": null
+  },
+  "upload: a healthy inverter": {
+   "stops": [],
+   "notes": [
+    "Every circuit read zero at once for 1625 daytime minutes. That is a shared outage or curtailment, not a circuit fault.",
+    "Output sits flat at the top for long stretches, which looks like inverter clipping or curtailment. A small loss can hide there."
+   ],
+   "v6_alarms": 0,
+   "v6_stops": 0,
+   "ordinary_alarm": false,
+   "states": {
+    "dark": 958,
+    "common_cause": 101,
+    "reference_suspect": 6,
+    "watching": 941,
+    "neighbours_disagree": 2,
+    "clipped": 8
+   },
+   "top_hypothesis": null,
+   "title": "Your answer beside the methods.",
+   "lead": "v6 raised no alarm.",
+   "retest_offered": false,
+   "decision": null
+  },
+  "upload: every inverter zero on 27 June": {
+   "stops": [],
+   "notes": [
+    "Every circuit read zero at once for 2390 daytime minutes. That is a shared outage or curtailment, not a circuit fault.",
+    "Output sits flat at the top for long stretches, which looks like inverter clipping or curtailment. A small loss can hide there."
+   ],
+   "v6_alarms": 0,
+   "v6_stops": 0,
+   "ordinary_alarm": false,
+   "states": {
+    "dark": 1109,
+    "common_cause": 85,
+    "reference_suspect": 6,
+    "watching": 806,
+    "neighbours_disagree": 2,
+    "clipped": 8
+   },
+   "top_hypothesis": null,
+   "title": "Your answer beside the methods.",
+   "lead": "v6 raised no alarm.",
+   "retest_offered": false,
+   "decision": null
+  },
+  "upload: the healthy inverter dead from 27 June on": {
+   "stops": [],
+   "notes": [
+    "Every circuit read zero at once for 1625 daytime minutes. That is a shared outage or curtailment, not a circuit fault.",
+    "Output sits flat at the top for long stretches, which looks like inverter clipping or curtailment. A small loss can hide there."
+   ],
+   "v6_alarms": 0,
+   "v6_stops": 6,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 958,
+    "common_cause": 105,
+    "reference_suspect": 2,
+    "watching": 272,
+    "warming_up": 12,
+    "stopped": 667
+   },
+   "top_hypothesis": null,
+   "title": "Your answer beside the methods.",
+   "lead": "v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": null
+  },
+  "upload: the healthy inverter dead on 27 June only": {
+   "stops": [],
+   "notes": [
+    "Every circuit read zero at once for 1625 daytime minutes. That is a shared outage or curtailment, not a circuit fault.",
+    "Output sits flat at the top for long stretches, which looks like inverter clipping or curtailment. A small loss can hide there."
+   ],
+   "v6_alarms": 0,
+   "v6_stops": 2,
+   "ordinary_alarm": true,
+   "states": {
+    "dark": 958,
+    "common_cause": 101,
+    "reference_suspect": 6,
+    "watching": 806,
+    "warming_up": 4,
+    "stopped": 131,
+    "neighbours_disagree": 2,
+    "clipped": 8
+   },
+   "top_hypothesis": null,
+   "title": "Your answer beside the methods.",
+   "lead": "v6 raised no alarm.",
+   "retest_offered": true,
+   "decision": {
+    "action": "wait",
+    "code": "not-normal",
+    "route": "stop-watch"
+   }
+  }
+ }
+}

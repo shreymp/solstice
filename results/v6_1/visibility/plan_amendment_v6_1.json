@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-27T10:00:28-05:00",
+ "sha256": "54aff19132da40a38c40722f7f2e425cd17d979234e70417f65bc52477e25019",
+ "amendment": {
+  "n": 4,
+  "before": "nothing",
+  "after": "every v6 map share, Model D score, selector score and recovery count had been seen. This is a correction after the fact, not a plan",
+  "why": "An outside audit on 27 December 2026 found that a reading's label could depend on later readings, that fold files held maps counted on all inverters, that Model B's band had been calibrated on later California days, and that some output bins mixed readings an alarm judges with readings it does not.",
+  "output_bins": [
+   0,
+   0.05,
+   0.1,
+   0.2,
+   0.35,
+   0.5,
+   0.65,
+   0.78,
+   0.8,
+   1.2
+  ],
+  "limits": {
+   "conventional": [
+    0.2,
+    null
+   ],
+   "evidence": [
+    0.2,
+    null
+   ],
+   "model_c": [
+    0.1,
+    0.8
+   ]
+  },
+  "changes": [
+   "Output bins are split at the alarms' own limits: 0.10 and 0.80 for the v6 alarm, 0.20 for the ordinary alarm. Every old edge stays, so old cells are sums of new ones. Light and severity bins and the support rule do not change.",
+   "A label is on from the third low reading in a row and never earlier. The same holds for the mask that leaves out full stops, which adds rows. Both steps are counted apart in labels.json.",
+   "Severity is the median loss while the ORDINARY alarm was on in the previous 7 local days. No trained model.",
+   "Main targets: the ordinary alarm and the v6 alarm. Neither needs Model B, and Model D gets no input from Model B for them. The v5 rule is kept as exploratory, because it needs Model B's lower edge.",
+   "Each fold file holds only what was counted without its own inverters. Fold k uses fold k's v6 rule on every inverter: windows 72, 36, 72 and 72 readings.",
+   "Every cell is one of four: counted, zero, too few, or out of scope for that alarm. A zero is printed as a zero."
+  ]
+ }
+}

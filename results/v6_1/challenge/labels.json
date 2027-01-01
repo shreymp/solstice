@@ -1,0 +1,13 @@
+{
+ "five_sixths_runs_mine": 42,
+ "register": 42,
+ "same": 42,
+ "score_losses": 19,
+ "score_inverters": 14,
+ "score_days": {
+  "healthy": 17093,
+  "loss": 497,
+  "unknown": 3434
+ },
+ "fit_healthy_days": 23599
+}

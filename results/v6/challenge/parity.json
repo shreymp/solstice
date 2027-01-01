@@ -1,0 +1,142 @@
+{
+ "note": "detect.js on every whole California stream (632,868 readings each) and both whole UTFPR strings, against the saved alarm files",
+ "california_shipped": {
+  "1": {
+   "same": 218,
+   "js": 218,
+   "saved": 218
+  },
+  "2": {
+   "same": 464,
+   "js": 464,
+   "saved": 464
+  },
+  "3": {
+   "same": 222,
+   "js": 222,
+   "saved": 222
+  },
+  "4": {
+   "same": 81,
+   "js": 81,
+   "saved": 81
+  },
+  "5": {
+   "same": 223,
+   "js": 223,
+   "saved": 223
+  },
+  "6": {
+   "same": 370,
+   "js": 370,
+   "saved": 370
+  },
+  "7": {
+   "same": 82,
+   "js": 82,
+   "saved": 82
+  },
+  "8": {
+   "same": 67,
+   "js": 67,
+   "saved": 67
+  },
+  "9": {
+   "same": 144,
+   "js": 144,
+   "saved": 144
+  },
+  "10": {
+   "same": 70,
+   "js": 70,
+   "saved": 70
+  },
+  "11": {
+   "same": 64,
+   "js": 64,
+   "saved": 64
+  },
+  "12": {
+   "same": 248,
+   "js": 248,
+   "saved": 248
+  },
+  "13": {
+   "same": 105,
+   "js": 105,
+   "saved": 105
+  },
+  "14": {
+   "same": 134,
+   "js": 134,
+   "saved": 134
+  },
+  "15": {
+   "same": 257,
+   "js": 257,
+   "saved": 257
+  },
+  "16": {
+   "same": 361,
+   "js": 361,
+   "saved": 361
+  },
+  "17": {
+   "same": 102,
+   "js": 102,
+   "saved": 102
+  },
+  "18": {
+   "same": 350,
+   "js": 350,
+   "saved": 350
+  },
+  "19": {
+   "same": 557,
+   "js": 557,
+   "saved": 557
+  },
+  "20": {
+   "same": 85,
+   "js": 85,
+   "saved": 85
+  },
+  "21": {
+   "same": 485,
+   "js": 485,
+   "saved": 485
+  },
+  "22": {
+   "same": 172,
+   "js": 172,
+   "saved": 172
+  },
+  "23": {
+   "same": 118,
+   "js": 118,
+   "saved": 118
+  },
+  "24": {
+   "same": 155,
+   "js": 155,
+   "saved": 155
+  }
+ },
+ "total": {
+  "same": 5134,
+  "js": 5134,
+  "saved": 5134
+ },
+ "utfpr_power_8_percent": {
+  "string 1": {
+   "same": 9,
+   "js": 9,
+   "saved": 9
+  },
+  "string 2": {
+   "same": 61,
+   "js": 61,
+   "saved": 61
+  }
+ }
+}

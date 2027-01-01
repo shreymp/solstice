@@ -1,0 +1,1 @@
+{"photos":3001,"accuracy":0.714,"anomaly_found":0.757,"false_alarm":0.1,"strong_found":0.474,"strong_false":0.011,"recall":{"normal":0.9,"cell":0.427,"part":0.805,"whole":0.242,"surface":0.566}}

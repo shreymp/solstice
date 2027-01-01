@@ -1,0 +1,39 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+
+FIRST USE all eligible
+  gradient boosted quantiles                 {'interval_score': 0.4203, 'mae': 0.0408, 'bias': 0.0189, 'coverage': 0.8114, 'width': 0.0852}
+  peer median, constant band                 {'interval_score': 0.6923, 'mae': 0.041, 'bias': 0.0146, 'coverage': 0.6773, 'width': 0.0277}
+  peer median, proportional band             {'interval_score': 0.6929, 'mae': 0.041, 'bias': 0.0146, 'coverage': 0.6229, 'width': 0.0274}
+  ridge regression                           {'interval_score': 0.6639, 'mae': 0.0412, 'bias': 0.0147, 'coverage': 0.7209, 'width': 0.0391}
+  matching on peer power and variability     {'interval_score': 0.4855, 'mae': 0.0409, 'bias': 0.0153, 'coverage': 0.7086, 'width': 0.0748}
+  interval gain {'peer median, constant band': [0.393, 0.386, 0.4], 'peer median, proportional band': [0.393, 0.386, 0.4], 'ridge regression': [0.367, 0.36, 0.374], 'matching on peer power and variability': [0.134, 0.13, 0.138]} 
+  point gain [0.004, 0.002, 0.005] {2016: 0.846, 2017: 0.852, 2018: 0.84, 2019: 0.852, 2020: 0.834, 2021: 0.829, 2022: 0.794, 2023: 0.654} {'(0.05, 0.1]': 0.831, '(0.1, 0.2]': 0.822, '(0.2, 0.4]': 0.82, '(0.4, 0.7]': 0.788, '(0.7, 1.5]': 0.809}
+
+FIRST USE typical days
+  gradient boosted quantiles                 {'interval_score': 0.1402, 'mae': 0.0191, 'bias': 0.0036, 'coverage': 0.8805, 'width': 0.0785}
+  peer median, constant band                 {'interval_score': 0.2676, 'mae': 0.0191, 'bias': -0.0002, 'coverage': 0.7497, 'width': 0.0277}
+  peer median, proportional band             {'interval_score': 0.2651, 'mae': 0.0191, 'bias': -0.0002, 'coverage': 0.7012, 'width': 0.0285}
+  ridge regression                           {'interval_score': 0.2607, 'mae': 0.0202, 'bias': -0.0005, 'coverage': 0.7889, 'width': 0.0391}
+  matching on peer power and variability     {'interval_score': 0.1829, 'mae': 0.0191, 'bias': 0.0006, 'coverage': 0.7745, 'width': 0.0691}
+  interval gain {'peer median, constant band': [0.476, 0.467, 0.485], 'peer median, proportional band': [0.471, 0.462, 0.479], 'ridge regression': [0.462, 0.454, 0.47], 'matching on peer power and variability': [0.233, 0.229, 0.238]} 
+  point gain [-0.002, -0.004, 0.0] {2016: 0.867, 2017: 0.874, 2018: 0.873, 2019: 0.887, 2020: 0.874, 2021: 0.874, 2022: 0.877, 2023: 0.915} {'(0.05, 0.1]': 0.9, '(0.1, 0.2]': 0.899, '(0.2, 0.4]': 0.886, '(0.4, 0.7]': 0.864, '(0.7, 1.5]': 0.861}
+
+FIRST USE same later days
+  gradient boosted quantiles                 {'interval_score': 0.4278, 'mae': 0.0414, 'bias': 0.0194, 'coverage': 0.8109, 'width': 0.0858}
+  peer median, constant band                 {'interval_score': 0.7037, 'mae': 0.0415, 'bias': 0.0149, 'coverage': 0.676, 'width': 0.0277}
+  peer median, proportional band             {'interval_score': 0.704, 'mae': 0.0415, 'bias': 0.0149, 'coverage': 0.6216, 'width': 0.0273}
+  ridge regression                           {'interval_score': 0.6749, 'mae': 0.0418, 'bias': 0.0151, 'coverage': 0.7191, 'width': 0.0391}
+  matching on peer power and variability     {'interval_score': 0.4948, 'mae': 0.0415, 'bias': 0.0157, 'coverage': 0.7068, 'width': 0.0755}
+  interval gain {'peer median, constant band': [0.392, 0.385, 0.399], 'peer median, proportional band': [0.392, 0.385, 0.4], 'ridge regression': [0.366, 0.359, 0.374], 'matching on peer power and variability': [0.135, 0.132, 0.139]} 
+  point gain [0.004, 0.002, 0.005] {2016: 0.845, 2017: 0.851, 2018: 0.841, 2019: 0.854, 2020: 0.835, 2021: 0.829, 2022: 0.793, 2023: 0.654} {'(0.05, 0.1]': 0.832, '(0.1, 0.2]': 0.821, '(0.2, 0.4]': 0.82, '(0.4, 0.7]': 0.787, '(0.7, 1.5]': 0.806}
+
+LOCAL [0.9654398560523987, 1.011703372001648] 0.07737855791618865
+  gradient boosted quantiles                 {'interval_score': 0.4256, 'mae': 0.041, 'bias': 0.019, 'coverage': 0.8304, 'width': 0.0869}
+  peer median, constant band                 {'interval_score': 0.6745, 'mae': 0.0411, 'bias': 0.0147, 'coverage': 0.7877, 'width': 0.0464}
+  peer median, proportional band             {'interval_score': 0.6658, 'mae': 0.0411, 'bias': 0.0147, 'coverage': 0.779, 'width': 0.0583}
+  ridge regression                           {'interval_score': 0.658, 'mae': 0.0415, 'bias': 0.0148, 'coverage': 0.7773, 'width': 0.0516}
+  matching on peer power and variability     {'interval_score': 0.469, 'mae': 0.0411, 'bias': 0.0154, 'coverage': 0.8291, 'width': 0.1032}
+801 s

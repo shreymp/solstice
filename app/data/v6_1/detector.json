@@ -1,0 +1,96 @@
+{
+ "version": "v6-detect-2",
+ "training_hash": "f1ff96cd6292d7a0cb1c3935c37ec7d91f531756039f14ef9cc5946b059f3574",
+ "features": [
+  "median shortfall against the neighbour median",
+  "voltage share, current share and power share of the other string, against their own past days"
+ ],
+ "not_used": [
+  "Model A",
+  "Model B",
+  "temperature",
+  "device or site id",
+  "date",
+  "clock time"
+ ],
+ "neighbour": {
+  "step": 300,
+  "default": "fa0.01",
+  "points": {
+   "fa0.01": {
+    "window": 72,
+    "threshold": 0.097905,
+    "fit": {
+     "false_alarms": 214,
+     "healthy_days": 23599,
+     "rate": 0.00906818085512098,
+     "episodes": 31,
+     "detected": 30,
+     "median_delay_h": 10.666666666666666,
+     "mean_capped_h": 16.37903225806452
+    }
+   },
+   "fa0.05": {
+    "window": 72,
+    "threshold": 0.01138,
+    "fit": {
+     "false_alarms": 784,
+     "healthy_days": 23599,
+     "rate": 0.033221746684181534,
+     "episodes": 31,
+     "detected": 31,
+     "median_delay_h": 10.416666666666666,
+     "mean_capped_h": 12.155913978494626
+    }
+   }
+  },
+  "band": [
+   [
+    0.84254,
+    1.47446
+   ],
+   [
+    0.94309,
+    1.11237
+   ],
+   [
+    0.95296,
+    1.15043
+   ],
+   [
+    0.97592,
+    1.09799
+   ],
+   [
+    0.98982,
+    1.07672
+   ],
+   [
+    0.99925,
+    1.00084
+   ]
+  ],
+  "steady": 0.02,
+  "lo": 0.1,
+  "hi": 0.8,
+  "spread": 0.25,
+  "stop": 0.05,
+  "latch_s": 86400,
+  "labels": "23,599 healthy inverter-days and 31 losses at one California farm, before June 2021"
+ },
+ "electrical": {
+  "step": 10,
+  "window": 18,
+  "threshold": 0.08,
+  "highest_healthy": 0.06234,
+  "cuts": {
+   "open": 0.5,
+   "short": 0.11,
+   "resistance": 0.04
+  },
+  "strong_light": 600.0,
+  "settle_s": 180,
+  "rearm_s": 120,
+  "labels": "32 trials and 130 healthy string-hours at one two-string plant"
+ }
+}

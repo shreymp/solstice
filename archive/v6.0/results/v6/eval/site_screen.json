@@ -1,0 +1,213 @@
+{
+ "screened": "2026-12-26, metadata, documents and file listings only. No time series of any candidate was opened. For 1202 and 1203 only file names and sizes were listed.",
+ "rules": "docs/V6_SITE_SCREEN.md, written before looking",
+ "pvdaq_metadata_files_read": 1860,
+ "pvdaq_metadata_fetch_errors": 13,
+ "circuit_comparison": [
+  {
+   "site": "PVDAQ 1202, 6 Executive Campus",
+   "where": "Cherry Hill, New Jersey",
+   "facts": "6 string inverters (SMA SB8000W), 51.84 kW, one roof plane (tilt 10, azimuth 230), 2010-12-29 to 2020-07-26, 40 channels: AC power, DC power, DC current, DC voltage and temperature per inverter, plus plane-of-array light and a meter",
+   "rules": {
+    "A1": "yes, but 6, not 12",
+    "A2": "yes",
+    "A3": "unknown: last stamp 17:05 and about 33,000 rows per channel a year",
+    "A4": "yes on paper, 9.6 years. The QA note says the filtered series is under 1 year",
+    "A5": "partly: DC current is a separate channel of the SAME inverter. No log or work orders",
+    "A6": "yes, America/New_York",
+    "A7": "yes, CC BY 4.0 unless otherwise noted (data.openei.org/submissions/4568)",
+    "A8": "yes"
+   },
+   "decision": "conditional",
+   "why": "The only one of the two reserved sites that could be used. A secondary site at most. Two blanks must be closed from documents first: reading step and strings per inverter",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1202_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 1203, EJ DeSeta",
+   "where": "Wilmington, Delaware",
+   "facts": "2 central inverters (100 kW each), 197 kW, 23 channels, error codes, no DC current channel. QA: wrong mounting config, under 10% daytime values",
+   "rules": {
+    "A1": "NO, 2 devices",
+    "A2": "doubtful",
+    "A3": "unknown",
+    "A4": "yes",
+    "A5": "error codes for full stops only",
+    "A6": "yes",
+    "A7": "yes, CC BY 4.0",
+    "A8": "yes"
+   },
+   "decision": "rejected",
+   "why": "2 devices: a neighbour comparison needs 4",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1203_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 1199, Hunt Valley",
+   "where": "Maryland",
+   "facts": "7 inverters, tilt 20, 10.2 years, DC current per inverter, no plane-of-array light",
+   "rules": {
+    "A1": "yes, 7",
+    "A5": "same as 1202",
+    "A8": "yes, but Maryland is a development climate"
+   },
+   "decision": "reserve",
+   "why": "Same contributor and channel layout as 1202. Could be pooled with it",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1199_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 1200, BWI Hilton",
+   "where": "Maryland",
+   "facts": "6 inverters, tilt 10, 9.8 years, DC current per inverter, about 17,000 rows per channel a year",
+   "rules": {
+    "A1": "yes, 6",
+    "A3": "doubtful: half the rows of 1202",
+    "A5": "same as 1202"
+   },
+   "decision": "reserve",
+   "why": "As 1199, with more gaps",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1200_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 1204, The Wharf",
+   "where": "Pennsylvania",
+   "facts": "9 inverters, tilt 5, 7.1 years, DC current per inverter",
+   "rules": {
+    "A1": "yes, 9",
+    "A4": "QA status: fail, less than 1.0 years of data",
+    "A5": "same as 1202"
+   },
+   "decision": "rejected",
+   "why": "Failed the archive's own quality check",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1204_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 1368, Heritage Park",
+   "where": "Henderson, Nevada",
+   "facts": "6 inverters, 7.2 years, DC current per inverter, no tilt or azimuth given",
+   "rules": {
+    "A1": "yes, 6",
+    "A2": "NO, not stated"
+   },
+   "decision": "rejected",
+   "why": "Orientation is blank",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1368_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 1369, Police Station",
+   "where": "Henderson, Nevada",
+   "facts": "9 inverters, 7.2 years. QA: wrong mounting config identified",
+   "rules": {
+    "A1": "yes, 9",
+    "A2": "NO, not stated"
+   },
+   "decision": "rejected",
+   "why": "Orientation is blank and flagged wrong",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/1369_system_metadata.json"
+  },
+  {
+   "site": "PVDAQ 7333 and 7334, Shine On",
+   "where": "California",
+   "facts": "205 MW on trackers, over 4,000 channels",
+   "rules": {
+    "A1": "yes",
+    "A2": "moving",
+    "A4": "QA status: fail"
+   },
+   "decision": "rejected",
+   "why": "Trackers, and it failed the archive's quality check",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/"
+  },
+  {
+   "site": "PVDAQ New Orleans homes, PVDB and pvoutput groups",
+   "where": "many",
+   "facts": "Homes with 4 channels; module-level units without location or tilt, 3 years or less; pvoutput entries with 2 channels",
+   "rules": {
+    "A1": "mostly no",
+    "A2": "NO",
+    "A5": "NO"
+   },
+   "decision": "rejected",
+   "why": "No comparable neighbours, no orientation, or no separate channel for labels",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/"
+  },
+  {
+   "site": "PVDAQ 2107, 9068, 9069, 2105 and NIST 4901 to 4903",
+   "where": "CA, CO, GA, MD",
+   "facts": "-",
+   "rules": {
+    "A8": "NO"
+   },
+   "decision": "rejected",
+   "why": "Already used by this project",
+   "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/csv/system_metadata/"
+  },
+  {
+   "site": "Zenodo 11518305 and 11518306, PID plants",
+   "where": "C\u00f3rdoba, Spain",
+   "facts": "Monthly production and string open-circuit voltage",
+   "rules": {
+    "A3": "NO"
+   },
+   "decision": "rejected",
+   "why": "Monthly",
+   "source": "https://zenodo.org/records/11518305"
+  },
+  {
+   "site": "Mendeley 9fdvyjrf67",
+   "where": "not stated",
+   "facts": "8 string inverters, 30 minute readings, April to June 2025, status codes",
+   "rules": {
+    "A3": "NO",
+    "A4": "NO"
+   },
+   "decision": "rejected",
+   "why": "30 minutes, 3 months",
+   "source": "https://data.mendeley.com/datasets/9fdvyjrf67/2"
+  }
+ ],
+ "module_experiment": [
+  {
+   "site": "Mendeley g6m3pbh5kw, PPGEN-SILVA2020",
+   "where": "-",
+   "facts": "One string of 6 panels: each shaded in part or whole, or shorted, plus arcs. V, I, light, air temperature. 100 ms bursts over 21 days",
+   "rules": {
+    "B1": "yes",
+    "B2": "before and after, not at the same time",
+    "B3": "yes",
+    "B4": "light yes, module temperature NO",
+    "B5": "one string: a case study",
+    "B6": "yes, CC BY 4.0"
+   },
+   "decision": "case study only",
+   "why": "No module temperature and no parallel reference. Next choice if a second electrical case is wanted",
+   "source": "https://data.mendeley.com/datasets/g6m3pbh5kw"
+  },
+  {
+   "site": "Mendeley r259wjxhhx",
+   "where": "-",
+   "facts": "Simulated current-voltage curves",
+   "rules": {
+    "B1": "simulated",
+    "B3": "NO"
+   },
+   "decision": "rejected",
+   "why": "Not measurements",
+   "source": "https://data.mendeley.com/datasets/r259wjxhhx"
+  },
+  {
+   "site": "UTFPR, La R\u00e9union, TECNALIA",
+   "where": "Brazil, R\u00e9union, Spain",
+   "facts": "-",
+   "rules": {
+    "B6": "NO"
+   },
+   "decision": "rejected",
+   "why": "Already used by this project",
+   "source": "-"
+  }
+ ],
+ "result": "No site passes every rule. 1202 is conditional and secondary. No site with 12 or more like inverters, a maintenance log and an open license was found.",
+ "sealed": [
+  "PVDAQ 1202",
+  "PVDAQ 1203"
+ ]
+}

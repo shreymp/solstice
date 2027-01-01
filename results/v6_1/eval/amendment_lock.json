@@ -1,0 +1,43 @@
+{
+ "note": "Made AFTER every v6 and v6.1 score was seen, by the same team. It fixes which files the v6.1 numbers came from. It is not a promise made in advance, and no outside witness holds it.",
+ "first_lock": {
+  "file": "results/v6/eval/protocol_lock.json",
+  "sha256": "df812d61882d2effc75b8dff592049e025402a02dc743dac1b3a0bbd87f1e37d"
+ },
+ "locks": [
+  {
+   "locked_utc": "2026-12-27T15:45:02+00:00",
+   "reason": "v6.1 corrections after the outside audit of December 27, 2026: gap-aware count, valid JSON, new recovery methods scored, stricter blind runner. No scoring rule changed.",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "b6756b8c303dfa4d5ffa354ccd791d942a5173c7e0ec86f047fa0d457a6837dd",
+    "docs/V6_1_CONTRACT.md": "065f83c8e1ddbe2a0a5ff7e734b7865cdc16662ece9954ac4ae12b43dac4323e",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "ba13b0fdd695e83dee936a5f0c8583fd43df5d1dc6b39c0f9fda5b2e3a5df407",
+    "science/v6/eval_metrics.py": "0397e108b82748524704e1c7e8e02d9941ce834b878c362778c26d34c992efad",
+    "science/v6/eval_score.py": "b07c817777297114462c57fe0dff6645dad00a706f61badb9f99721f2cff9134",
+    "science/v6/eval_gaps.py": "24fcfd1aa26be39f0ce7dd333972e7be7f2304b4c40fd6d7312ec7345b68dab4",
+    "science/v6/eval_parity.py": "41fae21f495aad60d513ee61f1750035ebd2ce2b8b18828e7b3de0d174defebd",
+    "tools/v6_blind_runner.py": "8cf7b3d807d277527c379c5cca408bd008663b3893efd9486383fcf81ed5182d",
+    "results/v6_1/data/episodes.json": "3e6585d404c4e3d5fa8f644f9f2c089d2aa98d8e3a55a89c29bcfd5917d02d24",
+    "results/v6_1/eval/gap_rule.json": "9f6c5510818bfee65228cd3dcb29a22191b94c644e898bdd416cc04eaa94d8cd"
+   }
+  },
+  {
+   "locked_utc": "2026-12-27T23:46:26+00:00",
+   "reason": "Corrections after a second, fresh review on December 27, 2026: the blind runner counts a healthy day only if the detector had an hour of usable readings, checks that both files share a clock, and knows one person under two spellings. The parity check runs its two halves side by side. No scoring rule changed.",
+   "sha256": {
+    "docs/V6_PROTOCOL.md": "b6756b8c303dfa4d5ffa354ccd791d942a5173c7e0ec86f047fa0d457a6837dd",
+    "docs/V6_1_CONTRACT.md": "b535dfd3d9e9921a1a913cdb0be4e0f72a027fe93561862829bf8dbe3eb3124b",
+    "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+    "science/v6/common.py": "ba13b0fdd695e83dee936a5f0c8583fd43df5d1dc6b39c0f9fda5b2e3a5df407",
+    "science/v6/eval_metrics.py": "0397e108b82748524704e1c7e8e02d9941ce834b878c362778c26d34c992efad",
+    "science/v6/eval_score.py": "b07c817777297114462c57fe0dff6645dad00a706f61badb9f99721f2cff9134",
+    "science/v6/eval_gaps.py": "24fcfd1aa26be39f0ce7dd333972e7be7f2304b4c40fd6d7312ec7345b68dab4",
+    "science/v6/eval_parity.py": "b501cd17b0f846b017b8bf0ca1edaa9128988e513e03d6ba7447105cf53ec545",
+    "tools/v6_blind_runner.py": "edf9a2137c47cb293da0733919c329a4a804b8d656a51596ffd31e706db6cba9",
+    "results/v6_1/data/episodes.json": "3e6585d404c4e3d5fa8f644f9f2c089d2aa98d8e3a55a89c29bcfd5917d02d24",
+    "results/v6_1/eval/gap_rule.json": "9f6c5510818bfee65228cd3dcb29a22191b94c644e898bdd416cc04eaa94d8cd"
+   }
+  }
+ ]
+}

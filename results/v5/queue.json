@@ -1,0 +1,656 @@
+{
+ "version": "v5-queue-1",
+ "gate": {
+  "closes": 100,
+  "repeats": 30,
+  "inverters": 12
+ },
+ "slots_note": "Slot counts are design examples. No operator has been asked.",
+ "bases": {
+  "1-day watch": {
+   "setting": "W1",
+   "training": {
+    "closes": 669,
+    "repeats": 474,
+    "inverters": 24,
+    "inverters_with_a_repeat": 20
+   },
+   "cases": 234,
+   "repeats": 147,
+   "gate_met": true,
+   "model": {
+    "C": 1.0,
+    "coefficients": {
+     "log_episodes_30d": 1.3325,
+     "log_episodes_90d": 0.8585,
+     "log_rate_per_100h": -0.7617,
+     "log_days_since_return": 0.2119,
+     "no_history": -0.0293,
+     "log_stop_hours": -0.1002,
+     "normal_share": 0.0643,
+     "log_exposure_min": 0.0555,
+     "log_others_stopped": 0.0823
+    },
+    "intercept": 1.1580380738007419,
+    "note": "Per standard deviation. Priorities, not probabilities."
+   },
+   "sessions_with_cases": 53,
+   "busiest_session": 14,
+   "orders": {
+    "Oldest first": {
+     "1": {
+      "reviewed": 53,
+      "repeats_flagged": 25,
+      "quiet_delayed": 28
+     },
+     "2": {
+      "reviewed": 94,
+      "repeats_flagged": 50,
+      "quiet_delayed": 44
+     },
+     "3": {
+      "reviewed": 131,
+      "repeats_flagged": 75,
+      "quiet_delayed": 56
+     },
+     "5": {
+      "reviewed": 184,
+      "repeats_flagged": 109,
+      "quiet_delayed": 75
+     }
+    },
+    "30-day flag": {
+     "1": {
+      "reviewed": 53,
+      "repeats_flagged": 29,
+      "quiet_delayed": 24
+     },
+     "2": {
+      "reviewed": 94,
+      "repeats_flagged": 56,
+      "quiet_delayed": 38
+     },
+     "3": {
+      "reviewed": 131,
+      "repeats_flagged": 79,
+      "quiet_delayed": 52
+     },
+     "5": {
+      "reviewed": 184,
+      "repeats_flagged": 113,
+      "quiet_delayed": 71
+     }
+    },
+    "Episodes in 30 days": {
+     "1": {
+      "reviewed": 53,
+      "repeats_flagged": 33,
+      "quiet_delayed": 20
+     },
+     "2": {
+      "reviewed": 94,
+      "repeats_flagged": 62,
+      "quiet_delayed": 32
+     },
+     "3": {
+      "reviewed": 131,
+      "repeats_flagged": 88,
+      "quiet_delayed": 43
+     },
+     "5": {
+      "reviewed": 184,
+      "repeats_flagged": 118,
+      "quiet_delayed": 66
+     }
+    },
+    "Episodes per 100 bright hours": {
+     "1": {
+      "reviewed": 53,
+      "repeats_flagged": 33,
+      "quiet_delayed": 20
+     },
+     "2": {
+      "reviewed": 94,
+      "repeats_flagged": 62,
+      "quiet_delayed": 32
+     },
+     "3": {
+      "reviewed": 131,
+      "repeats_flagged": 85,
+      "quiet_delayed": 46
+     },
+     "5": {
+      "reviewed": 184,
+      "repeats_flagged": 116,
+      "quiet_delayed": 68
+     }
+    },
+    "Small learned model, unseen inverters": {
+     "1": {
+      "reviewed": 53,
+      "repeats_flagged": 33,
+      "quiet_delayed": 20
+     },
+     "2": {
+      "reviewed": 94,
+      "repeats_flagged": 61,
+      "quiet_delayed": 33
+     },
+     "3": {
+      "reviewed": 131,
+      "repeats_flagged": 86,
+      "quiet_delayed": 45
+     },
+     "5": {
+      "reviewed": 184,
+      "repeats_flagged": 115,
+      "quiet_delayed": 69
+     }
+    }
+   },
+   "best_simple": {
+    "1": "Episodes in 30 days",
+    "2": "Episodes in 30 days",
+    "3": "Episodes in 30 days",
+    "5": "Episodes in 30 days"
+   },
+   "rate_minus_oldest": {
+    "1": [
+     8,
+     -15.0,
+     33.0
+    ],
+    "2": [
+     12,
+     -24.0,
+     57.0
+    ],
+    "3": [
+     10,
+     -24.0,
+     52.0
+    ],
+    "5": [
+     7,
+     -15.0,
+     31.0
+    ]
+   },
+   "count_minus_oldest": {
+    "1": [
+     8,
+     -8.0,
+     28.0
+    ],
+    "2": [
+     12,
+     -16.0,
+     47.0
+    ],
+    "3": [
+     13,
+     -15.0,
+     51.0
+    ],
+    "5": [
+     9,
+     -10.0,
+     33.0
+    ]
+   },
+   "model_minus_best_simple": {
+    "1": [
+     0,
+     -11.0,
+     12.0
+    ],
+    "2": [
+     -1,
+     -7.0,
+     5.0
+    ],
+    "3": [
+     -2,
+     -10.0,
+     7.0
+    ],
+    "5": [
+     -3,
+     -10.0,
+     4.0
+    ]
+   },
+   "keep_model": false
+  },
+  "Proposed v5": {
+   "setting": "fixed0.15+e60#h5",
+   "training": {
+    "closes": 226,
+    "repeats": 107,
+    "inverters": 24,
+    "inverters_with_a_repeat": 17
+   },
+   "cases": 102,
+   "repeats": 39,
+   "gate_met": true,
+   "model": {
+    "C": 1.0,
+    "coefficients": {
+     "log_episodes_30d": 0.6532,
+     "log_episodes_90d": 1.2085,
+     "log_rate_per_100h": -0.6101,
+     "log_days_since_return": 0.2055,
+     "no_history": -0.1108,
+     "log_stop_hours": -0.0277,
+     "normal_share": 0.0357,
+     "log_exposure_min": 0.3516,
+     "log_others_stopped": 0.0601
+    },
+    "intercept": -0.16038219835807038,
+    "note": "Per standard deviation. Priorities, not probabilities."
+   },
+   "sessions_with_cases": 39,
+   "busiest_session": 7,
+   "orders": {
+    "Oldest first": {
+     "1": {
+      "reviewed": 39,
+      "repeats_flagged": 12,
+      "quiet_delayed": 27
+     },
+     "2": {
+      "reviewed": 63,
+      "repeats_flagged": 22,
+      "quiet_delayed": 41
+     },
+     "3": {
+      "reviewed": 79,
+      "repeats_flagged": 29,
+      "quiet_delayed": 50
+     },
+     "5": {
+      "reviewed": 96,
+      "repeats_flagged": 37,
+      "quiet_delayed": 59
+     }
+    },
+    "30-day flag": {
+     "1": {
+      "reviewed": 39,
+      "repeats_flagged": 13,
+      "quiet_delayed": 26
+     },
+     "2": {
+      "reviewed": 63,
+      "repeats_flagged": 27,
+      "quiet_delayed": 36
+     },
+     "3": {
+      "reviewed": 79,
+      "repeats_flagged": 33,
+      "quiet_delayed": 46
+     },
+     "5": {
+      "reviewed": 96,
+      "repeats_flagged": 38,
+      "quiet_delayed": 58
+     }
+    },
+    "Episodes in 30 days": {
+     "1": {
+      "reviewed": 39,
+      "repeats_flagged": 15,
+      "quiet_delayed": 24
+     },
+     "2": {
+      "reviewed": 63,
+      "repeats_flagged": 27,
+      "quiet_delayed": 36
+     },
+     "3": {
+      "reviewed": 79,
+      "repeats_flagged": 33,
+      "quiet_delayed": 46
+     },
+     "5": {
+      "reviewed": 96,
+      "repeats_flagged": 38,
+      "quiet_delayed": 58
+     }
+    },
+    "Episodes per 100 bright hours": {
+     "1": {
+      "reviewed": 39,
+      "repeats_flagged": 15,
+      "quiet_delayed": 24
+     },
+     "2": {
+      "reviewed": 63,
+      "repeats_flagged": 27,
+      "quiet_delayed": 36
+     },
+     "3": {
+      "reviewed": 79,
+      "repeats_flagged": 32,
+      "quiet_delayed": 47
+     },
+     "5": {
+      "reviewed": 96,
+      "repeats_flagged": 36,
+      "quiet_delayed": 60
+     }
+    },
+    "Small learned model, unseen inverters": {
+     "1": {
+      "reviewed": 39,
+      "repeats_flagged": 11,
+      "quiet_delayed": 28
+     },
+     "2": {
+      "reviewed": 63,
+      "repeats_flagged": 24,
+      "quiet_delayed": 39
+     },
+     "3": {
+      "reviewed": 79,
+      "repeats_flagged": 32,
+      "quiet_delayed": 47
+     },
+     "5": {
+      "reviewed": 96,
+      "repeats_flagged": 36,
+      "quiet_delayed": 60
+     }
+    }
+   },
+   "best_simple": {
+    "1": "Episodes in 30 days",
+    "2": "30-day flag",
+    "3": "30-day flag",
+    "5": "30-day flag"
+   },
+   "rate_minus_oldest": {
+    "1": [
+     3,
+     -9.0,
+     16.0
+    ],
+    "2": [
+     5,
+     0.0,
+     11.0
+    ],
+    "3": [
+     3,
+     0.0,
+     6.0
+    ],
+    "5": [
+     -1,
+     -4.0,
+     2.0
+    ]
+   },
+   "count_minus_oldest": {
+    "1": [
+     3,
+     -1.0,
+     8.0
+    ],
+    "2": [
+     5,
+     1.0,
+     10.0
+    ],
+    "3": [
+     4,
+     -1.0,
+     9.0
+    ],
+    "5": [
+     1,
+     0.0,
+     3.0
+    ]
+   },
+   "model_minus_best_simple": {
+    "1": [
+     -4,
+     -19.0,
+     8.0
+    ],
+    "2": [
+     -3,
+     -8.0,
+     1.0
+    ],
+    "3": [
+     -1,
+     -5.0,
+     2.0
+    ],
+    "5": [
+     -2,
+     -5.0,
+     0.0
+    ]
+   },
+   "keep_model": false
+  },
+  "5-day watch": {
+   "setting": "W5",
+   "training": {
+    "closes": 280,
+    "repeats": 128,
+    "inverters": 24,
+    "inverters_with_a_repeat": 14
+   },
+   "cases": 105,
+   "repeats": 32,
+   "gate_met": true,
+   "model": {
+    "C": 0.1,
+    "coefficients": {
+     "log_episodes_30d": 0.1661,
+     "log_episodes_90d": 0.3663,
+     "log_rate_per_100h": 0.1661,
+     "log_days_since_return": -0.2434,
+     "no_history": -0.265,
+     "log_stop_hours": -0.1774,
+     "normal_share": -0.1069,
+     "log_exposure_min": -0.1042,
+     "log_others_stopped": 0.1558
+    },
+    "intercept": -0.2630039850880178,
+    "note": "Per standard deviation. Priorities, not probabilities."
+   },
+   "sessions_with_cases": 41,
+   "busiest_session": 7,
+   "orders": {
+    "Oldest first": {
+     "1": {
+      "reviewed": 41,
+      "repeats_flagged": 11,
+      "quiet_delayed": 30
+     },
+     "2": {
+      "reviewed": 65,
+      "repeats_flagged": 20,
+      "quiet_delayed": 45
+     },
+     "3": {
+      "reviewed": 81,
+      "repeats_flagged": 25,
+      "quiet_delayed": 56
+     },
+     "5": {
+      "reviewed": 98,
+      "repeats_flagged": 29,
+      "quiet_delayed": 69
+     }
+    },
+    "30-day flag": {
+     "1": {
+      "reviewed": 41,
+      "repeats_flagged": 14,
+      "quiet_delayed": 27
+     },
+     "2": {
+      "reviewed": 65,
+      "repeats_flagged": 19,
+      "quiet_delayed": 46
+     },
+     "3": {
+      "reviewed": 81,
+      "repeats_flagged": 25,
+      "quiet_delayed": 56
+     },
+     "5": {
+      "reviewed": 98,
+      "repeats_flagged": 28,
+      "quiet_delayed": 70
+     }
+    },
+    "Episodes in 30 days": {
+     "1": {
+      "reviewed": 41,
+      "repeats_flagged": 15,
+      "quiet_delayed": 26
+     },
+     "2": {
+      "reviewed": 65,
+      "repeats_flagged": 21,
+      "quiet_delayed": 44
+     },
+     "3": {
+      "reviewed": 81,
+      "repeats_flagged": 26,
+      "quiet_delayed": 55
+     },
+     "5": {
+      "reviewed": 98,
+      "repeats_flagged": 29,
+      "quiet_delayed": 69
+     }
+    },
+    "Episodes per 100 bright hours": {
+     "1": {
+      "reviewed": 41,
+      "repeats_flagged": 18,
+      "quiet_delayed": 23
+     },
+     "2": {
+      "reviewed": 65,
+      "repeats_flagged": 24,
+      "quiet_delayed": 41
+     },
+     "3": {
+      "reviewed": 81,
+      "repeats_flagged": 27,
+      "quiet_delayed": 54
+     },
+     "5": {
+      "reviewed": 98,
+      "repeats_flagged": 30,
+      "quiet_delayed": 68
+     }
+    },
+    "Small learned model, unseen inverters": {
+     "1": {
+      "reviewed": 41,
+      "repeats_flagged": 17,
+      "quiet_delayed": 24
+     },
+     "2": {
+      "reviewed": 65,
+      "repeats_flagged": 23,
+      "quiet_delayed": 42
+     },
+     "3": {
+      "reviewed": 81,
+      "repeats_flagged": 26,
+      "quiet_delayed": 55
+     },
+     "5": {
+      "reviewed": 98,
+      "repeats_flagged": 29,
+      "quiet_delayed": 69
+     }
+    }
+   },
+   "best_simple": {
+    "1": "Episodes per 100 bright hours",
+    "2": "Episodes per 100 bright hours",
+    "3": "Episodes per 100 bright hours",
+    "5": "Episodes per 100 bright hours"
+   },
+   "rate_minus_oldest": {
+    "1": [
+     7,
+     1.0,
+     14.0
+    ],
+    "2": [
+     4,
+     -2.0,
+     10.0
+    ],
+    "3": [
+     2,
+     -3.0,
+     7.0
+    ],
+    "5": [
+     1,
+     -2.0,
+     4.0
+    ]
+   },
+   "count_minus_oldest": {
+    "1": [
+     4,
+     -1.0,
+     10.0
+    ],
+    "2": [
+     1,
+     -3.0,
+     5.0
+    ],
+    "3": [
+     1,
+     -4.0,
+     6.0
+    ],
+    "5": [
+     0,
+     -5.0,
+     5.0
+    ]
+   },
+   "model_minus_best_simple": {
+    "1": [
+     -1,
+     -3.0,
+     0.0
+    ],
+    "2": [
+     -1,
+     -6.0,
+     4.0
+    ],
+    "3": [
+     -1,
+     -6.0,
+     4.0
+    ],
+    "5": [
+     -1,
+     -4.0,
+     2.0
+    ]
+   },
+   "keep_model": false
+  }
+ }
+}

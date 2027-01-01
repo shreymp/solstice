@@ -1,0 +1,57 @@
+{
+ "learned range": {
+  "CA strings, false of 41 / recognized of 24": [
+   0,
+   24,
+   41,
+   24
+  ],
+  "MD shadow 2017-18, one day, false / alerts": [
+   2,
+   317
+  ],
+  "CA stops: false, right, open": [
+   256,
+   145,
+   540
+  ]
+ },
+ "fixed amount": {
+  "CA strings, false of 41 / recognized of 24": [
+   0,
+   23,
+   41,
+   24
+  ],
+  "MD shadow 2017-18, one day, false / alerts": [
+   5,
+   319
+  ],
+  "CA stops: false, right, open": [
+   279,
+   176,
+   486
+  ]
+ },
+ "fixed percentage": {
+  "CA strings, false of 41 / recognized of 24": [
+   0,
+   23,
+   41,
+   24
+  ],
+  "MD shadow 2017-18, one day, false / alerts": [
+   5,
+   319
+  ],
+  "CA stops: false, right, open": [
+   282,
+   178,
+   481
+  ]
+ },
+ "half widths": {
+  "fixed amount": 0.013855129480361938,
+  "fixed percentage": 0.03724975138902664
+ }
+}

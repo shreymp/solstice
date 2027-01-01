@@ -1,0 +1,44 @@
+[
+ {
+  "key": "a",
+  "pair": "a",
+  "name": "Recording A",
+  "clocks": false,
+  "about": "Brazil, 24 minutes"
+ },
+ {
+  "key": "b",
+  "pair": "c",
+  "name": "Recording B",
+  "clocks": true,
+  "about": "California, 7 days"
+ },
+ {
+  "key": "c",
+  "pair": "c",
+  "name": "Recording C",
+  "clocks": true,
+  "about": "California, 7 days"
+ },
+ {
+  "key": "d",
+  "pair": "a",
+  "name": "Recording D",
+  "clocks": false,
+  "about": "Brazil, 24 minutes"
+ },
+ {
+  "key": "e",
+  "pair": "e",
+  "name": "Recording E",
+  "clocks": false,
+  "about": "California, 7 days"
+ },
+ {
+  "key": "f",
+  "pair": "f",
+  "name": "Recording F",
+  "clocks": true,
+  "about": "California, 7 days"
+ }
+]

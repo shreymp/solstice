@@ -1,0 +1,509 @@
+{
+ "built_by": "science/v6/data_provenance.py",
+ "sources": {
+  "ca_2107": {
+   "name": "PVDAQ 2107, Arbuckle, California",
+   "devices": 24,
+   "first": "2017-11-01",
+   "last": "2023-11-07",
+   "days": 2198,
+   "missing_share_daylight": 0.00203,
+   "units": "AC kW over 37.2 kW of panels; DC V, DC A",
+   "time_zone": "America/Los_Angeles, stored in UTC",
+   "sampling": "5 minutes",
+   "files": {
+    "2107/2107_electrical_data.csv": {
+     "sha256": "c6d8402ee90ffbeb22cd32e5c371b66dbd0b3e5accaf5f4d83c4988fd91d74d8",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data.csv",
+     "license": "CC-BY-4.0"
+    },
+    "2107/2107_environment_data.csv": {
+     "sha256": "669f59c7bbcecc6d621788041188454986be1bf8a68c34ef544c2ef640404e06",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_environment_data.csv",
+     "license": "CC-BY-4.0"
+    },
+    "2107/2107_irradiance_data.csv": {
+     "sha256": "f3820b3c705eecabdc76a9a0363b576cae68bc77492891c5da91017d1489031f",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_irradiance_data.csv",
+     "license": "CC-BY-4.0"
+    },
+    "2107/2107_meter_15m_data.csv": {
+     "sha256": "7f6c7cf80aae5dd8dd3687a7df95e35d03ffdc5bc0848256a1d76147bce9eb47",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_meter_15m_data.csv",
+     "license": "CC-BY-4.0"
+    },
+    "2107/2107_system_metadata.json": {
+     "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/metadata/2107_system_metadata.json",
+     "license": "CC-BY-4.0"
+    }
+   },
+   "split_rule": "devices unit % 4; fit before 2021-06-01, score from 2021-06-15; a loss that crosses the gap is purged",
+   "episodes": [
+    {
+     "type": "string_loss",
+     "evidence": "inferred_electrical",
+     "n": 53
+    },
+    {
+     "type": "string_restoration",
+     "evidence": "inferred_electrical",
+     "n": 24
+    }
+   ],
+   "episode_splits": {
+    "fit": 46,
+    "score": 29,
+    "purged": 2
+   }
+  },
+  "md_ground": {
+   "name": "NIST ground array, Maryland",
+   "devices": 7,
+   "first": "2015-01-01",
+   "last": "2018-12-31",
+   "days": 1461,
+   "missing_share_daylight": 0.00761,
+   "units": "DC kW over rated kW; W/m2; C",
+   "time_zone": "UTC-5 all year",
+   "sampling": "1 minute, averaged to 5",
+   "files": {
+    "nist/Ground_1min_2015.zip": {
+     "sha256": "b8d2ed17f796987dd5e7f3d67681263e017b7371fa8564b90890dd11eb6e5102",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/Ground_1min_2016.zip": {
+     "sha256": "f12498294ad3bec41150a9263ac28344563bc24896d907a8b05576d18ae1abf8",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/Ground_1min_2017.zip": {
+     "sha256": "9f96f1b9c709e6c5b1cfd4bb1a267c95a1dd27f9e7deaf83ab21445661d2146a",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/Ground_1min_2018.zip": {
+     "sha256": "e109e74c6b0ac66421914f6db69d25af15e0de4bbfbb0678c69793cdd6a9e3e2",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    }
+   },
+   "split_rule": "development; heat models fit 2015-16, checked 2017",
+   "episodes": [
+    {
+     "type": "string_loss",
+     "evidence": "inferred_electrical",
+     "n": 9
+    },
+    {
+     "type": "unexplained_winter_dip",
+     "evidence": "unknown",
+     "n": 3
+    }
+   ],
+   "episode_splits": {
+    "development": 12
+   }
+  },
+  "md_canopy": {
+   "name": "NIST carport array, Maryland",
+   "devices": 7,
+   "first": "2015-01-01",
+   "last": "2018-12-31",
+   "days": 1461,
+   "missing_share_daylight": 0.00265,
+   "units": "DC kW over rated kW; W/m2",
+   "time_zone": "UTC-5 all year",
+   "sampling": "1 minute, averaged to 5",
+   "files": {
+    "nist/Canopy_1min_2015.zip": {
+     "sha256": "67d707b38f701debf3bec20d6d47bf214a07f77a2ba836181aa41747c57bff79",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/Canopy_1min_2016.zip": {
+     "sha256": "c6042e9da4864a29b6506e138e13d72b959445b22e5f3db91ab0ec0dd54231c4",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/Canopy_1min_2017.zip": {
+     "sha256": "e77f2c4082032e5495a8aab343d3bdcc2300d9dd03968bc871aa555e82c80088",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/Canopy_1min_2018.zip": {
+     "sha256": "017b171bbbf74bcae6eb2753ef4eebc8fb5c949cd7b10da6892217a4c925fb6a",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/WS_2_1min_2015.zip": {
+     "sha256": "f0f6a0a32d383aad5c7b1ed388ec8331ebd971f1b05f107846df59a633a4b2e9",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/WS_2_1min_2016.zip": {
+     "sha256": "49de8481f17af242be0c79f6b5513686fbb5d7be4baf975a00347444586c8375",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/WS_2_1min_2017.zip": {
+     "sha256": "74843895f131e9d4dbc9ae65356d5d1d250234b49cce7ed5d1aedb51edc787e6",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    },
+    "nist/WS_2_1min_2018.zip": {
+     "sha256": "5ac03f003c739a742cf7c3e857fef665cb1fc3fa63e0ac6c5af9198d22d7a266",
+     "url": "https://doi.org/10.18434/M3S67G",
+     "license": "NIST public data"
+    }
+   },
+   "split_rule": "development; shadow mapped on odd days, tested on even days",
+   "episodes": [
+    {
+     "type": "shading",
+     "evidence": "environmental_shading",
+     "n": 348
+    }
+   ],
+   "episode_splits": {
+    "development": 348
+   }
+  },
+  "re_reunion": {
+   "name": "University of La Reunion",
+   "devices": 2,
+   "units": "W, V, A, W/m2, C",
+   "time_zone": "UTC+4",
+   "sampling": "1 second, averaged to 1 and 5 minutes",
+   "files": {
+    "reunion/00_metadata_variable.jpg": {
+     "sha256": "45755d44e3bf77a6f0d6e0a44f3ccfaf738f83f3c75cc8f61b88f8601317bca6",
+     "url": "https://zenodo.org/api/records/7828879/files/00_metadata_variable.jpg/content",
+     "license": "CC-BY-4.0"
+    },
+    "reunion/dt1_solar_and_meteorological_measurement.csv": {
+     "sha256": "ddcb51e725b0d41c87f4536ac9c1c609e9c927cbfe4a1f2aeca3835bcc7114ae",
+     "url": "https://zenodo.org/api/records/7828879/files/dt1_solar_and_meteorological_measurement.csv/content",
+     "license": "CC-BY-4.0"
+    },
+    "reunion/dt2_electrical_production_inverter_1_with_faults.csv": {
+     "sha256": "ba2e1f0b4f19663987138f585fce22f74b79b366b39b29e1655c2ee6dbe6a883",
+     "url": "https://zenodo.org/api/records/7828879/files/dt2_electrical_production_inverter_1_with_faults.csv/content",
+     "license": "CC-BY-4.0"
+    },
+    "reunion/dt3_electrical_production_inverter_2.csv": {
+     "sha256": "91e6ac2563e558b37f58b48c1e626c5bd5cfd3aaee02deaaf244eea44fa9ff77",
+     "url": "https://zenodo.org/api/records/7828879/files/dt3_electrical_production_inverter_2.csv/content",
+     "license": "CC-BY-4.0"
+    }
+   },
+   "split_rule": "development",
+   "missing_share_08_to_17_local": {
+    "p1": 0.1914,
+    "p2": 0.1914,
+    "gti": 0.0214,
+    "dti": 0.0214
+   },
+   "episodes": [
+    {
+     "type": "shading",
+     "evidence": "controlled_intervention",
+     "n": 23
+    }
+   ],
+   "episode_splits": {
+    "development": 23
+   }
+  },
+  "ga_9069": {
+   "name": "PVDAQ 9069, Georgia",
+   "devices": 40,
+   "first": "2016-02-17",
+   "last": "2023-11-28",
+   "days": 2842,
+   "missing_share_daylight": 0.06566,
+   "units": "AC kW over rated kW",
+   "time_zone": "America/New_York wall time, stored in UTC",
+   "sampling": "5 minutes",
+   "files": {
+    "9069/9069_electrical_ac.csv": {
+     "sha256": "a888a7730d8699e0cf4188de8a951682f098c6b4e40ba0ec9a28635903a20425",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_electrical_ac.csv",
+     "license": "CC-BY-4.0"
+    },
+    "9069/9069_environment_data.csv": {
+     "sha256": "7a1bd1ff955a654e988fd274af9e0fb3aa22d5b844e1a6fc2a1f684d7191fb44",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_environment_data.csv",
+     "license": "CC-BY-4.0"
+    },
+    "9069/9069_irradiance_data.csv": {
+     "sha256": "d41a8d0a6c4b050fe78ce2a38bdebc100d02f15aa00d3437a7c7eef59d91c369",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_irradiance_data.csv",
+     "license": "CC-BY-4.0"
+    },
+    "9069/9069_system_metadata.json": {
+     "sha256": "e75e73e47025567bf31e578fbf0006b18f3baa020e0d9342fd98efae7b2e7bb8",
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/metadata/9069_system_metadata.json",
+     "license": "CC-BY-4.0"
+    }
+   },
+   "split_rule": "development, counterexamples only",
+   "episodes": [
+    {
+     "type": "cloud_edge",
+     "evidence": "unknown",
+     "n": 24
+    },
+    {
+     "type": "inverter_stop",
+     "evidence": "inferred_electrical",
+     "n": 2
+    }
+   ],
+   "episode_splits": {
+    "development": 26
+   }
+  },
+  "utfpr": {
+   "name": "UTFPR rooftop plant, Curitiba, Brazil (Lazzaretti et al., Sensors 2020, 20(17), 4688)",
+   "devices": 2,
+   "strings": "2 strings of 8 x C6SU-330P, 5 kW inverter",
+   "rows": 1373798,
+   "days_with_daylight": 16,
+   "missing_share": 0.0,
+   "units": "V, A, W/m2, C",
+   "time_zone": "none in the file. The paper gives a trial schedule: 11:30 resistance, 11:45 open, 12:05 short, 12:25 resistance, 12:40 open, 13:00 short, local time",
+   "sampling": "1 Hz (paper)",
+   "files": {
+    "utfpr/README.md": {
+     "sha256": "5204f6da3e825f093779e8df4f19f66efb7268a2ecb3a3ae81e298caac9e01ca",
+     "url": "https://raw.githubusercontent.com/clayton-h-costa/pv_fault_dataset/HEAD/README.md",
+     "license": "Apache-2.0 (LICENSE file in the repository)"
+    },
+    "utfpr/LICENSE": {
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+     "url": "https://raw.githubusercontent.com/clayton-h-costa/pv_fault_dataset/HEAD/LICENSE",
+     "license": "Apache-2.0 (LICENSE file in the repository)"
+    },
+    "utfpr/dataset_amb.mat": {
+     "sha256": "e4619812a5b6c1331332248f052cb09938f9a43ccac8bcc512796c6e906da7e0",
+     "url": "https://raw.githubusercontent.com/clayton-h-costa/pv_fault_dataset/HEAD/dataset_amb.mat",
+     "license": "Apache-2.0 (LICENSE file in the repository)"
+    },
+    "utfpr/dataset_elec.mat": {
+     "sha256": "c04ed3fcc0e338703e87d387b1ce6ef51da1848e77b4d491e62afe08934ce494",
+     "url": "https://raw.githubusercontent.com/clayton-h-costa/pv_fault_dataset/HEAD/dataset_elec.mat",
+     "license": "Apache-2.0 (LICENSE file in the repository)"
+    }
+   },
+   "split_rule": "leave one whole day out",
+   "row_count_per_day": {
+    "1": 82700,
+    "2": 87370,
+    "3": 85220,
+    "4": 86130,
+    "5": 85740,
+    "6": 83780,
+    "7": 86340,
+    "8": 86640,
+    "9": 85730,
+    "10": 86380,
+    "11": 85360,
+    "12": 83940,
+    "13": 83990,
+    "14": 86400,
+    "15": 86340
+   },
+   "clock_warning": "rows are dropped without a mark, so index differences across nights are not elapsed time. On the days that follow the published schedule, trial starts match it to within about a minute over 90 minutes, so inside a trial session a row is close to a second",
+   "trial_start_minutes_after_first": {
+    "day12": [
+     0.0,
+     15.0,
+     35.0,
+     55.0,
+     70.0,
+     90.0
+    ],
+    "day13": [
+     0.0,
+     15.5,
+     35.5,
+     56.1,
+     70.5,
+     90.5
+    ],
+    "day14": [
+     0.0,
+     14.8,
+     35.0,
+     55.1,
+     69.8,
+     90.0
+    ],
+    "day16": [
+     0.0,
+     14.7,
+     34.8,
+     55.0,
+     69.7,
+     89.8
+    ]
+   },
+   "episodes": [
+    {
+     "type": "open_circuit",
+     "evidence": "controlled_intervention",
+     "n": 10
+    },
+    {
+     "type": "series_resistance",
+     "evidence": "controlled_intervention",
+     "n": 12
+    },
+    {
+     "type": "short_circuit",
+     "evidence": "controlled_intervention",
+     "n": 10
+    }
+   ],
+   "episode_splits": {
+    "day12": 6,
+    "day13": 6,
+    "day14": 6,
+    "day15": 6,
+    "day16": 6,
+    "day9": 1,
+    "day10": 1
+   }
+  },
+  "tecnalia": {
+   "name": "TECNALIA modules, Bilbao (Zenodo 18306410)",
+   "devices": 5,
+   "units": "V, A, W, W/m2, C; the column 'Voc(A)' is volts",
+   "time_zone": "not stated. Solar noon falls near 13:24 in winter and 14:15 in summer, which fits Spanish wall time",
+   "sampling": "timestamps alternate 10 and 5 minutes (minutes 0, 10, 15, 25, 30 ...); the record says 5",
+   "first": "2024-11-01",
+   "last": "2025-07-30",
+   "files": {
+    "tecnalia/TECNALIA.rar": {
+     "sha256": "2bdf42ae6a151048d3f233e49909ff8f418eb2df10ed7a4ce9b2da3549963ac0",
+     "url": "https://zenodo.org/api/records/18306410/files/TECNALIA.rar/content",
+     "license": "CC-BY-4.0"
+    },
+    "tecnalia_poster/poster.pdf": {
+     "sha256": "696186d83ab71c12fbeb98f0d7c964faa7c9a3b9e55f87b7f8d93d9842eca777",
+     "url": "https://zenodo.org/records/18326501",
+     "license": "CC-BY-4.0"
+    }
+   },
+   "split_rule": "case studies only",
+   "frozen_rows": {
+    "JaSolar3": 15133,
+    "NingboSolar": 15465,
+    "TrinaSolar": 14965,
+    "Atersa": 14862,
+    "Photowatt": 15213
+   },
+   "missing_module_temperature": {
+    "JaSolar3": 0.0151,
+    "NingboSolar": 0.0,
+    "TrinaSolar": 0.0,
+    "Atersa": 0.0,
+    "Photowatt": 0.0
+   },
+   "iv_curve_columns": "Isc, Voc, FF present in 49% of rows: adjudication only",
+   "metadata_problems": [
+    "archive holds 5 of the 7 modules; the healthy reference JASolar1 and JASolar2 are missing",
+    "the metadata table says JASolar with no number, so it cannot say which of three equal modules a file belongs to",
+    "weather station placed at 4.61, -74.08 (Bogota) although the modules are in Bilbao",
+    "metadata gives 2024-11-30 as the last day, the data run to 2025-07-30",
+    "no date for the 400 mohm or 165 ohm change",
+    "-9999 stands for missing temperature",
+    "the file repeats its last reading exactly, often all night, with irradiance frozen or interpolated above zero"
+   ],
+   "episodes": [
+    {
+     "type": "module_damage",
+     "evidence": "documented_defect",
+     "n": 4
+    },
+    {
+     "type": "series_resistance_or_shunt_loss",
+     "evidence": "controlled_intervention",
+     "n": 1
+    }
+   ],
+   "episode_splits": {
+    "case study only": 5
+   }
+  }
+ },
+ "rejected": [
+  {
+   "name": "PV-Fault-DS226 v2 (Zenodo 24610147, CC BY 4.0, Douala, 2 modules, 12 sessions, 226,175 readings)",
+   "decision": "downloaded, not used for labels",
+   "reason": "Both label files are rules applied to the same voltage, current and light a detector would read. The authors kept no timed record of when a breaker or potentiometer was moved, and merged series and shunt resistance into one class. Scoring on it would only test whether we can copy their thresholds. Current is capped at 7.75 A and module temperature at 45 C"
+  },
+  {
+   "name": "GPVS-Faults (Mendeley n76t439f65, CC BY 4.0)",
+   "decision": "rejected",
+   "reason": "No irradiance and no temperature column in the published column list, one file per scenario sampled every 10 microseconds, onset only 'halfway' and set by hand. It cannot feed a stream with light, neighbours or days. Download from the original host also failed: HTTP 403 with a web page instead of the file, so nothing in the files was checked"
+  },
+  {
+   "name": "Leakage-aware benchmark (Zenodo 23646443, MIT)",
+   "decision": "not opened",
+   "reason": "Its 20 MB package holds derived 15 minute series from six PVDAQ systems. PVDAQ time series are not approved, and the record does not say which six, so it could contain our sealed sites 1202 or 1203. Its faults on field data are injected, not real, and it does not redistribute the laboratory sets"
+  },
+  {
+   "name": "Mendeley rhg57sfpgs 'solar panel fault diagnosis dataset (raw data)' (CC BY 4.0)",
+   "decision": "rejected",
+   "reason": "No description at all, and the download returned HTTP error page instead of the 3.9 MB archive"
+  },
+  {
+   "name": "Zenodo 20407864 (series and shunt degradation)",
+   "decision": "rejected",
+   "reason": "Simulink simulation, and the record lists no files"
+  },
+  {
+   "name": "Zenodo 23114394 (PV array fault dataset)",
+   "decision": "rejected",
+   "reason": "Real shading is La Reunion again; soiling and hot spots are injected formulas"
+  },
+  {
+   "name": "Zenodo 16694220 (fault isolation with an LSTM)",
+   "decision": "not assessed",
+   "reason": "The record could not be read: the API answered with something that is not JSON ('Expecting value: line 1 column 1')"
+  },
+  {
+   "name": "Zenodo 20690711, Mendeley 3fr92f4xy9",
+   "decision": "rejected",
+   "reason": "simulated curves"
+  },
+  {
+   "name": "Zenodo 14804124 (DC arc faults)",
+   "decision": "rejected",
+   "reason": "2.2 GB, over the size limit, and arcs lasting milliseconds are a different problem"
+  },
+  {
+   "name": "Zenodo 11518306 (three Spanish plants, potential-induced degradation)",
+   "decision": "rejected",
+   "reason": "monthly energy only"
+  },
+  {
+   "name": "Zenodo 18316614, 18316847, 18316996, 18317131 (INES-CEA, Colombia, EURAC, ATAMOS)",
+   "decision": "rejected",
+   "reason": "operating data whose descriptions name no faults"
+  },
+  {
+   "name": "image sets (Zenodo 20860870, 16420123, 17404247, Mendeley 5ssmfpgrpc)",
+   "decision": "rejected",
+   "reason": "thermal or photo images, no time series"
+  },
+  {
+   "name": "PVDAQ 1202 and 1203",
+   "decision": "sealed",
+   "reason": "project approval needed; metadata only"
+  }
+ ]
+}

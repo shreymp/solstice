@@ -1,0 +1,5 @@
+/* Styles for the v6 “Your file” page. */
+.v6 .field[hidden], .v6 .btn[hidden] { display: none; }
+.v6cols th, .v6cols td { text-align: left; vertical-align: middle; } .v6cols tbody th { font-weight: 600; min-width: 8rem; } .v6cols td { white-space: nowrap; } .v6cols select { width: 13rem; }
+.v6 .page .band .tablewrap + p { margin-top: .75rem; }
+@media (max-width: 560px) { .v6cols th, .v6cols td { padding-inline: .4rem; } .v6cols tbody th { min-width: 6rem; } .v6cols select { width: 10rem; } }

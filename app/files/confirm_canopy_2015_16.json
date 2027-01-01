@@ -1,0 +1,706 @@
+{
+ "one day": {
+  "kinds": {
+   "persistent": 348,
+   "not repeated": 29,
+   "not observable": 13
+  },
+  "persistent": {
+   "clusters": 92,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9827586206896551,
+      0.957380275974026,
+      1.0
+     ],
+     "median_hours_to_close": 14.583333333333334
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9827586206896551,
+      0.957380275974026,
+      1.0
+     ],
+     "median_hours_to_close": 39.333333333333336
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9770114942528736,
+     "count": 340,
+     "n": 348,
+     "ci": [
+      0.9452797233602045,
+      0.9972146781182297
+     ],
+     "difference_vs_combined": [
+      0.9597701149425287,
+      0.9187634356068008,
+      0.9882031775604202
+     ],
+     "median_hours_to_close": 17.708333333333336
+    },
+    "simple matching": {
+     "false_reassurance": 0.008620689655172414,
+     "count": 3,
+     "n": 348,
+     "ci": [
+      0.0,
+      0.02735770813255245
+     ],
+     "difference_vs_combined": [
+      -0.008620689655172414,
+      -0.03649981003039513,
+      0.018298328816621492
+     ],
+     "usable_days_of_7": 4.140804597701149,
+     "no_usable_day": 0.008620689655172414,
+     "fewer_than_two": 0.05459770114942529,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 120.16666666666667
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9827586206896551,
+      0.957380275974026,
+      1.0
+     ],
+     "usable_days_of_7": 7.879310344827586,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 15.916666666666666
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.017241379310344827,
+     "count": 6,
+     "n": 348,
+     "ci": [
+      0.0,
+      0.04261972402597402
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 4.186781609195402,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.05747126436781609,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 116.25
+    }
+   }
+  }
+ },
+ "two days": {
+  "kinds": {
+   "persistent": 348,
+   "not repeated": 29,
+   "not observable": 13
+  },
+  "persistent": {
+   "clusters": 92,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9913793103448276,
+      0.9758271425816583,
+      1.0
+     ],
+     "median_hours_to_close": 14.583333333333334
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9913793103448276,
+      0.9758271425816583,
+      1.0
+     ],
+     "median_hours_to_close": 39.333333333333336
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9770114942528736,
+     "count": 340,
+     "n": 348,
+     "ci": [
+      0.9452797233602045,
+      0.9972146781182297
+     ],
+     "difference_vs_combined": [
+      0.9683908045977011,
+      0.9326042761204258,
+      0.9937902532250358
+     ],
+     "median_hours_to_close": 17.708333333333336
+    },
+    "simple matching": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 348,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      -0.008620689655172414,
+      -0.024172857418341766,
+      0.0
+     ],
+     "usable_days_of_7": 4.140804597701149,
+     "no_usable_day": 0.008620689655172414,
+     "fewer_than_two": 0.05459770114942529,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": null
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9913793103448276,
+      0.9758271425816583,
+      1.0
+     ],
+     "usable_days_of_7": 7.879310344827586,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 39.916666666666664
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.008620689655172414,
+     "count": 3,
+     "n": 348,
+     "ci": [
+      0.0,
+      0.024172857418341763
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 4.186781609195402,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.05747126436781609,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 140.25
+    }
+   }
+  }
+ },
+ "one day, light model that never saw Maryland": {
+  "kinds": {
+   "persistent": 348,
+   "not repeated": 29,
+   "not observable": 13
+  },
+  "persistent": {
+   "clusters": 92,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.8505747126436781,
+      0.7850653249334066,
+      0.9049021578338049
+     ],
+     "median_hours_to_close": 14.583333333333334
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.8505747126436781,
+      0.7850653249334066,
+      0.9049021578338049
+     ],
+     "median_hours_to_close": 39.333333333333336
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9770114942528736,
+     "count": 340,
+     "n": 348,
+     "ci": [
+      0.9452797233602045,
+      0.9972146781182297
+     ],
+     "difference_vs_combined": [
+      0.8275862068965517,
+      0.7545401996847083,
+      0.8879785247432306
+     ],
+     "median_hours_to_close": 17.708333333333336
+    },
+    "simple matching": {
+     "false_reassurance": 0.008620689655172414,
+     "count": 3,
+     "n": 348,
+     "ci": [
+      0.0,
+      0.02735770813255245
+     ],
+     "difference_vs_combined": [
+      -0.14080459770114942,
+      -0.2082310899344848,
+      -0.08059701492537313
+     ],
+     "usable_days_of_7": 4.140804597701149,
+     "no_usable_day": 0.008620689655172414,
+     "fewer_than_two": 0.05459770114942529,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 120.16666666666667
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 348,
+     "n": 348,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.8505747126436781,
+      0.7850653249334066,
+      0.9049021578338049
+     ],
+     "usable_days_of_7": 7.879310344827586,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 15.916666666666666
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.14942528735632185,
+     "count": 52,
+     "n": 348,
+     "ci": [
+      0.09509784216619502,
+      0.21493467506659336
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 5.491379310344827,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.008620689655172414,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 94.08333333333334
+    }
+   }
+  }
+ },
+ "one day, measured beam": {
+  "kinds": {
+   "persistent": 356,
+   "not repeated": 30,
+   "not observable": 13
+  },
+  "persistent": {
+   "clusters": 96,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 356,
+     "n": 356,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9691011235955056,
+      0.9369658991547654,
+      0.9943985393600338
+     ],
+     "median_hours_to_close": 14.583333333333334
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 356,
+     "n": 356,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9691011235955056,
+      0.9369658991547654,
+      0.9943985393600338
+     ],
+     "median_hours_to_close": 39.375
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9775280898876404,
+     "count": 348,
+     "n": 356,
+     "ci": [
+      0.94691616177512,
+      0.9972375690607734
+     ],
+     "difference_vs_combined": [
+      0.9466292134831461,
+      0.9042516758962402,
+      0.980394887760118
+     ],
+     "median_hours_to_close": 17.833333333333332
+    },
+    "simple matching": {
+     "false_reassurance": 0.008426966292134831,
+     "count": 3,
+     "n": 356,
+     "ci": [
+      0.0,
+      0.031834482758620684
+     ],
+     "difference_vs_combined": [
+      -0.02247191011235955,
+      -0.05884750639386189,
+      0.011777549601668396
+     ],
+     "usable_days_of_7": 4.095505617977528,
+     "no_usable_day": 0.011235955056179775,
+     "fewer_than_two": 0.05898876404494382,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 120.16666666666667
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 356,
+     "n": 356,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9691011235955056,
+      0.9369658991547654,
+      0.9943985393600338
+     ],
+     "usable_days_of_7": 7.865168539325842,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 15.916666666666666
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.03089887640449438,
+     "count": 11,
+     "n": 356,
+     "ci": [
+      0.0056014606399662934,
+      0.06303410084523461
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 5.294943820224719,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0028089887640449437,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 116.25
+    }
+   }
+  }
+ },
+ "one day, brightness only": {
+  "kinds": {
+   "persistent": 356,
+   "not repeated": 30,
+   "not observable": 13
+  },
+  "persistent": {
+   "clusters": 96,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 356,
+     "n": 356,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.351123595505618,
+      0.2660087833611343,
+      0.43056294326241135
+     ],
+     "median_hours_to_close": 14.583333333333334
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 356,
+     "n": 356,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.351123595505618,
+      0.2660087833611343,
+      0.43056294326241135
+     ],
+     "median_hours_to_close": 39.375
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9775280898876404,
+     "count": 348,
+     "n": 356,
+     "ci": [
+      0.94691616177512,
+      0.9972375690607734
+     ],
+     "difference_vs_combined": [
+      0.32865168539325845,
+      0.23273048349774694,
+      0.41180116674769074
+     ],
+     "median_hours_to_close": 17.833333333333332
+    },
+    "simple matching": {
+     "false_reassurance": 0.008426966292134831,
+     "count": 3,
+     "n": 356,
+     "ci": [
+      0.0,
+      0.031834482758620684
+     ],
+     "difference_vs_combined": [
+      -0.6404494382022472,
+      -0.7294429462329344,
+      -0.5564366637779797
+     ],
+     "usable_days_of_7": 4.095505617977528,
+     "no_usable_day": 0.011235955056179775,
+     "fewer_than_two": 0.05898876404494382,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 120.16666666666667
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 356,
+     "n": 356,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.351123595505618,
+      0.2660087833611343,
+      0.43056294326241135
+     ],
+     "usable_days_of_7": 7.865168539325842,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 15.916666666666666
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.648876404494382,
+     "count": 231,
+     "n": 356,
+     "ci": [
+      0.5694370567375886,
+      0.7339912166388657
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.025280898876405,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 71.91666666666667
+    }
+   }
+  }
+ },
+ "one day, expected output trained on California only": {
+  "kinds": {
+   "persistent": 353,
+   "not repeated": 27,
+   "not observable": 13
+  },
+  "persistent": {
+   "clusters": 92,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 353,
+     "n": 353,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9943342776203966,
+      0.9820345794896693,
+      1.0
+     ],
+     "median_hours_to_close": 14.5
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 353,
+     "n": 353,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9943342776203966,
+      0.9820345794896693,
+      1.0
+     ],
+     "median_hours_to_close": 39.333333333333336
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9745042492917847,
+     "count": 344,
+     "n": 353,
+     "ci": [
+      0.941502994011976,
+      0.9970594666438004
+     ],
+     "difference_vs_combined": [
+      0.9688385269121813,
+      0.9356653171390013,
+      0.9918261684042174
+     ],
+     "median_hours_to_close": 17.666666666666668
+    },
+    "simple matching": {
+     "false_reassurance": 0.0084985835694051,
+     "count": 3,
+     "n": 353,
+     "ci": [
+      0.0,
+      0.026952213397977456
+     ],
+     "difference_vs_combined": [
+      0.0028328611898017,
+      -0.016760950190131917,
+      0.025001740947075208
+     ],
+     "usable_days_of_7": 4.141643059490085,
+     "no_usable_day": 0.0084985835694051,
+     "fewer_than_two": 0.056657223796033995,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 120.16666666666667
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 353,
+     "n": 353,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9943342776203966,
+      0.9820345794896693,
+      1.0
+     ],
+     "usable_days_of_7": 7.8696883852691215,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 15.833333333333334
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.0056657223796034,
+     "count": 2,
+     "n": 353,
+     "ci": [
+      0.0,
+      0.017965420510330687
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 4.405099150141643,
+     "no_usable_day": 0.0056657223796034,
+     "fewer_than_two": 0.025495750708215296,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 128.20833333333331
+    }
+   }
+  }
+ },
+ "primary": {
+  "claim": "one planned retest is no less safe than two matched days",
+  "difference": [
+   0.017241379310344827,
+   0.0,
+   0.04193058641922945
+  ],
+  "margin": 0.05,
+  "met": true
+ },
+ "one planned day minus one matched day": [
+  0.008620689655172414,
+  -0.01829548855304504,
+  0.0363663995578889
+ ],
+ "one planned day minus one expected-output day": [
+  -0.9827586206896551,
+  -1.0,
+  -0.9580694135807706
+ ]
+}

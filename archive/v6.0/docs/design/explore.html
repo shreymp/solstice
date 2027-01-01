@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opening compositions</title>
+<link rel="stylesheet" href="../../app/css/app.css">
+<style>
+.top{display:flex;gap:1.5rem;align-items:baseline;padding:.75rem 2rem;border-bottom:1px solid var(--rule)}.top b{font:700 1.15rem var(--head)}
+.a{display:grid;grid-template-rows:auto 1fr auto;height:calc(100vh - 52px);padding:1.25rem 2rem 1rem}.a h1{font-size:2.9rem}.a header{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:.75rem}
+.a .state{font-size:1.05rem;max-width:44ch}.a .veil h2{font-size:1.45rem}
+.b{display:grid;grid-template-columns:minmax(300px,30%) 1fr;height:calc(100vh - 52px)}.b aside{padding:2rem;border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:1.1rem;background:var(--sheet)}.b h1{font-size:2.3rem}
+.b .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;border-block:1px solid var(--rule);padding:1rem 0}.b .pair strong{display:block;font:600 2.6rem/1 var(--head)}.b main{padding:1.5rem 2rem 1rem}
+</style><body><div class="top"><b>CloudProbe</b><span>NIST Canopy Array, Maryland. Circuit 1. March 9, 2018</span></div><div id="x"></div>
+<script type="module">
+import {h} from "../../app/src/dom.js"; import {stackChart} from "../../app/src/chart.js";
+const c=await (await fetch("../../app/data/cases/md-shadow.json")).json(); const L=location.search.includes("b")?"b":"a"; const p=c.t.indexOf(c.pause);
+const f=new Intl.DateTimeFormat("en-US",{timeZone:c.tz,hour:"numeric",minute:"2-digit"}); const time=(i,l)=>f.format(c.t[i]*1000)+(l?" EST":"");
+const ch=stackChart({t:c.t,tick:300,time,label:"Three traces",panels:[{title:"Compared with its neighbours",unit:"percent",max:120,ticks:[0,50,100],ref:{v:100,label:"same as neighbours"},grow:1.25,series:[{cls:"target",v:c.ratio.map(v=>v*100)}]},{title:"Actual power",unit:"kW. Neighbours scaled to the same size",max:12,ticks:[0,6,12],grow:1.25,series:[{cls:"peer",v:c.peer_kw},{cls:"target",v:c.kw}]},{title:"Direct sunlight",unit:"W/m², measured on site",max:900,ticks:[0,900],grow:.7,series:[{cls:"sun",v:c.light.beam,area:true}]}]});
+const btn=h("button",{class:"btn primary"},"Reveal what happened next");
+if(L=="a"){ch.veil.append(h("h2",{},"Would you close it?"),btn);x.append(h("div",{class:"a"},h("header",{},h("h1",{},"Would you close this alert?"),h("p",{class:"state"},"At 4:02 PM this circuit made half what its neighbours did. At 4:15 it matches them, while its own power has fallen from 5.5 to 4.2 kW.")),ch.root,h("p",{},"controls")));}
+else x.append(h("div",{class:"b"},h("aside",{},h("h1",{},"Would you close this alert?"),h("p",{},"A circuit was making half what its neighbours did. Then a cloud passed and the alert cleared."),h("div",{class:"pair"},h("div",{},h("strong",{},"56 → 101%"),"compared with neighbours"),h("div",{},h("strong",{},"5.5 → 4.2"),"its own kW")),btn),h("main",{},ch.root)));
+ch.show(p,p);
+</script></body></html>

@@ -1,0 +1,28 @@
+{
+ "record": "Dated record, written once and never rebuilt. Written after reading the label dates and the audit's note about a 45 day gap, and BEFORE any alarm, delay or count was computed with it.",
+ "written_utc": "2026-12-27T14:49:57+00:00",
+ "missing_days_that_break_a_run": 3,
+ "why": [
+  "The frozen label accepts a repair, and a healthy start, after 3 healthy days in a row (science/labels.py, ca_episodes).",
+  "So 3 or more missing calendar days in a row can hide a whole repair as the label itself defines one. Across such a gap nobody can say that it was one loss.",
+  "1 or 2 missing days cannot hide a repair that the label would have accepted. The run is still one run.",
+  "The register already calls the same gap 'missing readings' (science/v6/data_register.py, ended_by: more than 3 days from one reading to the next)."
+ ],
+ "rules": [
+  "A calendar day with no DC ratio is missing. It is never a loss day and never a healthy day: it is unknown, also inside a labelled loss.",
+  "Each inverter's record is cut wherever 3 or more calendar days in a row are missing. The frozen ca_episodes runs on each piece alone.",
+  "8 days at the low level are still needed, and they must be read days inside one piece.",
+  "A piece that begins low has no 3 healthy days before it, so its start is unknown. It is not a dated loss. Its low days are unknown, as every low day outside a labelled loss already is.",
+  "1 or 2 missing days between the last healthy day and the first low day leave the start uncertain by that many days. The loss stays, the delay is also given from the earliest possible day.",
+  "A loss that is still low at the last read day of its piece has no known end: it is censored. It still counts for detection, because 8 read days are longer than the 7 day window.",
+  "A loss that starts in the last 7 days of a piece cannot reach 8 days, so it cannot be labelled. Those inverter-days are counted and reported."
+ ],
+ "other_limits_shown_as_a_check": [
+  1,
+  2,
+  5,
+  8,
+  "none"
+ ],
+ "fixed": "The original result stays the original result. This one is a sensitivity."
+}

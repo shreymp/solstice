@@ -1,0 +1,52 @@
+
+== one day {'persistent': 348, 'not repeated': 29, 'not observable': 13} weeks 92
+  immediate acceptance           348/348 [1.0, 1.0] usable days None
+  wait 24 hours                  348/348 [1.0, 1.0] usable days None
+  bright-light rule              340/348 [0.945, 0.997] usable days None
+  simple matching                3/348 [0.0, 0.027] usable days 4.14
+  expected-output model alone    348/348 [1.0, 1.0] usable days 7.88
+  CloudProbe combined            6/348 [0.0, 0.043] usable days 4.19
+
+== two days {'persistent': 348, 'not repeated': 29, 'not observable': 13} weeks 92
+  immediate acceptance           348/348 [1.0, 1.0] usable days None
+  wait 24 hours                  348/348 [1.0, 1.0] usable days None
+  bright-light rule              340/348 [0.945, 0.997] usable days None
+  simple matching                0/348 [0.0, 0.0] usable days 4.14
+  expected-output model alone    348/348 [1.0, 1.0] usable days 7.88
+  CloudProbe combined            3/348 [0.0, 0.024] usable days 4.19
+
+== one day, light model that never saw Maryland {'persistent': 348, 'not repeated': 29, 'not observable': 13} weeks 92
+  immediate acceptance           348/348 [1.0, 1.0] usable days None
+  wait 24 hours                  348/348 [1.0, 1.0] usable days None
+  bright-light rule              340/348 [0.945, 0.997] usable days None
+  simple matching                3/348 [0.0, 0.027] usable days 4.14
+  expected-output model alone    348/348 [1.0, 1.0] usable days 7.88
+  CloudProbe combined            52/348 [0.095, 0.215] usable days 5.49
+
+== one day, measured beam {'persistent': 356, 'not repeated': 30, 'not observable': 13} weeks 96
+  immediate acceptance           356/356 [1.0, 1.0] usable days None
+  wait 24 hours                  356/356 [1.0, 1.0] usable days None
+  bright-light rule              348/356 [0.947, 0.997] usable days None
+  simple matching                3/356 [0.0, 0.032] usable days 4.1
+  expected-output model alone    356/356 [1.0, 1.0] usable days 7.87
+  CloudProbe combined            11/356 [0.006, 0.063] usable days 5.29
+
+== one day, brightness only {'persistent': 356, 'not repeated': 30, 'not observable': 13} weeks 96
+  immediate acceptance           356/356 [1.0, 1.0] usable days None
+  wait 24 hours                  356/356 [1.0, 1.0] usable days None
+  bright-light rule              348/356 [0.947, 0.997] usable days None
+  simple matching                3/356 [0.0, 0.032] usable days 4.1
+  expected-output model alone    356/356 [1.0, 1.0] usable days 7.87
+  CloudProbe combined            231/356 [0.569, 0.734] usable days 7.03
+
+== one day, expected output trained on California only {'persistent': 353, 'not repeated': 27, 'not observable': 13} weeks 92
+  immediate acceptance           353/353 [1.0, 1.0] usable days None
+  wait 24 hours                  353/353 [1.0, 1.0] usable days None
+  bright-light rule              344/353 [0.942, 0.997] usable days None
+  simple matching                3/353 [0.0, 0.027] usable days 4.14
+  expected-output model alone    353/353 [1.0, 1.0] usable days 7.87
+  CloudProbe combined            2/353 [0.0, 0.018] usable days 4.41
+
+PRIMARY {'claim': 'one planned retest is no less safe than two matched days', 'difference': [0.017241379310344827, 0.0, 0.04193058641922945], 'margin': 0.05, 'met': True} 
+vs one matched day [0.008620689655172414, -0.01829548855304504, 0.0363663995578889] 
+vs expected output alone [-0.9827586206896551, -1.0, -0.9580694135807706]

@@ -1,0 +1,252 @@
+{
+ "note": "Does the blind runner run what ships? Its own prepare(), crossings() and notices() on California, against the stream cache, the saved alarm file and the historical scores.\nDecided before these numbers were seen: the runner does NOT rescale each inverter, because the app does not and the rival's setting was chosen without it. Rescaling, as the v6.0 runner did, is shown as a sensitivity.\nDetection reads every reading over the limit (docs/V6_PROTOCOL.md, section A). The 24 hour notices are what a user gets and what is counted. Both are shown. No California bundle is frozen or scored.",
+ "runs": {
+  "as shipped": {
+   "every reading over the limit": {
+    "capped_cusum": {
+     "false_alarms": 20,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4444444444444444,
+     "alarms_to_review": 1431
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4479166666666667,
+     "alarms_to_review": 1403
+    },
+    "shipped_minus_capped": {
+     "verdict": "no advantage shown",
+     "median_delay_minutes": 5.000000000000062,
+     "ci95_minutes": [
+      -4.999999999999982,
+      34.99999999999996
+     ]
+    }
+   },
+   "notices, one per 24 hours": {
+    "capped_cusum": {
+     "false_alarms": 20,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4479166666666667,
+     "alarms_to_review": 1431,
+     "against_the_saved_alarm_file": {
+      "same": 5576,
+      "runner": 5576,
+      "saved": 5576
+     }
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4513888888888889,
+     "alarms_to_review": 1403,
+     "against_the_saved_alarm_file": {
+      "same": 5134,
+      "runner": 5134,
+      "saved": 5134
+     }
+    },
+    "shipped_minus_capped": {
+     "verdict": "no advantage shown",
+     "median_delay_minutes": 4.999999999999982,
+     "ci95_minutes": [
+      -4.999999999999982,
+      15.000000000000027
+     ]
+    }
+   }
+  },
+  "each inverter rescaled, as the v6.0 runner did": {
+   "every reading over the limit": {
+    "capped_cusum": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4444444444444444,
+     "alarms_to_review": 1435
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4479166666666667,
+     "alarms_to_review": 1403
+    },
+    "shipped_minus_capped": {
+     "verdict": "no advantage shown",
+     "median_delay_minutes": 5.000000000000062,
+     "ci95_minutes": [
+      -4.999999999999984,
+      34.99999999999996
+     ]
+    }
+   },
+   "notices, one per 24 hours": {
+    "capped_cusum": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4479166666666667,
+     "alarms_to_review": 1435,
+     "against_the_saved_alarm_file": {
+      "same": 2869,
+      "runner": 5514,
+      "saved": 5576
+     }
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "detected_7d": 19,
+     "losses": 19,
+     "median_delay_days": 0.4513888888888889,
+     "alarms_to_review": 1403,
+     "against_the_saved_alarm_file": {
+      "same": 4054,
+      "runner": 5252,
+      "saved": 5134
+     }
+    },
+    "shipped_minus_capped": {
+     "verdict": "no advantage shown",
+     "median_delay_minutes": 4.999999999999982,
+     "ci95_minutes": [
+      -9.999999999999964,
+      14.999999999999947
+     ]
+    }
+   }
+  }
+ },
+ "frames_differ_from_the_stream_cache_by_at_most": {
+  "y": 0.0,
+  "ref": 1.1102230246251565e-16,
+  "spread": 0.0
+ },
+ "missing_readings_agree": true,
+ "healthy_days": {
+  "note": "The blind runner counts a healthy day only if the detector had 12 readings it could use. The scored count of California did not ask that. Both are here.",
+  "scored": 17093,
+  "detector_could_judge": 16672,
+  "no_usable_reading_at_all": 227
+ },
+ "usual_share_by_inverter": [
+  1.0019,
+  0.9704,
+  0.9989,
+  0.9983,
+  0.9968,
+  0.9946,
+  1.0009,
+  0.9953,
+  1.01,
+  0.9968,
+  1.0001,
+  1.0004,
+  1.0008,
+  1.0044,
+  1.0033,
+  0.9953,
+  0.9973,
+  0.994,
+  0.9935,
+  1.0113,
+  1.0086,
+  1.0058,
+  0.9995,
+  1.0005
+ ],
+ "losses_whose_first_notice_waits_for_the_latch_minutes": {
+  "ca:inv16:2023-08-17": 445.0,
+  "ca:inv20:2023-09-12": 470.0
+ },
+ "historical_score_file": {
+  "false_alarms": {
+   "saved": 24,
+   "runner": 24,
+   "same": true
+  },
+  "detected_7d": {
+   "saved": 19,
+   "runner": 19,
+   "same": true
+  },
+  "median_delay_days": {
+   "saved": 0.4513888888888889,
+   "runner": 0.4513888888888889,
+   "same": true
+  },
+  "alarms_to_review": {
+   "saved": 1403,
+   "runner": 1403,
+   "same": true
+  }
+ },
+ "label": {
+  "note": "The register reads its ratio at 8 to 45 A. v6.0's runner guessed 15% to 85% of a clear day, which moved the edge days of three losses. The band now is the register's own, as a share. It was changed after this mismatch was seen. The levels and the three healthy days before a loss were not touched.",
+  "losses_register": 19,
+  "healthy_ratio_days_register": 17093,
+  "runner": {
+   "band": [
+    0.16520051212158757,
+    0.9292528806839301
+   ],
+   "level": {
+    "lo": 0.8003333333333333,
+    "hi": 0.8703333333333334
+   },
+   "losses": 19,
+   "same_start": 19,
+   "same_start_and_end": 19,
+   "only_runner": [],
+   "only_register": [],
+   "healthy_ratio_days": 17093,
+   "healthy_in_both": 17093
+  },
+  "runner with the v6.0 band": {
+   "band": [
+    0.15,
+    0.85
+   ],
+   "level": {
+    "lo": 0.8003333333333333,
+    "hi": 0.8703333333333334
+   },
+   "losses": 16,
+   "same_start": 16,
+   "same_start_and_end": 16,
+   "only_runner": [],
+   "only_register": [
+    [
+     1,
+     "2023-07-24",
+     "2023-07-31"
+    ],
+    [
+     10,
+     "2023-10-03",
+     "2023-10-21"
+    ],
+    [
+     20,
+     "2023-09-12",
+     "2023-10-02"
+    ]
+   ],
+   "healthy_ratio_days": 17175,
+   "healthy_in_both": 17031
+  }
+ }
+}

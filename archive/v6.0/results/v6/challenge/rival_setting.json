@@ -1,0 +1,12 @@
+{
+ "slack": 0.06,
+ "limit": 3.775774554358038,
+ "chosen_on": "all 24 California inverters before June 2021, both numbers together",
+ "fit": {
+  "false_alarms": 225,
+  "healthy_days": 23599,
+  "losses": 31,
+  "found": 31,
+  "mean_capped_delay_h": 12.088709677
+ }
+}

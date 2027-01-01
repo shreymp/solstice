@@ -1,0 +1,746 @@
+{
+ "units": "percent of output, warming minus cooling, [estimate, low, high], days resampled",
+ "ground_healthy_2015_17": {
+  "circuit 1": {
+   "light and temperature": {
+    "warming": 30675,
+    "cooling": 20404,
+    "matched_cells": 490,
+    "matched_intervals": 50014,
+    "days": 972,
+    "perf": [
+     -1.893806822585678,
+     -2.2572548940829917,
+     -1.5118684254166515
+    ],
+    "ratio": [
+     -1.8463033555471975,
+     -2.137788491569002,
+     -1.5320336360810891
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 30675,
+    "cooling": 20404,
+    "matched_cells": 962,
+    "matched_intervals": 12935,
+    "days": 894,
+    "perf": [
+     0.9967700619499933,
+     0.712597652866243,
+     1.2102974021512587
+    ],
+    "ratio": [
+     -0.29301094950075113,
+     -0.490031372106951,
+     -0.15815409127369232
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 30675,
+    "cooling": 20404,
+    "matched_cells": 128,
+    "matched_intervals": 1586,
+    "days": 452,
+    "perf": [
+     0.5775744511478971,
+     -0.025057384646059645,
+     1.219382874245401
+    ],
+    "ratio": [
+     -0.31249343075110186,
+     -0.721906821932692,
+     -0.05795822140554187
+    ]
+   }
+  },
+  "circuit 2": {
+   "light and temperature": {
+    "warming": 30399,
+    "cooling": 20171,
+    "matched_cells": 485,
+    "matched_intervals": 49555,
+    "days": 952,
+    "perf": [
+     0.6067486434954771,
+     0.36129186882114694,
+     0.8435086319908556
+    ],
+    "ratio": [
+     1.3697422018442809,
+     1.1535263737983172,
+     1.5550209446857834
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 30399,
+    "cooling": 20171,
+    "matched_cells": 950,
+    "matched_intervals": 12827,
+    "days": 868,
+    "perf": [
+     0.8861986121851132,
+     0.6389055581867301,
+     1.142318086798795
+    ],
+    "ratio": [
+     -0.3585526190331212,
+     -0.5245844480222197,
+     -0.21236029224219136
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 30399,
+    "cooling": 20171,
+    "matched_cells": 128,
+    "matched_intervals": 1586,
+    "days": 448,
+    "perf": [
+     0.2779763748729618,
+     -0.22460327835447402,
+     0.8092242941088923
+    ],
+    "ratio": [
+     -0.4940415645883643,
+     -1.1127922284694223,
+     -0.13046998619127512
+    ]
+   }
+  },
+  "circuit 3": {
+   "light and temperature": {
+    "warming": 30757,
+    "cooling": 20429,
+    "matched_cells": 490,
+    "matched_intervals": 50108,
+    "days": 972,
+    "perf": [
+     -0.9528274542587823,
+     -1.238485935985504,
+     -0.6786499021632225
+    ],
+    "ratio": [
+     -0.9646563687472826,
+     -1.152999137714562,
+     -0.7502116512340383
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 30757,
+    "cooling": 20429,
+    "matched_cells": 965,
+    "matched_intervals": 12987,
+    "days": 894,
+    "perf": [
+     1.1789449416045998,
+     0.889159650627133,
+     1.3806003102498945
+    ],
+    "ratio": [
+     0.00934133229429899,
+     -0.25354350902308614,
+     0.2045606817997214
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 30757,
+    "cooling": 20429,
+    "matched_cells": 129,
+    "matched_intervals": 1600,
+    "days": 454,
+    "perf": [
+     0.8055646753752052,
+     0.30424866385015115,
+     1.4977659774103833
+    ],
+    "ratio": [
+     0.1489459309049461,
+     -0.1970883659124725,
+     0.43458096866731044
+    ]
+   }
+  },
+  "circuit 4": {
+   "light and temperature": {
+    "warming": 30752,
+    "cooling": 20451,
+    "matched_cells": 491,
+    "matched_intervals": 50127,
+    "days": 972,
+    "perf": [
+     -0.8801566094047223,
+     -1.1896220796277102,
+     -0.6027609453617357
+    ],
+    "ratio": [
+     -0.8238978264294153,
+     -1.0942368114356074,
+     -0.5605010288161913
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 30752,
+    "cooling": 20451,
+    "matched_cells": 967,
+    "matched_intervals": 13008,
+    "days": 894,
+    "perf": [
+     1.2339114708698342,
+     0.9080659950735351,
+     1.4597230788900704
+    ],
+    "ratio": [
+     0.14238612613403084,
+     -0.12204312015944463,
+     0.4052525550607286
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 30752,
+    "cooling": 20451,
+    "matched_cells": 129,
+    "matched_intervals": 1599,
+    "days": 454,
+    "perf": [
+     0.8145364506224291,
+     0.29762711428774075,
+     1.532148622907696
+    ],
+    "ratio": [
+     0.29226644588963197,
+     -0.00711883937770296,
+     0.6816509935509455
+    ]
+   }
+  },
+  "circuit 5": {
+   "light and temperature": {
+    "warming": 30761,
+    "cooling": 20446,
+    "matched_cells": 490,
+    "matched_intervals": 50125,
+    "days": 972,
+    "perf": [
+     0.39708478114628876,
+     0.1782201014509204,
+     0.6090884496610904
+    ],
+    "ratio": [
+     1.8740249089640937,
+     1.5933642653841642,
+     2.1506842828392605
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 30761,
+    "cooling": 20446,
+    "matched_cells": 964,
+    "matched_intervals": 12981,
+    "days": 893,
+    "perf": [
+     0.9517009956143176,
+     0.6822687773040796,
+     1.1420621442696073
+    ],
+    "ratio": [
+     -0.47568494464046057,
+     -0.7417067154335686,
+     -0.17749399748012878
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 30761,
+    "cooling": 20446,
+    "matched_cells": 129,
+    "matched_intervals": 1599,
+    "days": 453,
+    "perf": [
+     0.48912085539048017,
+     0.014694400836219283,
+     1.0704656799069023
+    ],
+    "ratio": [
+     -0.7644797411726554,
+     -1.5243271487291739,
+     -0.16056018080265846
+    ]
+   }
+  },
+  "circuit 6": {
+   "light and temperature": {
+    "warming": 30214,
+    "cooling": 20245,
+    "matched_cells": 494,
+    "matched_intervals": 49429,
+    "days": 959,
+    "perf": [
+     -3.7488939786430273,
+     -4.156740604690155,
+     -3.3051635324620543
+    ],
+    "ratio": [
+     -4.287555006611962,
+     -4.625010749850713,
+     -3.81671666403691
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 30214,
+    "cooling": 20245,
+    "matched_cells": 952,
+    "matched_intervals": 12811,
+    "days": 883,
+    "perf": [
+     1.3182918680521112,
+     1.041783438588382,
+     1.5230539571618442
+    ],
+    "ratio": [
+     0.24445613740743913,
+     0.11602150516986448,
+     0.36718628111923257
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 30214,
+    "cooling": 20245,
+    "matched_cells": 127,
+    "matched_intervals": 1564,
+    "days": 448,
+    "perf": [
+     0.882687464289579,
+     0.1128245318769226,
+     1.662714548259997
+    ],
+    "ratio": [
+     0.215716756620063,
+     -0.11916461805672358,
+     0.5557335008567806
+    ]
+   }
+  },
+  "circuit 7": {
+   "light and temperature": {
+    "warming": 27806,
+    "cooling": 18569,
+    "matched_cells": 484,
+    "matched_intervals": 45298,
+    "days": 899,
+    "perf": [
+     -1.620550910762826,
+     -1.9484293181850285,
+     -1.2209708880013146
+    ],
+    "ratio": [
+     -1.4809552350097759,
+     -1.7329343163967177,
+     -1.2483436153875596
+    ]
+   },
+   "+ sun angle and half-day": {
+    "warming": 27806,
+    "cooling": 18569,
+    "matched_cells": 837,
+    "matched_intervals": 10399,
+    "days": 821,
+    "perf": [
+     0.8224666235174202,
+     0.5217737904948735,
+     1.1054007564870603
+    ],
+    "ratio": [
+     -0.3072465164281709,
+     -0.552759030470676,
+     -0.05911162285553193
+    ]
+   },
+   "+ whether light is rising or falling": {
+    "warming": 27806,
+    "cooling": 18569,
+    "matched_cells": 106,
+    "matched_intervals": 1214,
+    "days": 393,
+    "perf": [
+     0.6785211732643155,
+     0.1330899088592192,
+     1.2585924458004474
+    ],
+    "ratio": [
+     -0.49171639631399044,
+     -1.352977303700203,
+     0.26019506847098733
+    ]
+   }
+  }
+ },
+ "ground_prediction": {
+  "circuit 1": {
+   "error_gain_on_2017": [
+    0.0236,
+    0.0126,
+    0.0337
+   ],
+   "error_share_of_output": [
+    0.0154,
+    0.0149
+   ],
+   "detection_auc": {
+    "without_heat": 0.9487,
+    "with_heat": 0.95,
+    "gain": [
+     0.0013,
+     0.0003,
+     0.0025
+    ],
+    "loss_days": 285,
+    "note": "loss dates come from the same power channel, so read only the difference"
+   }
+  },
+  "circuit 2": {
+   "error_gain_on_2017": [
+    0.0157,
+    -0.0074,
+    0.045
+   ],
+   "error_share_of_output": [
+    0.012,
+    0.0118
+   ],
+   "detection_auc": {
+    "without_heat": 0.9815,
+    "with_heat": 0.9816,
+    "gain": [
+     0.0001,
+     -0.0008,
+     0.0009
+    ],
+    "loss_days": 222,
+    "note": "loss dates come from the same power channel, so read only the difference"
+   }
+  },
+  "circuit 3": {
+   "error_gain_on_2017": [
+    0.0286,
+    0.0176,
+    0.0402
+   ],
+   "error_share_of_output": [
+    0.0133,
+    0.0129
+   ]
+  },
+  "circuit 4": {
+   "error_gain_on_2017": [
+    0.0204,
+    0.0069,
+    0.0335
+   ],
+   "error_share_of_output": [
+    0.0141,
+    0.0138
+   ]
+  },
+  "circuit 5": {
+   "error_gain_on_2017": [
+    0.0191,
+    0.0055,
+    0.0336
+   ],
+   "error_share_of_output": [
+    0.0152,
+    0.0149
+   ]
+  },
+  "circuit 6": {
+   "error_gain_on_2017": [
+    0.0547,
+    0.0339,
+    0.0747
+   ],
+   "error_share_of_output": [
+    0.0147,
+    0.0136
+   ],
+   "detection_auc": {
+    "without_heat": 0.956,
+    "with_heat": 0.9582,
+    "gain": [
+     0.0023,
+     0.0004,
+     0.0038
+    ],
+    "loss_days": 277,
+    "note": "loss dates come from the same power channel, so read only the difference"
+   }
+  },
+  "circuit 7": {
+   "error_gain_on_2017": [
+    0.0406,
+    0.0191,
+    0.0609
+   ],
+   "error_share_of_output": [
+    0.0213,
+    0.0205
+   ],
+   "detection_auc": {
+    "without_heat": 0.9639,
+    "with_heat": 0.9661,
+    "gain": [
+     0.0022,
+     0.0006,
+     0.004
+    ],
+    "loss_days": 165,
+    "note": "loss dates come from the same power channel, so read only the difference"
+   }
+  }
+ },
+ "ground_before_after": {
+  "circuit 1": {
+   "healthy_2015_17": [
+    -0.29301094950075113,
+    -0.490031372106951,
+    -0.15815409127369232
+   ],
+   "after_string_loss": {
+    "warming": 9421,
+    "cooling": 6132,
+    "matched_cells": 95,
+    "matched_intervals": 968,
+    "days": 173,
+    "ratio": [
+     -0.23058202538392925,
+     -0.7373035798560782,
+     0.14762427548464202
+    ]
+   }
+  },
+  "circuit 2": {
+   "healthy_2015_17": [
+    -0.3585526190331212,
+    -0.5245844480222197,
+    -0.21236029224219136
+   ],
+   "after_string_loss": {
+    "warming": 7318,
+    "cooling": 4753,
+    "matched_cells": 80,
+    "matched_intervals": 768,
+    "days": 137,
+    "ratio": [
+     -0.08682926880396123,
+     -0.6505825479197865,
+     0.5667617365172087
+    ]
+   }
+  },
+  "circuit 6": {
+   "healthy_2015_17": [
+    0.24445613740743913,
+    0.11602150516986448,
+    0.36718628111923257
+   ],
+   "after_string_loss": {
+    "warming": 9045,
+    "cooling": 5973,
+    "matched_cells": 94,
+    "matched_intervals": 961,
+    "days": 169,
+    "ratio": [
+     -0.08966089582869516,
+     -0.23601705060427425,
+     0.03172730594306651
+    ]
+   }
+  },
+  "circuit 7": {
+   "healthy_2015_17": [
+    -0.3072465164281709,
+    -0.552759030470676,
+    -0.05911162285553193
+   ],
+   "after_string_loss": {
+    "warming": 5097,
+    "cooling": 3364,
+    "matched_cells": 23,
+    "matched_intervals": 202,
+    "days": 64,
+    "ratio": [
+     -0.027746815698045935,
+     -0.36332303928679627,
+     0.30986634056526186
+    ]
+   }
+  }
+ },
+ "utfpr_detection": {
+  "n_days": 7,
+  "n_trials": 12,
+  "healthy_readings": 7371,
+  "trial_readings": 890,
+  "models": {
+   "power against the other string": {
+    "mean_auc": 1.0,
+    "by_day": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "+ warming and cooling history": {
+    "mean_auc": 1.0,
+    "by_day": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "warming and cooling history alone": {
+    "mean_auc": 0.5503,
+    "by_day": [
+     0.182,
+     0.519,
+     0.631,
+     0.344,
+     0.838,
+     0.612,
+     0.728
+    ]
+   },
+   "voltage and current ratios": {
+    "mean_auc": 0.9999,
+    "by_day": [
+     0.999,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "voltage and current + heat": {
+    "mean_auc": 0.9999,
+    "by_day": [
+     0.999,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "tecnalia_modules": {
+  "JaSolar3": {
+   "warming": 2211,
+   "cooling": 1488,
+   "matched_cells": 15,
+   "matched_intervals": 102,
+   "days": 81,
+   "perf": [
+    2.98386142515832,
+    -5.854874114689956,
+    14.583161123697177
+   ],
+   "ratio": [
+    0.97021725027696,
+    -1.3832840552551529,
+    3.9373030773484947
+   ]
+  },
+  "NingboSolar": {
+   "warming": 2351,
+   "cooling": 1614,
+   "matched_cells": 8,
+   "matched_intervals": 59,
+   "days": 52,
+   "perf": [
+    18.46920603386167,
+    -1.0171775007046426,
+    50.195033917998714
+   ],
+   "ratio": [
+    9.799213249828837,
+    -2.285541711967042,
+    25.19348098297167
+   ]
+  },
+  "TrinaSolar": {
+   "warming": 2295,
+   "cooling": 1592,
+   "matched_cells": 10,
+   "matched_intervals": 72,
+   "days": 62,
+   "perf": [
+    -0.6923459724601382,
+    -8.585546610635776,
+    9.144780843345488
+   ],
+   "ratio": [
+    -1.9831948085974498,
+    -4.461795220699387,
+    -0.2025839990344564
+   ]
+  },
+  "Atersa": {
+   "warming": 2220,
+   "cooling": 1580,
+   "matched_cells": 17,
+   "matched_intervals": 127,
+   "days": 98,
+   "perf": [
+    1.0120204468052587,
+    -3.50857880117073,
+    7.160509453190736
+   ],
+   "ratio": [
+    -0.8522221468133827,
+    -2.251022462940386,
+    0.674662080652843
+   ]
+  },
+  "Photowatt": {
+   "warming": 2237,
+   "cooling": 1629,
+   "matched_cells": 21,
+   "matched_intervals": 163,
+   "days": 110,
+   "perf": [
+    0.44343402152930117,
+    -1.3481370115658935,
+    2.3971437529135677
+   ],
+   "ratio": [
+    -0.5445943955793825,
+    -1.3417797149133959,
+    0.14319407632041303
+   ]
+  }
+ },
+ "replication_strictest_match": {
+  "output_per_light": {
+   "up": 5,
+   "down": 0,
+   "unclear": 2
+  },
+  "against_neighbours": {
+   "up": 0,
+   "down": 3,
+   "unclear": 4
+  },
+  "circuits": 7,
+  "note": "seven circuits share one sky and the same four temperature sensors, so they are not seven independent sites"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "alerts": 348,
+ "closed_at_once": 348,
+ "same_day": 86,
+ "same_day_neighbors_below_60pct_of_alert_level": 86,
+ "later_day": 262,
+ "later_day_before_9am": 252
+}

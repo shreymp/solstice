@@ -1,0 +1,3 @@
+/* Eleven links: the menu button up to 1500 px, the compact bar up to 1820 px. */
+@media (min-width: 1501px) and (max-width: 1820px) { .bar { gap: 1rem; } .bar nav { gap: 0; } .bar nav a { padding: 0 .5rem; font-size: .875rem; } }
+@media (min-width: 1241px) and (max-width: 1500px) { .menu { display: inline-flex; } .bar { flex-wrap: wrap; } .bar nav { display: none; flex: 1 0 100%; flex-direction: column; padding-bottom: .75rem; } .menu[aria-expanded=true] + nav { display: flex; } .bar nav a { border: 0; } .bar nav a[aria-current] { background: var(--shade); } }

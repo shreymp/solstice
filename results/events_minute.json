@@ -1,0 +1,42 @@
+{
+ "md_canopy": {
+  "first": "2015-01-01",
+  "last": "2018-12-31",
+  "circuit_days_with_good_light": 8981,
+  "minutes_screened": 2977904,
+  "events": 118,
+  "days": 106,
+  "own_power_fell": 116,
+  "light_returned_within_1h": 69,
+  "loss_back": 26,
+  "partly_back": 23,
+  "loss_gone": 20,
+  "by_circuit": {
+   "1": 57,
+   "2": 1,
+   "7": 60
+  }
+ },
+ "md_ground": {
+  "first": "2015-01-01",
+  "last": "2018-12-31",
+  "circuit_days_with_good_light": 8753,
+  "minutes_screened": 3056520,
+  "events": 35,
+  "days": 24,
+  "own_power_fell": 27,
+  "light_returned_within_1h": 20,
+  "loss_back": 1,
+  "partly_back": 7,
+  "loss_gone": 12,
+  "by_circuit": {
+   "1": 7,
+   "2": 2,
+   "3": 3,
+   "4": 3,
+   "5": 1,
+   "6": 13,
+   "7": 6
+  }
+ }
+}

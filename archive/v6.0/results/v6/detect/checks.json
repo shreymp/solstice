@@ -1,0 +1,25 @@
+{
+ "conventional_ignoring_stops": {
+  "false_alarms": 1831,
+  "healthy_days": 23599,
+  "rate": 0.0775880333912454,
+  "episodes": 31,
+  "detected": 30,
+  "median_delay_h": 9.5,
+  "mean_capped_h": 15.279569892473122
+ },
+ "top_name_72_readings_after_first_alarm_of_a_spell": {
+  "ca_string_loss": {
+   "string_loss": 19,
+   "unknown": 3
+  },
+  "ca_healthy_day": {
+   "unknown": 13,
+   "shading": 9,
+   "string_loss": 3
+  },
+  "canopy_known_shadow": {
+   "unknown": 1
+  }
+ }
+}

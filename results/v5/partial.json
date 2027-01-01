@@ -1,0 +1,1288 @@
+{
+ "note": "Alerts and labels from the frozen benchmark. 'wrong' = recommended closing while the loss was still there. Alerts that never seemed to clear within 7 days are not included.",
+ "md_canopy": {
+  "W1": {
+   "not observable": {
+    "n": 13,
+    "closed": 12,
+    "ci95_percent": [
+     75.0,
+     100.0
+    ],
+    "median_days_to_close": 1.38,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 28,
+    "ci95_percent": [
+     88.9,
+     100.0
+    ],
+    "median_days_to_close": 1.06,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 348,
+    "ci95_percent": [
+     100.0,
+     100.0
+    ],
+    "median_days_to_close": 1.06,
+    "held": 0,
+    "median_days_to_hold": null
+   }
+  },
+  "W2": {
+   "not observable": {
+    "n": 13,
+    "closed": 12,
+    "ci95_percent": [
+     72.7,
+     100.0
+    ],
+    "median_days_to_close": 2.32,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 28,
+    "ci95_percent": [
+     89.3,
+     100.0
+    ],
+    "median_days_to_close": 2.06,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 347,
+    "ci95_percent": [
+     99.1,
+     100.0
+    ],
+    "median_days_to_close": 2.06,
+    "held": 0,
+    "median_days_to_hold": null
+   }
+  },
+  "W3": {
+   "not observable": {
+    "n": 13,
+    "closed": 11,
+    "ci95_percent": [
+     58.3,
+     100.0
+    ],
+    "median_days_to_close": 3.53,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 27,
+    "ci95_percent": [
+     78.6,
+     100.0
+    ],
+    "median_days_to_close": 3.07,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 344,
+    "ci95_percent": [
+     97.2,
+     100.0
+    ],
+    "median_days_to_close": 3.07,
+    "held": 0,
+    "median_days_to_hold": null
+   }
+  },
+  "W5": {
+   "not observable": {
+    "n": 13,
+    "closed": 11,
+    "ci95_percent": [
+     60.0,
+     100.0
+    ],
+    "median_days_to_close": 5.55,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 27,
+    "ci95_percent": [
+     77.8,
+     100.0
+    ],
+    "median_days_to_close": 5.04,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 332,
+    "ci95_percent": [
+     92.3,
+     98.1
+    ],
+    "median_days_to_close": 5.06,
+    "held": 0,
+    "median_days_to_hold": null
+   }
+  },
+  "W1|loss": {
+   "not observable": {
+    "n": 13,
+    "closed": 9,
+    "ci95_percent": [
+     42.9,
+     92.9
+    ],
+    "median_days_to_close": 1.16,
+    "held": 3,
+    "median_days_to_hold": 0.9375
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 17,
+    "ci95_percent": [
+     40.0,
+     78.6
+    ],
+    "median_days_to_close": 1.08,
+    "held": 11,
+    "median_days_to_hold": 0.3611111111111111
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 111,
+    "ci95_percent": [
+     27.2,
+     37.0
+    ],
+    "median_days_to_close": 1.1,
+    "held": 237,
+    "median_days_to_hold": 0.3958333333333333
+   }
+  },
+  "W2|loss": {
+   "not observable": {
+    "n": 13,
+    "closed": 7,
+    "ci95_percent": [
+     21.4,
+     90.9
+    ],
+    "median_days_to_close": 2.53,
+    "held": 5,
+    "median_days_to_hold": 0.9652777777777778
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 11,
+    "ci95_percent": [
+     21.9,
+     57.7
+    ],
+    "median_days_to_close": 2.17,
+    "held": 17,
+    "median_days_to_hold": 0.4270833333333333
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 50,
+    "ci95_percent": [
+     10.8,
+     18.3
+    ],
+    "median_days_to_close": 2.11,
+    "held": 298,
+    "median_days_to_hold": 0.4375
+   }
+  },
+  "W3|loss": {
+   "not observable": {
+    "n": 13,
+    "closed": 4,
+    "ci95_percent": [
+     7.7,
+     58.3
+    ],
+    "median_days_to_close": 3.61,
+    "held": 7,
+    "median_days_to_hold": 1.4583333333333333
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 6,
+    "ci95_percent": [
+     7.4,
+     36.7
+    ],
+    "median_days_to_close": 3.42,
+    "held": 22,
+    "median_days_to_hold": 0.9392361111111112
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 19,
+    "ci95_percent": [
+     3.2,
+     8.0
+    ],
+    "median_days_to_close": 3.26,
+    "held": 329,
+    "median_days_to_hold": 0.4618055555555556
+   }
+  },
+  "W5|loss": {
+   "not observable": {
+    "n": 13,
+    "closed": 3,
+    "ci95_percent": [
+     0.0,
+     50.0
+    ],
+    "median_days_to_close": 5.7,
+    "held": 8,
+    "median_days_to_hold": 1.4739583333333333
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 4,
+    "ci95_percent": [
+     3.2,
+     26.9
+    ],
+    "median_days_to_close": 5.36,
+    "held": 24,
+    "median_days_to_hold": 1.4184027777777777
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 4,
+    "ci95_percent": [
+     0.3,
+     2.3
+    ],
+    "median_days_to_close": 5.12,
+    "held": 344,
+    "median_days_to_hold": 0.4670138888888889
+   }
+  },
+  "match2_0.1": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 5,
+    "median_days_to_hold": 1.4965277777777777
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 13,
+    "median_days_to_hold": 1.4479166666666667
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 280,
+    "median_days_to_hold": 0.9548611111111112
+   }
+  },
+  "match5_0.2": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 6,
+    "median_days_to_hold": 3.2256944444444446
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 4,
+    "ci95_percent": [
+     3.2,
+     28.6
+    ],
+    "median_days_to_close": 3.95,
+    "held": 11,
+    "median_days_to_hold": 1.4756944444444444
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 296,
+    "median_days_to_hold": 1.4600694444444444
+   }
+  },
+  "fixed0.02": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 1,
+    "median_days_to_hold": 3.3645833333333335
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 1,
+    "ci95_percent": [
+     0.0,
+     10.7
+    ],
+    "median_days_to_close": 2.97,
+    "held": 12,
+    "median_days_to_hold": 2.8975694444444446
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 302,
+    "median_days_to_hold": 1.9375
+   }
+  },
+  "fixed0.03": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 1,
+    "median_days_to_hold": 3.3645833333333335
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 1,
+    "ci95_percent": [
+     0.0,
+     10.7
+    ],
+    "median_days_to_close": 2.97,
+    "held": 9,
+    "median_days_to_hold": 4.427083333333333
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 234,
+    "median_days_to_hold": 2.3506944444444446
+   }
+  },
+  "fixed0.05": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 1,
+    "ci95_percent": [
+     0.0,
+     11.1
+    ],
+    "median_days_to_close": 2.97,
+    "held": 4,
+    "median_days_to_hold": 5.397569444444445
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 169,
+    "median_days_to_hold": 2.2847222222222223
+   }
+  },
+  "fixed0.1": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 1,
+    "ci95_percent": [
+     0.0,
+     10.7
+    ],
+    "median_days_to_close": 3.98,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 51,
+    "median_days_to_hold": 3.3159722222222223
+   }
+  },
+  "fixed0.15": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 11,
+    "median_days_to_hold": 2.2847222222222223
+   }
+  },
+  "fixed0.15+e60": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 11,
+    "median_days_to_hold": 2.2847222222222223
+   }
+  },
+  "learned": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 2,
+    "median_days_to_hold": 2.6527777777777777
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 22,
+    "median_days_to_hold": 1.4166666666666667
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 333,
+    "median_days_to_hold": 0.9756944444444444
+   }
+  },
+  "learned|one": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 2,
+    "median_days_to_hold": 2.6527777777777777
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 1,
+    "ci95_percent": [
+     0.0,
+     11.1
+    ],
+    "median_days_to_close": 2.97,
+    "held": 21,
+    "median_days_to_hold": 1.3888888888888888
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 333,
+    "median_days_to_hold": 0.9756944444444444
+   }
+  },
+  "fixed0.05|one": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 0,
+    "median_days_to_hold": null
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 2,
+    "ci95_percent": [
+     0.0,
+     15.6
+    ],
+    "median_days_to_close": 1.05,
+    "held": 3,
+    "median_days_to_hold": 5.399305555555555
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 169,
+    "median_days_to_hold": 2.2847222222222223
+   }
+  },
+  "learned+e60": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 2,
+    "median_days_to_hold": 2.6527777777777777
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 22,
+    "median_days_to_hold": 1.4166666666666667
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 333,
+    "median_days_to_hold": 0.9756944444444444
+   }
+  },
+  "learned|california-only model": {
+   "not observable": {
+    "n": 13,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 4,
+    "median_days_to_hold": 2.6440972222222223
+   },
+   "not repeated": {
+    "n": 29,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 23,
+    "median_days_to_hold": 1.4375
+   },
+   "persistent": {
+    "n": 348,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 333,
+    "median_days_to_hold": 0.9409722222222222
+   }
+  }
+ },
+ "ca_2107": {
+  "W1": {
+   "persistent": {
+    "n": 7,
+    "closed": 2,
+    "ci95_percent": [
+     0.0,
+     66.7
+    ],
+    "median_days_to_close": 4.15,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 22,
+    "ci95_percent": [
+     85.0,
+     100.0
+    ],
+    "median_days_to_close": 1.01,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "W2": {
+   "persistent": {
+    "n": 7,
+    "closed": 2,
+    "ci95_percent": [
+     0.0,
+     66.7
+    ],
+    "median_days_to_close": 6.15,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 22,
+    "ci95_percent": [
+     84.2,
+     100.0
+    ],
+    "median_days_to_close": 2.01,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "W3": {
+   "persistent": {
+    "n": 7,
+    "closed": 2,
+    "ci95_percent": [
+     0.0,
+     66.7
+    ],
+    "median_days_to_close": 6.15,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 22,
+    "ci95_percent": [
+     85.0,
+     100.0
+    ],
+    "median_days_to_close": 3.01,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "W5": {
+   "persistent": {
+    "n": 7,
+    "closed": 2,
+    "ci95_percent": [
+     0.0,
+     66.7
+    ],
+    "median_days_to_close": 6.15,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 22,
+    "ci95_percent": [
+     84.2,
+     100.0
+    ],
+    "median_days_to_close": 5.01,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "W1|loss": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.041666666666666664
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     66.7,
+     95.8
+    ],
+    "median_days_to_close": 1.01,
+    "held": 4,
+    "median_days_to_hold": 0.04861111111111111
+   }
+  },
+  "W2|loss": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.041666666666666664
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     66.7,
+     95.8
+    ],
+    "median_days_to_close": 2.01,
+    "held": 4,
+    "median_days_to_hold": 0.04861111111111111
+   }
+  },
+  "W3|loss": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.041666666666666664
+   },
+   "restored": {
+    "n": 23,
+    "closed": 18,
+    "ci95_percent": [
+     60.9,
+     92.3
+    ],
+    "median_days_to_close": 3.01,
+    "held": 5,
+    "median_days_to_hold": 0.052083333333333336
+   }
+  },
+  "W5|loss": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.041666666666666664
+   },
+   "restored": {
+    "n": 23,
+    "closed": 18,
+    "ci95_percent": [
+     61.9,
+     92.3
+    ],
+    "median_days_to_close": 5.01,
+    "held": 5,
+    "median_days_to_hold": 0.052083333333333336
+   }
+  },
+  "match2_0.1": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.5520833333333334
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     66.7,
+     95.8
+    ],
+    "median_days_to_close": 0.9,
+    "held": 3,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "match5_0.2": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.5486111111111112
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     66.7,
+     95.8
+    ],
+    "median_days_to_close": 0.85,
+    "held": 2,
+    "median_days_to_hold": 0.052083333333333336
+   }
+  },
+  "fixed0.02": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.6111111111111112
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     66.7,
+     95.8
+    ],
+    "median_days_to_close": 0.91,
+    "held": 4,
+    "median_days_to_hold": 0.07291666666666667
+   }
+  },
+  "fixed0.03": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.6145833333333334
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     65.2,
+     95.8
+    ],
+    "median_days_to_close": 0.91,
+    "held": 4,
+    "median_days_to_hold": 0.078125
+   }
+  },
+  "fixed0.05": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.8680555555555556
+   },
+   "restored": {
+    "n": 23,
+    "closed": 20,
+    "ci95_percent": [
+     71.4,
+     100.0
+    ],
+    "median_days_to_close": 0.97,
+    "held": 3,
+    "median_days_to_hold": 0.08333333333333333
+   }
+  },
+  "fixed0.1": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "fixed0.15": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 5,
+    "ci95_percent": [
+     4.5,
+     40.0
+    ],
+    "median_days_to_close": 4.98,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "fixed0.15+e60": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 1,
+    "median_days_to_hold": 3.9270833333333335
+   },
+   "restored": {
+    "n": 23,
+    "closed": 5,
+    "ci95_percent": [
+     4.5,
+     40.0
+    ],
+    "median_days_to_close": 4.98,
+    "held": 1,
+    "median_days_to_hold": 0.0763888888888889
+   }
+  },
+  "learned": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.7534722222222222
+   },
+   "restored": {
+    "n": 23,
+    "closed": 20,
+    "ci95_percent": [
+     68.4,
+     100.0
+    ],
+    "median_days_to_close": 0.93,
+    "held": 3,
+    "median_days_to_hold": 0.07291666666666667
+   }
+  },
+  "learned|one": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.7534722222222222
+   },
+   "restored": {
+    "n": 23,
+    "closed": 20,
+    "ci95_percent": [
+     70.8,
+     100.0
+    ],
+    "median_days_to_close": 0.02,
+    "held": 3,
+    "median_days_to_hold": 0.07291666666666667
+   }
+  },
+  "fixed0.05|one": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.8680555555555556
+   },
+   "restored": {
+    "n": 23,
+    "closed": 20,
+    "ci95_percent": [
+     70.0,
+     100.0
+    ],
+    "median_days_to_close": 0.02,
+    "held": 3,
+    "median_days_to_hold": 0.08333333333333333
+   }
+  },
+  "learned+e60": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.7534722222222222
+   },
+   "restored": {
+    "n": 23,
+    "closed": 20,
+    "ci95_percent": [
+     69.6,
+     100.0
+    ],
+    "median_days_to_close": 0.93,
+    "held": 3,
+    "median_days_to_hold": 0.07291666666666667
+   }
+  },
+  "learned|california-only model": {
+   "persistent": {
+    "n": 7,
+    "closed": 0,
+    "ci95_percent": [
+     0.0,
+     0.0
+    ],
+    "median_days_to_close": null,
+    "held": 7,
+    "median_days_to_hold": 0.6006944444444444
+   },
+   "restored": {
+    "n": 23,
+    "closed": 19,
+    "ci95_percent": [
+     63.6,
+     96.2
+    ],
+    "median_days_to_close": 0.92,
+    "held": 3,
+    "median_days_to_hold": 0.07291666666666667
+   }
+  }
+ },
+ "learned_minus_other_caught_points": {
+  "fixed0.02": [
+   8.9,
+   5.1,
+   13.2
+  ],
+  "fixed0.03": [
+   28.4,
+   21.2,
+   36.8
+  ],
+  "fixed0.05": [
+   47.1,
+   38.7,
+   55.7
+  ],
+  "fixed0.1": [
+   81.0,
+   74.6,
+   86.7
+  ],
+  "match2_0.1": [
+   15.2,
+   11.0,
+   19.7
+  ],
+  "match5_0.2": [
+   10.6,
+   5.4,
+   16.4
+  ],
+  "learned|california-only model": [
+   0.0,
+   -1.2,
+   1.1
+  ],
+  "W5|loss": [
+   -3.2,
+   -5.9,
+   -0.9
+  ]
+ }
+}

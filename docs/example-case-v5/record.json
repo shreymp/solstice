@@ -1,0 +1,139 @@
+{
+ "format": "cloudprobe-v5-record-1",
+ "experimental": true,
+ "case_id": "ca_2107:0:477995",
+ "case_file": "app/data/v5/cases/may.json",
+ "case_key": "may",
+ "site": "Farm Solar Array",
+ "target": 1,
+ "neighbors": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "time_zone": "America/Los_Angeles",
+ "rule": {
+  "version": "v5-watch-1",
+  "frozen_parts": [
+   "policy-3",
+   "B-pooled-1"
+  ],
+  "loss_kind": "stop",
+  "method": "W5",
+  "settings": {
+   "stopLevel": 0.02,
+   "stopPeer": 0.3,
+   "stopRun": 3,
+   "docRatio": 0.8,
+   "docPeer": 0.3,
+   "docRun": 6,
+   "normalRatio": 0.95,
+   "normalPeer": 0.2,
+   "coverage": 0.8,
+   "histDays": 30,
+   "passes": 2
+  },
+  "horizon_days": 7
+ },
+ "alert": {
+  "first_reading": "2022-05-18T23:55:00.000Z",
+  "seemed_to_clear": "2022-05-19T01:25:00.000Z",
+  "neighbors_level_at_alert": 0.415
+ },
+ "evidence_until": "2022-05-24T17:50:00.000Z",
+ "ledger": [
+  {
+   "t": "2022-05-19T01:25:00.000Z",
+   "kind": "clear"
+  },
+  {
+   "t": "2022-05-20T15:40:00.000Z",
+   "kind": "return"
+  },
+  {
+   "t": "2022-05-24T17:50:00.000Z",
+   "kind": "stop",
+   "after": 1637
+  },
+  {
+   "t": "2022-05-24T17:50:00.000Z",
+   "kind": "hold",
+   "code": "stopped"
+  }
+ ],
+ "questions": {
+  "recovered": true,
+  "stops_since_clearing": 1,
+  "hours_watched": 136.417,
+  "minutes_as_bright_as_the_alert": 2055,
+  "of_those_running_normally": 2045,
+  "on_days": 4,
+  "fair_retests": {
+   "passed": 4,
+   "low": 0
+  },
+  "strong_light_readings": 478,
+  "missing": 0,
+  "earlier_episodes_30_days": 2,
+  "stopped_with": [
+   4,
+   6,
+   7
+  ],
+  "down_while_most_neighbors_were_down": [
+   "2022-05-19T15:35:00.000Z",
+   "2022-05-19T19:40:00.000Z",
+   "2022-05-24T15:30:00.000Z"
+  ]
+ },
+ "recommendation": {
+  "action": "hold",
+  "decided_at": "2022-05-24T17:50:00.000Z",
+  "title": "Stopped again during the watch",
+  "because": "Another full stop was recorded after the alert seemed to clear. Good retests do not cancel it."
+ },
+ "other_methods": [
+  {
+   "name": "Close as soon as it looks normal",
+   "action": "close",
+   "at": "2022-05-20T15:05:00.000Z",
+   "reason": "Ready for a person to close"
+  },
+  {
+   "name": "Two fair retests (v4)",
+   "action": "close",
+   "at": "2022-05-22T00:25:00.000Z",
+   "reason": "Ready for a person to close"
+  },
+  {
+   "name": "Two fair retests, stop check",
+   "action": "close",
+   "at": "2022-05-22T00:25:00.000Z",
+   "reason": "Ready for a person to close"
+  },
+  {
+   "name": "Five-day watch, stop check",
+   "action": "hold",
+   "at": "2022-05-24T17:50:00.000Z",
+   "reason": "Stopped again during the watch"
+  },
+  {
+   "name": "The faster v5 we proposed",
+   "action": "close",
+   "at": "2022-05-22T00:00:00.000Z",
+   "reason": "Ready for a person to close"
+  }
+ ],
+ "human_decision": null,
+ "limitations": [
+  "A recommendation for a person. It never closes a ticket, changes an alarm or confirms a repair.",
+  "Readings show that output stopped, not why.",
+  "The rule was chosen on this California farm with outcomes already known. It has not been confirmed at a new site.",
+  "A stop shared by most neighbors can be missed, because neighbors are the yardstick."
+ ]
+}

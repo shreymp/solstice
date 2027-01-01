@@ -1,0 +1,6 @@
+{
+ "file": "docs/V5_PROTOCOL.md",
+ "sha256": "b53f37542c0ca5a86e7c14795efa04afe2218493e3ebccd28dcdab270593b678",
+ "locked_utc": "2026-12-23T23:40:36+00:00",
+ "note": "Written before any v5 variant was scored. Same agent wrote protocol, code and lock. No outside witness. California outcomes were already known."
+}

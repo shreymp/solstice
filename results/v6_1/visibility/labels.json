@@ -1,0 +1,186 @@
+{
+ "episodes": 53,
+ "days_not_at_level": 57,
+ "stop_intervals": 440,
+ "stop_intervals_retro": 628,
+ "purged": [
+  "ca:inv03:2021-06-05"
+ ],
+ "no_rows": [],
+ "utfpr_trials_on_the_reference_string": 4,
+ "rows": {
+  "ca_2107|string_loss|3/6|fit": {
+   "rows": 3810,
+   "missing": 0,
+   "days": 24,
+   "devices": 1,
+   "outages": 1,
+   "episodes": 1
+  },
+  "ca_2107|string_loss|4/6|fit": {
+   "rows": 37517,
+   "missing": 0,
+   "days": 315,
+   "devices": 4,
+   "outages": 4,
+   "episodes": 8
+  },
+  "ca_2107|string_loss|4/6|score": {
+   "rows": 4823,
+   "missing": 0,
+   "days": 47,
+   "devices": 2,
+   "outages": 2,
+   "episodes": 2
+  },
+  "ca_2107|string_loss|5/6|fit": {
+   "rows": 96628,
+   "missing": 0,
+   "days": 451,
+   "devices": 12,
+   "outages": 22,
+   "episodes": 22
+  },
+  "ca_2107|string_loss|5/6|purged": {
+   "rows": 3963,
+   "missing": 0,
+   "days": 24,
+   "devices": 1,
+   "outages": 1,
+   "episodes": 1
+  },
+  "ca_2107|string_loss|5/6|score": {
+   "rows": 53119,
+   "missing": 0,
+   "days": 213,
+   "devices": 14,
+   "outages": 19,
+   "episodes": 19
+  },
+  "md_canopy|shading||case": {
+   "rows": 9641,
+   "missing": 0,
+   "days": 729,
+   "devices": 1,
+   "outages": 106,
+   "episodes": 106
+  },
+  "md_ground|string_ground||case": {
+   "rows": 146299,
+   "missing": 0,
+   "days": 373,
+   "devices": 4,
+   "outages": 7,
+   "episodes": 9
+  },
+  "re_reunion|shading||case": {
+   "rows": 1366,
+   "missing": 0,
+   "days": 22,
+   "devices": 1,
+   "outages": 22,
+   "episodes": 22
+  },
+  "utfpr|open_circuit||case": {
+   "rows": 288,
+   "missing": 0,
+   "days": 4,
+   "devices": 1,
+   "outages": 4,
+   "episodes": 6
+  },
+  "utfpr|series_resistance||case": {
+   "rows": 892,
+   "missing": 0,
+   "days": 7,
+   "devices": 1,
+   "outages": 7,
+   "episodes": 12
+  },
+  "utfpr|short_circuit||case": {
+   "rows": 481,
+   "missing": 0,
+   "days": 5,
+   "devices": 1,
+   "outages": 5,
+   "episodes": 10
+  }
+ },
+ "healthy_rows": 5451224,
+ "online_correction": {
+  "fit|all levels": {
+   "rows": {
+    "first_v6": 137831,
+    "1_labels_only": 137831,
+    "2_labels_and_stop_mask": 137955
+   },
+   "conventional": {
+    "first_v6": 90486,
+    "1_labels_only": 85864,
+    "2_labels_and_stop_mask": 85982
+   },
+   "evidence": {
+    "first_v6": 85488,
+    "1_labels_only": 80333,
+    "2_labels_and_stop_mask": 80444
+   }
+  },
+  "fit|5/6": {
+   "rows": {
+    "first_v6": 96608,
+    "1_labels_only": 96608,
+    "2_labels_and_stop_mask": 96628
+   },
+   "conventional": {
+    "first_v6": 64268,
+    "1_labels_only": 61080,
+    "2_labels_and_stop_mask": 61094
+   },
+   "evidence": {
+    "first_v6": 60784,
+    "1_labels_only": 57287,
+    "2_labels_and_stop_mask": 57300
+   }
+  },
+  "score|all levels": {
+   "rows": {
+    "first_v6": 57878,
+    "1_labels_only": 57878,
+    "2_labels_and_stop_mask": 57942
+   },
+   "conventional": {
+    "first_v6": 40106,
+    "1_labels_only": 38234,
+    "2_labels_and_stop_mask": 38296
+   },
+   "evidence": {
+    "first_v6": 37359,
+    "1_labels_only": 35067,
+    "2_labels_and_stop_mask": 35129
+   }
+  },
+  "score|5/6": {
+   "rows": {
+    "first_v6": 53089,
+    "1_labels_only": 53089,
+    "2_labels_and_stop_mask": 53119
+   },
+   "conventional": {
+    "first_v6": 37165,
+    "1_labels_only": 35449,
+    "2_labels_and_stop_mask": 35477
+   },
+   "evidence": {
+    "first_v6": 34562,
+    "1_labels_only": 32436,
+    "2_labels_and_stop_mask": 32464
+   }
+  }
+ },
+ "words": {
+  "threshold_active": "The rule's condition is met at this reading, from this reading and earlier ones. Columns conventional, evidence, model_c. This is what the map and Model D count.",
+  "latched_notification": "One message to a person, then silence for 24 hours. results/v6_1/detect/alarms_ca_2107.parquet. The 19 of 19 losses found belong here, not to the map.",
+  "retest_visibility": "Whether a chosen half hour after the clearing could show a loss that is still there. Decided by canTest in the retest planner. The map is not that test.",
+  "repair": "Whether somebody fixed the string. No file here measures it."
+ }
+}

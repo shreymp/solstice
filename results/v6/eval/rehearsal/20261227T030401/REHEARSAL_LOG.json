@@ -1,0 +1,26 @@
+{
+ "note": "REHEARSAL ON MADE-UP DATA. Not a result. No real site, person or approval is involved.",
+ "steps": [
+  {
+   "step": "final-type bundle, no approval",
+   "outcome": "REFUSED: no approval file"
+  },
+  {
+   "step": "final-type bundle, blank approval",
+   "outcome": "REFUSED: approval is not readable or has no YYYY-MM-DD date (Invalid isoformat string: '')"
+  },
+  {
+   "step": "rehearsal bundle, made-up data",
+   "outcome": "finished",
+   "label": "REHEARSAL ON MADE-UP DATA. NOT A RESULT."
+  },
+  {
+   "step": "same bundle again",
+   "outcome": "REFUSED: no UNSCORED marker: this bundle was already used"
+  },
+  {
+   "step": "bundle edited by one space",
+   "outcome": "REFUSED: bundle.json changed after it was frozen"
+  }
+ ]
+}

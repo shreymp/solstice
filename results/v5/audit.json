@@ -1,0 +1,225 @@
+{
+ "version": "v5-audit-1",
+ "cohort": {
+  "episodes": 434,
+  "inverters_with_episodes": 22,
+  "inverters_on_site": 24,
+  "first": "2022-02-18 18:40:00+00:00",
+  "last": "2023-10-31 22:05:00+00:00"
+ },
+ "timing": {
+  "immediate": {
+   "closes": 434,
+   "before_only": 0,
+   "both": 0,
+   "after_only": 328,
+   "neither": 106,
+   "v4_quiet": 106,
+   "v4_repeat": 328,
+   "v4_unknown": 0,
+   "label_disagreements": 0
+  },
+  "wait24": {
+   "closes": 403,
+   "before_only": 20,
+   "both": 149,
+   "after_only": 147,
+   "neither": 87,
+   "v4_quiet": 87,
+   "v4_repeat": 316,
+   "v4_unknown": 0,
+   "label_disagreements": 0
+  },
+  "ref": {
+   "closes": 202,
+   "before_only": 18,
+   "both": 78,
+   "after_only": 54,
+   "neither": 52,
+   "v4_quiet": 52,
+   "v4_repeat": 150,
+   "v4_unknown": 0,
+   "label_disagreements": 0
+  },
+  "free1_0.1": {
+   "closes": 85,
+   "before_only": 6,
+   "both": 24,
+   "after_only": 29,
+   "neither": 26,
+   "v4_quiet": 26,
+   "v4_repeat": 59,
+   "v4_unknown": 0,
+   "label_disagreements": 0
+  },
+  "fixed0.05": {
+   "closes": 205,
+   "before_only": 16,
+   "both": 20,
+   "after_only": 95,
+   "neither": 74,
+   "v4_quiet": 74,
+   "v4_repeat": 131,
+   "v4_unknown": 0,
+   "label_disagreements": 0
+  },
+  "app": {
+   "closes": 157,
+   "before_only": 17,
+   "both": 22,
+   "after_only": 63,
+   "neither": 55,
+   "v4_quiet": 55,
+   "v4_repeat": 102,
+   "v4_unknown": 0,
+   "label_disagreements": 0
+  }
+ },
+ "after_only": {
+  "immediate": {
+   "cases": 328,
+   "distinct_physical_stops": 328,
+   "most_cases_sharing_one_stop": 1,
+   "inverters": 16,
+   "top_two_inverters": {
+    "7": 83,
+    "6": 76
+   },
+   "flagged_30d": 375,
+   "of_remaining": 434
+  },
+  "wait24": {
+   "cases": 147,
+   "distinct_physical_stops": 147,
+   "most_cases_sharing_one_stop": 1,
+   "inverters": 13,
+   "top_two_inverters": {
+    "7": 37,
+    "6": 32
+   },
+   "flagged_30d": 195,
+   "of_remaining": 234
+  },
+  "ref": {
+   "cases": 54,
+   "distinct_physical_stops": 54,
+   "most_cases_sharing_one_stop": 1,
+   "inverters": 10,
+   "top_two_inverters": {
+    "7": 22,
+    "6": 15
+   },
+   "flagged_30d": 87,
+   "of_remaining": 106
+  },
+  "free1_0.1": {
+   "cases": 29,
+   "distinct_physical_stops": 29,
+   "most_cases_sharing_one_stop": 1,
+   "inverters": 6,
+   "top_two_inverters": {
+    "7": 13,
+    "6": 10
+   },
+   "flagged_30d": 42,
+   "of_remaining": 55
+  },
+  "fixed0.05": {
+   "cases": 95,
+   "distinct_physical_stops": 95,
+   "most_cases_sharing_one_stop": 1,
+   "inverters": 12,
+   "top_two_inverters": {
+    "7": 25,
+    "6": 22
+   },
+   "flagged_30d": 138,
+   "of_remaining": 169
+  },
+  "app": {
+   "cases": 63,
+   "distinct_physical_stops": 63,
+   "most_cases_sharing_one_stop": 1,
+   "inverters": 9,
+   "top_two_inverters": {
+    "7": 22,
+    "6": 19
+   },
+   "flagged_30d": 100,
+   "of_remaining": 118
+  }
+ },
+ "overlap_app": {
+  "repeat_overlaps_other": 44,
+  "repeat_same_start": 24,
+  "of": 63,
+  "original_shared": [
+   40,
+   74
+  ],
+  "original_alone": [
+   23,
+   44
+  ]
+ },
+ "blind_spot": {
+  "note": "Stops are judged against the 8 nearest inverters. When most of those stop too, their median falls and the stop is not counted.",
+  "unit_intervals_counted": 176586,
+  "unit_intervals_missed_because_neighbors_stopped": 52615,
+  "stop_confirmations_missed": 4074,
+  "intervals_18_or_more_dark_with_light_sensor_over_400": 5904,
+  "days_with_that": 122
+ },
+ "quiet_follow_up": {
+  "minimum_required": 24,
+  "fewest_strong_light_intervals": 134,
+  "median": 625.0,
+  "lowest_share_read": 1.0
+ },
+ "overlapping_follow_up_weeks_app": 41,
+ "coefficient_labels": {
+  "exported": {
+   "prior_30d": 0.48910101947272905,
+   "prior_90d": 0.20028011071078153,
+   "days_since_prev_restart": -0.23950309961439503,
+   "stop_hours": 0.009474678436811195,
+   "operating_hours": -0.562513371408985,
+   "(missing history flag)": -0.35842154231960854
+  },
+  "correct": {
+   "prior_30d": 0.48910101947272905,
+   "prior_90d": 0.20028011071078153,
+   "days_since_prev_restart": -0.23950309961439503,
+   "(missing history flag)": 0.009474678436811195,
+   "stop_hours": -0.562513371408985,
+   "operating_hours": -0.35842154231960854
+  },
+  "note": "v4_analyze.py builds the matrix with the missing-history column fourth but writes its name last. Three names are attached to the wrong numbers. No score is affected."
+ },
+ "immediate_kinds": {
+  "new episode": 297,
+  "none": 106,
+  "continued": 31
+ },
+ "claims": {
+  "expected": {
+   "episodes": 434,
+   "closes": 157,
+   "quiet": 55,
+   "repeat": 102,
+   "before_only": 17,
+   "both": 22,
+   "after_only": 63
+  },
+  "independent": {
+   "episodes": 434,
+   "closes": 157,
+   "quiet": 55,
+   "repeat": 102,
+   "before_only": 17,
+   "both": 22,
+   "after_only": 63
+  },
+  "all_match": true
+ }
+}

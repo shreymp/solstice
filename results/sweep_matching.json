@@ -1,0 +1,62 @@
+{
+ "2.0 deg, 1 day": {
+  "shade_false": 1,
+  "usable_days": 3.55,
+  "ca_recognized": 24,
+  "ca_hours": 32.708333333333336
+ },
+ "2.0 deg, 2 day": {
+  "shade_false": 0,
+  "usable_days": 3.55,
+  "ca_recognized": 23,
+  "ca_hours": 57.166666666666664
+ },
+ "3.0 deg, 1 day": {
+  "shade_false": 9,
+  "usable_days": 3.9,
+  "ca_recognized": 24,
+  "ca_hours": 32.625
+ },
+ "3.0 deg, 2 day": {
+  "shade_false": 0,
+  "usable_days": 3.9,
+  "ca_recognized": 23,
+  "ca_hours": 57.083333333333336
+ },
+ "4.0 deg, 1 day": {
+  "shade_false": 25,
+  "usable_days": 4.2,
+  "ca_recognized": 24,
+  "ca_hours": 32.625
+ },
+ "4.0 deg, 2 day": {
+  "shade_false": 0,
+  "usable_days": 4.2,
+  "ca_recognized": 23,
+  "ca_hours": 57.083333333333336
+ },
+ "5.0 deg, 1 day": {
+  "shade_false": 34,
+  "usable_days": 4.34,
+  "ca_recognized": 24,
+  "ca_hours": 32.625
+ },
+ "5.0 deg, 2 day": {
+  "shade_false": 1,
+  "usable_days": 4.34,
+  "ca_recognized": 22,
+  "ca_hours": 57.0
+ },
+ "7.0 deg, 1 day": {
+  "shade_false": 80,
+  "usable_days": 4.55,
+  "ca_recognized": 24,
+  "ca_hours": 32.625
+ },
+ "7.0 deg, 2 day": {
+  "shade_false": 10,
+  "usable_days": 4.55,
+  "ca_recognized": 22,
+  "ca_hours": 57.0
+ }
+}

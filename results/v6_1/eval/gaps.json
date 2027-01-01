@@ -1,0 +1,974 @@
+{
+ "note": "Development data. A sensitivity, not a new result. Alarms and healthy days are the same objects as in the original.",
+ "rule": {
+  "record": "Dated record, written once and never rebuilt. Written after reading the label dates and the audit's note about a 45 day gap, and BEFORE any alarm, delay or count was computed with it.",
+  "written_utc": "2026-12-27T14:49:57+00:00",
+  "missing_days_that_break_a_run": 3,
+  "why": [
+   "The frozen label accepts a repair, and a healthy start, after 3 healthy days in a row (science/labels.py, ca_episodes).",
+   "So 3 or more missing calendar days in a row can hide a whole repair as the label itself defines one. Across such a gap nobody can say that it was one loss.",
+   "1 or 2 missing days cannot hide a repair that the label would have accepted. The run is still one run.",
+   "The register already calls the same gap 'missing readings' (science/v6/data_register.py, ended_by: more than 3 days from one reading to the next)."
+  ],
+  "rules": [
+   "A calendar day with no DC ratio is missing. It is never a loss day and never a healthy day: it is unknown, also inside a labelled loss.",
+   "Each inverter's record is cut wherever 3 or more calendar days in a row are missing. The frozen ca_episodes runs on each piece alone.",
+   "8 days at the low level are still needed, and they must be read days inside one piece.",
+   "A piece that begins low has no 3 healthy days before it, so its start is unknown. It is not a dated loss. Its low days are unknown, as every low day outside a labelled loss already is.",
+   "1 or 2 missing days between the last healthy day and the first low day leave the start uncertain by that many days. The loss stays, the delay is also given from the earliest possible day.",
+   "A loss that is still low at the last read day of its piece has no known end: it is censored. It still counts for detection, because 8 read days are longer than the 7 day window.",
+   "A loss that starts in the last 7 days of a piece cannot reach 8 days, so it cannot be labelled. Those inverter-days are counted and reported."
+  ],
+  "other_limits_shown_as_a_check": [
+   1,
+   2,
+   5,
+   8,
+   "none"
+  ],
+  "fixed": "The original result stays the original result. This one is a sensitivity."
+ },
+ "original": {
+  "methods": {
+   "rule": {
+    "false_alarms": 22,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.4444444444444444,
+    "alarms_in_loss": 481,
+    "alarms_on_unknown_days": 901,
+    "alarms_to_review": 1404
+   },
+   "shipped": {
+    "false_alarms": 24,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.4479166666666667,
+    "alarms_in_loss": 480,
+    "alarms_on_unknown_days": 899,
+    "alarms_to_review": 1403
+   },
+   "capped_cusum": {
+    "false_alarms": 30,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.4409722222222222,
+    "alarms_in_loss": 489,
+    "alarms_on_unknown_days": 921,
+    "alarms_to_review": 1440
+   },
+   "conventional": {
+    "false_alarms": 1462,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.3541666666666667,
+    "alarms_in_loss": 480,
+    "alarms_on_unknown_days": 1568,
+    "alarms_to_review": 3510
+   }
+  },
+  "minus_capped_rival": {
+   "rule": {
+    "verdict": "no advantage shown",
+    "rates": [
+     0.001287076581056573,
+     0.0017551044287135084
+    ],
+    "median_delay": {
+     "value_minutes": 5.0,
+     "ci95_minutes": [
+      -10.0,
+      35.0
+     ]
+    },
+    "detected_7d": 0.0
+   },
+   "shipped": {
+    "verdict": "no advantage shown",
+    "rates": [
+     0.0014040835429708068,
+     0.0017551044287135084
+    ],
+    "median_delay": {
+     "value_minutes": 10.0,
+     "ci95_minutes": [
+      -2.5,
+      45.0
+     ]
+    },
+    "detected_7d": 0.0
+   }
+  },
+  "days": {
+   "healthy": 17093,
+   "loss": 497,
+   "unknown": 3434
+  }
+ },
+ "gap_aware": {
+  "methods": {
+   "rule": {
+    "false_alarms": 22,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.4444444444444444,
+    "alarms_in_loss": 475,
+    "alarms_on_unknown_days": 907,
+    "alarms_to_review": 1404
+   },
+   "shipped": {
+    "false_alarms": 24,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.4479166666666667,
+    "alarms_in_loss": 474,
+    "alarms_on_unknown_days": 905,
+    "alarms_to_review": 1403
+   },
+   "capped_cusum": {
+    "false_alarms": 30,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.4409722222222222,
+    "alarms_in_loss": 481,
+    "alarms_on_unknown_days": 929,
+    "alarms_to_review": 1440
+   },
+   "conventional": {
+    "false_alarms": 1462,
+    "healthy_days": 17093,
+    "episodes": 19,
+    "inverters": 14,
+    "detected_7d": 19,
+    "median_delay_days_missed_as_14": 0.3541666666666667,
+    "alarms_in_loss": 480,
+    "alarms_on_unknown_days": 1568,
+    "alarms_to_review": 3510
+   }
+  },
+  "minus_capped_rival": {
+   "rule": {
+    "verdict": "no advantage shown",
+    "rates": [
+     0.001287076581056573,
+     0.0017551044287135084
+    ],
+    "median_delay": {
+     "value_minutes": 5.0,
+     "ci95_minutes": [
+      -10.0,
+      35.0
+     ]
+    },
+    "detected_7d": 0.0
+   },
+   "shipped": {
+    "verdict": "no advantage shown",
+    "rates": [
+     0.0014040835429708068,
+     0.0017551044287135084
+    ],
+    "median_delay": {
+     "value_minutes": 10.0,
+     "ci95_minutes": [
+      -2.5,
+      45.0
+     ]
+    },
+    "detected_7d": 0.0
+   }
+  },
+  "days": {
+   "healthy": 17093,
+   "loss": 485,
+   "unknown": 3446
+  },
+  "changed_losses": {
+   "gone": [],
+   "new": [],
+   "other_end": []
+  },
+  "days_too_late_to_label_a_new_loss": 672,
+  "from_the_earliest_possible_start": {
+   "methods": {
+    "rule": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4444444444444444,
+     "alarms_in_loss": 475,
+     "alarms_on_unknown_days": 907,
+     "alarms_to_review": 1404
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4479166666666667,
+     "alarms_in_loss": 474,
+     "alarms_on_unknown_days": 905,
+     "alarms_to_review": 1403
+    },
+    "capped_cusum": {
+     "false_alarms": 30,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4409722222222222,
+     "alarms_in_loss": 481,
+     "alarms_on_unknown_days": 929,
+     "alarms_to_review": 1440
+    },
+    "conventional": {
+     "false_alarms": 1462,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.3541666666666667,
+     "alarms_in_loss": 480,
+     "alarms_on_unknown_days": 1568,
+     "alarms_to_review": 3510
+    }
+   },
+   "minus_capped_rival": {
+    "rule": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.001287076581056573,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 5.0,
+      "ci95_minutes": [
+       -10.0,
+       35.0
+      ]
+     },
+     "detected_7d": 0.0
+    },
+    "shipped": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.0014040835429708068,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 10.0,
+      "ci95_minutes": [
+       -2.5,
+       45.0
+      ]
+     },
+     "detected_7d": 0.0
+    }
+   }
+  },
+  "losses": [
+   {
+    "id": "ca:inv01:2023-07-24",
+    "unit": 0,
+    "start": "2023-07-24",
+    "end": "2023-07-31",
+    "unsure": 0,
+    "missing": 0,
+    "read": 8,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv04:2023-08-12",
+    "unit": 3,
+    "start": "2023-08-12",
+    "end": "2023-10-02",
+    "unsure": 0,
+    "missing": 0,
+    "read": 52,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv08:2023-08-16",
+    "unit": 7,
+    "start": "2023-08-16",
+    "end": "2023-09-28",
+    "unsure": 0,
+    "missing": 0,
+    "read": 44,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv09:2021-07-11",
+    "unit": 8,
+    "start": "2021-07-11",
+    "end": "2021-07-21",
+    "unsure": 0,
+    "missing": 3,
+    "read": 8,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv10:2023-10-03",
+    "unit": 9,
+    "start": "2023-10-03",
+    "end": "2023-10-21",
+    "unsure": 0,
+    "missing": 0,
+    "read": 19,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv12:2022-06-27",
+    "unit": 11,
+    "start": "2022-06-27",
+    "end": "2022-07-12",
+    "unsure": 0,
+    "missing": 0,
+    "read": 16,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv13:2021-08-30",
+    "unit": 12,
+    "start": "2021-08-30",
+    "end": "2021-09-14",
+    "unsure": 0,
+    "missing": 0,
+    "read": 16,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv15:2021-08-18",
+    "unit": 14,
+    "start": "2021-08-18",
+    "end": "2021-09-14",
+    "unsure": 0,
+    "missing": 0,
+    "read": 28,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv15:2022-11-17",
+    "unit": 14,
+    "start": "2022-11-17",
+    "end": "2022-11-29",
+    "unsure": 0,
+    "missing": 0,
+    "read": 13,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv16:2023-08-17",
+    "unit": 15,
+    "start": "2023-08-17",
+    "end": "2023-10-02",
+    "unsure": 0,
+    "missing": 0,
+    "read": 47,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv18:2021-08-27",
+    "unit": 17,
+    "start": "2021-08-27",
+    "end": "2021-09-14",
+    "unsure": 0,
+    "missing": 0,
+    "read": 19,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv18:2022-04-12",
+    "unit": 17,
+    "start": "2022-04-12",
+    "end": "2022-04-24",
+    "unsure": 0,
+    "missing": 0,
+    "read": 13,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv18:2022-10-12",
+    "unit": 17,
+    "start": "2022-10-12",
+    "end": "2022-10-31",
+    "unsure": 0,
+    "missing": 0,
+    "read": 20,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv19:2021-08-17",
+    "unit": 18,
+    "start": "2021-08-17",
+    "end": "2021-08-30",
+    "unsure": 0,
+    "missing": 0,
+    "read": 14,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv19:2021-11-08",
+    "unit": 18,
+    "start": "2021-11-08",
+    "end": "2021-12-10",
+    "unsure": 0,
+    "missing": 4,
+    "read": 29,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv20:2023-09-12",
+    "unit": 19,
+    "start": "2023-09-12",
+    "end": "2023-10-02",
+    "unsure": 0,
+    "missing": 0,
+    "read": 21,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv22:2023-05-24",
+    "unit": 21,
+    "start": "2023-05-24",
+    "end": "2023-06-14",
+    "unsure": 0,
+    "missing": 0,
+    "read": 22,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv24:2023-05-25",
+    "unit": 23,
+    "start": "2023-05-25",
+    "end": "2023-06-14",
+    "unsure": 0,
+    "missing": 0,
+    "read": 21,
+    "ended": "seen"
+   },
+   {
+    "id": "ca:inv24:2023-06-25",
+    "unit": 23,
+    "start": "2023-06-25",
+    "end": "2023-07-02",
+    "unsure": 0,
+    "missing": 0,
+    "read": 8,
+    "ended": "seen"
+   }
+  ]
+ },
+ "other_limits": {
+  "1": {
+   "methods": {
+    "rule": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "episodes": 17,
+     "inverters": 13,
+     "detected_7d": 17,
+     "median_delay_days_missed_as_14": 0.4479166666666667,
+     "alarms_in_loss": 440,
+     "alarms_on_unknown_days": 942,
+     "alarms_to_review": 1404
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "episodes": 17,
+     "inverters": 13,
+     "detected_7d": 17,
+     "median_delay_days_missed_as_14": 0.4513888888888889,
+     "alarms_in_loss": 439,
+     "alarms_on_unknown_days": 940,
+     "alarms_to_review": 1403
+    },
+    "capped_cusum": {
+     "false_alarms": 30,
+     "healthy_days": 17093,
+     "episodes": 17,
+     "inverters": 13,
+     "detected_7d": 17,
+     "median_delay_days_missed_as_14": 0.4409722222222222,
+     "alarms_in_loss": 444,
+     "alarms_on_unknown_days": 966,
+     "alarms_to_review": 1440
+    },
+    "conventional": {
+     "false_alarms": 1462,
+     "healthy_days": 17093,
+     "episodes": 17,
+     "inverters": 13,
+     "detected_7d": 17,
+     "median_delay_days_missed_as_14": 0.3541666666666667,
+     "alarms_in_loss": 443,
+     "alarms_on_unknown_days": 1605,
+     "alarms_to_review": 3510
+    }
+   },
+   "minus_capped_rival": {
+    "rule": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.001287076581056573,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 10.0,
+      "ci95_minutes": [
+       -35.0,
+       42.5
+      ]
+     },
+     "detected_7d": 0.0
+    },
+    "shipped": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.0014040835429708068,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 15.0,
+      "ci95_minutes": [
+       -5.0,
+       50.0
+      ]
+     },
+     "detected_7d": 0.0
+    }
+   },
+   "days": {
+    "healthy": 17093,
+    "loss": 448,
+    "unknown": 3483
+   },
+   "changed_losses": {
+    "gone": [
+     "ca:inv09:2021-07-11",
+     "ca:inv19:2021-11-08"
+    ],
+    "new": [],
+    "other_end": []
+   },
+   "days_too_late_to_label_a_new_loss": 3408
+  },
+  "2": {
+   "methods": {
+    "rule": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "episodes": 18,
+     "inverters": 13,
+     "detected_7d": 18,
+     "median_delay_days_missed_as_14": 0.4461805555555556,
+     "alarms_in_loss": 469,
+     "alarms_on_unknown_days": 913,
+     "alarms_to_review": 1404
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "episodes": 18,
+     "inverters": 13,
+     "detected_7d": 18,
+     "median_delay_days_missed_as_14": 0.4496527777777778,
+     "alarms_in_loss": 468,
+     "alarms_on_unknown_days": 911,
+     "alarms_to_review": 1403
+    },
+    "capped_cusum": {
+     "false_alarms": 30,
+     "healthy_days": 17093,
+     "episodes": 18,
+     "inverters": 13,
+     "detected_7d": 18,
+     "median_delay_days_missed_as_14": 0.4409722222222222,
+     "alarms_in_loss": 473,
+     "alarms_on_unknown_days": 937,
+     "alarms_to_review": 1440
+    },
+    "conventional": {
+     "false_alarms": 1462,
+     "healthy_days": 17093,
+     "episodes": 18,
+     "inverters": 13,
+     "detected_7d": 18,
+     "median_delay_days_missed_as_14": 0.3541666666666667,
+     "alarms_in_loss": 472,
+     "alarms_on_unknown_days": 1576,
+     "alarms_to_review": 3510
+    }
+   },
+   "minus_capped_rival": {
+    "rule": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.001287076581056573,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 7.5,
+      "ci95_minutes": [
+       -15.0,
+       40.0
+      ]
+     },
+     "detected_7d": 0.0
+    },
+    "shipped": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.0014040835429708068,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 12.5,
+      "ci95_minutes": [
+       0.0,
+       45.0
+      ]
+     },
+     "detected_7d": 0.0
+    }
+   },
+   "days": {
+    "healthy": 17093,
+    "loss": 477,
+    "unknown": 3454
+   },
+   "changed_losses": {
+    "gone": [
+     "ca:inv09:2021-07-11"
+    ],
+    "new": [],
+    "other_end": []
+   },
+   "days_too_late_to_label_a_new_loss": 1008
+  },
+  "5": {
+   "methods": {
+    "rule": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4444444444444444,
+     "alarms_in_loss": 475,
+     "alarms_on_unknown_days": 907,
+     "alarms_to_review": 1404
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4479166666666667,
+     "alarms_in_loss": 474,
+     "alarms_on_unknown_days": 905,
+     "alarms_to_review": 1403
+    },
+    "capped_cusum": {
+     "false_alarms": 30,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4409722222222222,
+     "alarms_in_loss": 481,
+     "alarms_on_unknown_days": 929,
+     "alarms_to_review": 1440
+    },
+    "conventional": {
+     "false_alarms": 1462,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.3541666666666667,
+     "alarms_in_loss": 480,
+     "alarms_on_unknown_days": 1568,
+     "alarms_to_review": 3510
+    }
+   },
+   "minus_capped_rival": {
+    "rule": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.001287076581056573,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 5.0,
+      "ci95_minutes": [
+       -10.0,
+       35.0
+      ]
+     },
+     "detected_7d": 0.0
+    },
+    "shipped": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.0014040835429708068,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 10.0,
+      "ci95_minutes": [
+       -2.5,
+       45.0
+      ]
+     },
+     "detected_7d": 0.0
+    }
+   },
+   "days": {
+    "healthy": 17093,
+    "loss": 485,
+    "unknown": 3446
+   },
+   "changed_losses": {
+    "gone": [],
+    "new": [],
+    "other_end": []
+   },
+   "days_too_late_to_label_a_new_loss": 504
+  },
+  "8": {
+   "methods": {
+    "rule": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4444444444444444,
+     "alarms_in_loss": 475,
+     "alarms_on_unknown_days": 907,
+     "alarms_to_review": 1404
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4479166666666667,
+     "alarms_in_loss": 474,
+     "alarms_on_unknown_days": 905,
+     "alarms_to_review": 1403
+    },
+    "capped_cusum": {
+     "false_alarms": 30,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4409722222222222,
+     "alarms_in_loss": 481,
+     "alarms_on_unknown_days": 929,
+     "alarms_to_review": 1440
+    },
+    "conventional": {
+     "false_alarms": 1462,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.3541666666666667,
+     "alarms_in_loss": 480,
+     "alarms_on_unknown_days": 1568,
+     "alarms_to_review": 3510
+    }
+   },
+   "minus_capped_rival": {
+    "rule": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.001287076581056573,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 5.0,
+      "ci95_minutes": [
+       -10.0,
+       35.0
+      ]
+     },
+     "detected_7d": 0.0
+    },
+    "shipped": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.0014040835429708068,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 10.0,
+      "ci95_minutes": [
+       -2.5,
+       45.0
+      ]
+     },
+     "detected_7d": 0.0
+    }
+   },
+   "days": {
+    "healthy": 17093,
+    "loss": 485,
+    "unknown": 3446
+   },
+   "changed_losses": {
+    "gone": [],
+    "new": [],
+    "other_end": []
+   },
+   "days_too_late_to_label_a_new_loss": 504
+  },
+  "None": {
+   "methods": {
+    "rule": {
+     "false_alarms": 22,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4444444444444444,
+     "alarms_in_loss": 475,
+     "alarms_on_unknown_days": 907,
+     "alarms_to_review": 1404
+    },
+    "shipped": {
+     "false_alarms": 24,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4479166666666667,
+     "alarms_in_loss": 474,
+     "alarms_on_unknown_days": 905,
+     "alarms_to_review": 1403
+    },
+    "capped_cusum": {
+     "false_alarms": 30,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.4409722222222222,
+     "alarms_in_loss": 481,
+     "alarms_on_unknown_days": 929,
+     "alarms_to_review": 1440
+    },
+    "conventional": {
+     "false_alarms": 1462,
+     "healthy_days": 17093,
+     "episodes": 19,
+     "inverters": 14,
+     "detected_7d": 19,
+     "median_delay_days_missed_as_14": 0.3541666666666667,
+     "alarms_in_loss": 480,
+     "alarms_on_unknown_days": 1568,
+     "alarms_to_review": 3510
+    }
+   },
+   "minus_capped_rival": {
+    "rule": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.001287076581056573,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 5.0,
+      "ci95_minutes": [
+       -10.0,
+       35.0
+      ]
+     },
+     "detected_7d": 0.0
+    },
+    "shipped": {
+     "verdict": "no advantage shown",
+     "rates": [
+      0.0014040835429708068,
+      0.0017551044287135084
+     ],
+     "median_delay": {
+      "value_minutes": 10.0,
+      "ci95_minutes": [
+       -2.5,
+       45.0
+      ]
+     },
+     "detected_7d": 0.0
+    }
+   },
+   "days": {
+    "healthy": 17093,
+    "loss": 485,
+    "unknown": 3446
+   },
+   "changed_losses": {
+    "gone": [],
+    "new": [],
+    "other_end": []
+   },
+   "days_too_late_to_label_a_new_loss": 168
+  }
+ },
+ "why_441_became_497": {
+  "protocol": {
+   "loss": 441,
+   "unknown": 3490
+  },
+  "scored": {
+   "loss": 497,
+   "unknown": 3434
+  },
+  "parts": {
+   "the 19 scored losses": 425,
+   "a 5/6 loss that began before 2021-06-15 and ran into the period": 16,
+   "two 4/6 runs (inverters 8 and 19), a second string lost": 56
+  },
+  "five_sixths_only": 441,
+  "all_levels": 497,
+  "answer": "The protocol's text counted 5/6 losses only. Its own Addition 2 says that the days of the two 4/6 runs are loss days too, and the scorer did that. 56 days moved from unknown to loss. Healthy days did not move."
+ },
+ "missing_ratios": {
+  "score_period": 1449,
+  "days_when_no_inverter_has_one": 56,
+  "inside_loss_days": 12,
+  "days_absent_from_the_calendar": 0,
+  "longest_gap_inside_a_labelled_loss_days": {
+   "score period": 2,
+   "before it": 8
+  }
+ },
+ "losses_before_june_2021": {
+  "original": 22,
+  "gap_aware": 22,
+  "note": "The thresholds were chosen on the original ones. They are not chosen again here."
+ }
+}

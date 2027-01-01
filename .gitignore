@@ -1,0 +1,25 @@
+.venv/
+data/raw/
+data/work/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.part
+.DS_Store
+graphify-out/
+.claude/
+
+# Kept off GitHub: school, other people's names, or local usernames and paths
+*.docx
+CloudProbe_Trailblazer_Revised.pdf
+video/film.js
+video/film.html
+video/Solstice_Presentation.md
+results/v6_1/eval/rehearsal/
+.codex/
+
+# Kept off GitHub: too large, or a separate project with its own repositories
+video/*.mp4
+archive/v6.0/data/
+/Presidential SI Challenge Initial Product/
+.cc-writes/

@@ -1,0 +1,9 @@
+{
+ "operating_points": {
+  "fixed band": "fixed0.05",
+  "model-free control": "free1_0.1",
+  "app": "app"
+ },
+ "written_before_test_block": true,
+ "sha256_of_points_and_analysis_code": "2f54a2b8e459c0aadb5fd473a3a12dd2ceeb7dbc82565571bd23cf5892615e6b"
+}

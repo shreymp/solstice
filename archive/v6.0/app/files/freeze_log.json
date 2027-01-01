@@ -1,0 +1,84 @@
+[
+ {
+  "label": "Part 1: site roles, before any Georgia data",
+  "utc": "2026-12-23T03:31:13+00:00",
+  "sha256": {
+   "docs/PROTOCOL.md": "c901cb4fe8cea9afa376446d7bdeb252838b3df2772f526b219c55428d3068cf"
+  }
+ },
+ {
+  "label": "Part 2: models, policy, scoring code, before Georgia download and before Canopy 2015-16 confirmation",
+  "utc": "2026-12-23T04:44:57+00:00",
+  "sha256": {
+   "docs/PROTOCOL.md": "35b114d6278ee2f9c13c6984fa52aab4fbd9a976c53d2ce328c49b26c8cbf36c",
+   "models/model_b_pooled.joblib": "dc24d08fe6c9089fd6df5fc1391a0eaf890c7c35e67dcc9f6f5e730b1e827104",
+   "models/model_a_us_late.joblib": "724262ef758888f6ed0330a69821846094879d8776ae852511639b1455cb82be",
+   "models/model_a_us_coarse.joblib": "30796970cbdbbb20c6cbcd4bc6ed6ff14d30d1eba036bfb6c21938635fd3247a",
+   "models/model_a_coarse.joblib": "8acd617b6eb6a37d7a1ef082ccfd04a3e3145c0b59ad2270820150caa98e2441",
+   "science/policy.py": "638758e0594f5a0bf677520a63bf07cbaf3137ac12d3aeb9323aae9688c075ae",
+   "science/benchmark.py": "aa944fbf5119c7ec2c13e02316120b4163ff8a7bf286aaf11bbb7062f0cd9726",
+   "science/score_external.py": "986169bbdd29dbb14c46c0674ce00b6959b53b0412e39f0fe779b87c2876ddd5",
+   "science/confirm.py": "2c3fef72ca90820f061ff97352a136b10c000ce74f36821168630b2e77c48939",
+   "science/features.py": "e2d08d83a348dc27e009c5a0cf3046b715967ea1df26b3b3b91eb13e31a54888",
+   "science/model_b.py": "c0713679b86b50124e0de76ecb4085fe4f14e9ec9210cf408bec9c7b57230cb9",
+   "science/sites.py": "050b97299466e1b5f5cc87a69b8af59bd979f271b50c3bf19a3419426ebf7b2f",
+   "science/data.py": "c5273f2dbb690309bacca2d1fd85ff0fb6227f723bc4a6cf7b884743de16618a",
+   "science/prep.py": "9f6bdb1f4de2c31278762bf48e8d39e16e776b7d89d24b4d295a1423f47bf048",
+   "data/work/b_pooled_train_sample.parquet": "ab8452c14ed69b8962d306ba99a0a47af2afd69c0745b6d0541d21db2bfe2b3b",
+   "data/work/b_pooled_cal.parquet": "994e5cb274a08e3a395c9b9c9eed411f61b5b803cd2f2f1a731ff0d05cc718fb"
+  }
+ },
+ {
+  "label": "Part 2b: replaces Part 2 hashes, before Canopy 2015-16 confirmation and before Georgia download",
+  "utc": "2026-12-23T05:01:31+00:00",
+  "sha256": {
+   "docs/PROTOCOL.md": "f24ec884365d13420ee0a89ded97f6a226659ba8f9108e3ce1263473b1769c7c",
+   "models/model_a_coarse.joblib": "8acd617b6eb6a37d7a1ef082ccfd04a3e3145c0b59ad2270820150caa98e2441",
+   "models/model_a_fast.joblib": "a64fd97238aa8039fbf065638dc6f42598a1c8965c373e317d07663de17ba007",
+   "models/model_a_native.joblib": "409d8263f80a9bbd29ef30816f74dd9e010f0648a5635add95165aa79f0c1f78",
+   "models/model_a_us_coarse.joblib": "30796970cbdbbb20c6cbcd4bc6ed6ff14d30d1eba036bfb6c21938635fd3247a",
+   "models/model_a_us_fast.joblib": "08d72b59296abb7a94f8b8f0afd8d6e7d673285af2421b2054353d755a241c98",
+   "models/model_a_us_late.joblib": "724262ef758888f6ed0330a69821846094879d8776ae852511639b1455cb82be",
+   "models/model_b_only_ca_2107.joblib": "3b64d3d113746cb30123fe0f89bc4ee85a09da49f681332719bdb5fe6d050e55",
+   "models/model_b_only_md_ground.joblib": "04a341ee50ccd3d2afa50f03fd803f580c54c5e7e62f2ab1199f5477288aac9e",
+   "models/model_b_pooled.joblib": "dc24d08fe6c9089fd6df5fc1391a0eaf890c7c35e67dcc9f6f5e730b1e827104",
+   "science/acquire.py": "5d29d60ff9254840cc9a62c016aca722f0165351661569589febfa85f2e7eb93",
+   "science/benchmark.py": "d772a179388c428a073a3efe1a5c84ee369aed52daff03fbc7cd6e4d40184acb",
+   "science/confirm.py": "8ea79f9d8433f21f8e88d2c2d5ee92ee6cfc71d31b7ed4b7cbbea98c206af892",
+   "science/data.py": "c5273f2dbb690309bacca2d1fd85ff0fb6227f723bc4a6cf7b884743de16618a",
+   "science/features.py": "e2d08d83a348dc27e009c5a0cf3046b715967ea1df26b3b3b91eb13e31a54888",
+   "science/freeze.py": "af003501534d20e6c8c7afa9f5b63704f912a3806d7e64f8a9f3c5be73c123d8",
+   "science/heattrace.py": "c9a65b88febfaee299a659b5b1cd88c99730b865ebe63b39e864f1dd367a648f",
+   "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+   "science/model_a.py": "41e896d3e5b3b6cb450c4d66a986a9a7e8741d9d3a2b7bcdcb1d2a9f814144f4",
+   "science/model_b.py": "9bf233d9b890d7b5599018ab53e9b9d58221309ec892346744f826ad2c714ef5",
+   "science/policy.py": "638758e0594f5a0bf677520a63bf07cbaf3137ac12d3aeb9323aae9688c075ae",
+   "science/prep.py": "7e866315b40605720c643d445b0787808fc681ae90adb433ebde513b9f4e5a98",
+   "science/score_external.py": "a509f213f2233dd3c182e50019d520e99caad380538035f45f830cec2ec1d67a",
+   "science/sites.py": "050b97299466e1b5f5cc87a69b8af59bd979f271b50c3bf19a3419426ebf7b2f",
+   "science/solar.py": "34db48344be3f39cd669130e4e760845e9343293fe12559c9db5f079f94065d7",
+   "science/sweep.py": "fa5ea5c8a8d63f4abdd4ef7001f75c9738ff1600422e25fdd2f0a3cd0ea4e1ff",
+   "science/trials.py": "2b391f31387707cbf2d2cfc470612f4375e7d68a8de0db86700445e552884d6c",
+   "uv.lock": "45e5a1b7cbf7d1cad1964f57b7a896e259869ff53373bad650adac5b92a41873",
+   "data/work/b_pooled_train_sample.parquet": "ab8452c14ed69b8962d306ba99a0a47af2afd69c0745b6d0541d21db2bfe2b3b",
+   "data/work/b_pooled_cal.parquet": "994e5cb274a08e3a395c9b9c9eed411f61b5b803cd2f2f1a731ff0d05cc718fb"
+  }
+ },
+ {
+  "label": "Part 2c: policy v3 and Georgia clock ruling, after eligibility output, before any Georgia ratio, error or event",
+  "utc": "2026-12-23T05:14:52+00:00",
+  "sha256": {
+   "docs/PROTOCOL.md": "2e0e1005323241d80ef6e7ebd522ce56aee7d74ad855d034c3bcac57ee24f31f",
+   "models/model_b_pooled.joblib": "dc24d08fe6c9089fd6df5fc1391a0eaf890c7c35e67dcc9f6f5e730b1e827104",
+   "science/policy.py": "92b105ae962430b6a5e09d1f072f448f0ed3ff7b5c7015b53414df91b4402032",
+   "science/benchmark.py": "081a0da2e84137512061dcfa27925efd34bda63da818b577e83c46a3e42e0546",
+   "science/trips_external.py": "eae760aac829c67225a7c0eb63b2590d059496d3506e86b916754d9dfbafe036",
+   "science/score_external.py": "a509f213f2233dd3c182e50019d520e99caad380538035f45f830cec2ec1d67a",
+   "science/prep.py": "7e866315b40605720c643d445b0787808fc681ae90adb433ebde513b9f4e5a98",
+   "science/features.py": "e2d08d83a348dc27e009c5a0cf3046b715967ea1df26b3b3b91eb13e31a54888",
+   "science/model_b.py": "9bf233d9b890d7b5599018ab53e9b9d58221309ec892346744f826ad2c714ef5",
+   "science/data.py": "c5273f2dbb690309bacca2d1fd85ff0fb6227f723bc4a6cf7b884743de16618a",
+   "science/sites.py": "050b97299466e1b5f5cc87a69b8af59bd979f271b50c3bf19a3419426ebf7b2f"
+  }
+ }
+]

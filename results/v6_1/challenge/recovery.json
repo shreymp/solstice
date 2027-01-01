@@ -1,0 +1,1036 @@
+{
+ "a_future_changed": {
+  "rebuilt_decisions_equal_to_saved": [
+   420,
+   420
+  ],
+  "decisions_made_before_the_cut_unchanged": [
+   1061,
+   1061
+  ],
+  "moved": [],
+  "state_at_the_cut_unchanged": [
+   1260,
+   1260
+  ],
+  "log_before_cut_unchanged": [
+   1260,
+   1260
+  ],
+  "windows_ending_before_cut_unchanged": [
+   1260,
+   1260
+  ],
+  "windows_ending_after_cut_unchanged_when_neighbours_change": [
+   16,
+   1260
+  ]
+ },
+ "b_watch_length": {
+  "2": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "wait": 8,
+      "hold": 5
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 298,
+      "wait": 47,
+      "abstain": 3
+     },
+     "not repeated": {
+      "n": 29,
+      "wait": 9,
+      "hold": 17,
+      "abstain": 2,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "wait": 10,
+      "hold": 3
+     },
+     "persistent": {
+      "n": 348,
+      "wait": 165,
+      "hold": 179,
+      "abstain": 4
+     },
+     "not repeated": {
+      "n": 29,
+      "wait": 19,
+      "abstain": 2,
+      "hold": 7,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 17,
+      "abstain": 1,
+      "wait": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 3,
+      "clear": 17,
+      "abstain": 1,
+      "wait": 2
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 6,
+      "wait": 1
+     }
+    }
+   }
+  },
+  "3": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "wait": 6,
+      "hold": 7
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 328,
+      "abstain": 3,
+      "wait": 17
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 22,
+      "abstain": 2,
+      "wait": 4,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "wait": 10,
+      "hold": 3
+     },
+     "persistent": {
+      "n": 348,
+      "wait": 106,
+      "hold": 237,
+      "abstain": 5
+     },
+     "not repeated": {
+      "n": 29,
+      "wait": 15,
+      "abstain": 2,
+      "hold": 11,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 3,
+      "clear": 18,
+      "abstain": 1,
+      "wait": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 6,
+      "wait": 1
+     }
+    }
+   }
+  },
+  "4": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "hold": 7,
+      "wait": 5
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 340,
+      "abstain": 1,
+      "wait": 7
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 23,
+      "abstain": 2,
+      "wait": 3,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "wait": 9,
+      "hold": 3
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 272,
+      "wait": 73,
+      "abstain": 3
+     },
+     "not repeated": {
+      "n": 29,
+      "wait": 11,
+      "abstain": 3,
+      "hold": 14,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 6,
+      "wait": 1
+     }
+    }
+   }
+  },
+  "5": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "hold": 8,
+      "wait": 4
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 344,
+      "abstain": 1,
+      "wait": 3
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 23,
+      "abstain": 2,
+      "wait": 3,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "wait": 9,
+      "hold": 3
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 295,
+      "abstain": 2,
+      "wait": 51
+     },
+     "not repeated": {
+      "n": 29,
+      "wait": 8,
+      "abstain": 3,
+      "hold": 17,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 6,
+      "wait": 1
+     }
+    }
+   }
+  },
+  "6": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "hold": 8,
+      "wait": 4
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 347,
+      "wait": 1
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 25,
+      "abstain": 1,
+      "wait": 2,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "wait": 9,
+      "hold": 3
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 309,
+      "wait": 38,
+      "abstain": 1
+     },
+     "not repeated": {
+      "n": 29,
+      "wait": 6,
+      "abstain": 3,
+      "hold": 19,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 6,
+      "wait": 1
+     }
+    }
+   }
+  },
+  "7": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "hold": 8,
+      "wait": 4
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 348
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 27,
+      "abstain": 1,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "wait": 9,
+      "hold": 3
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 318,
+      "wait": 29,
+      "abstain": 1
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 21,
+      "abstain": 3,
+      "wait": 4,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    }
+   }
+  },
+  "8": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 10,
+      "wait": 3
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 348
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 27,
+      "abstain": 1,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "abstain": 1,
+      "wait": 7,
+      "hold": 5
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 322,
+      "wait": 26
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 24,
+      "abstain": 3,
+      "wait": 1,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    }
+   }
+  },
+  "9": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 11,
+      "wait": 2
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 348
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 27,
+      "abstain": 1,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 7,
+      "wait": 6
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 322,
+      "wait": 26
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 25,
+      "abstain": 2,
+      "wait": 1,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    }
+   }
+  },
+  "10": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 11,
+      "wait": 2
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 348
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 27,
+      "abstain": 1,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 8,
+      "wait": 5
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 326,
+      "wait": 22
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 25,
+      "abstain": 2,
+      "wait": 1,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    }
+   }
+  },
+  "14": {
+   "md_canopy": {
+    "with_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 13
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 348
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 28,
+      "clear": 1
+     }
+    },
+    "without_loss_check": {
+     "not observable": {
+      "n": 13,
+      "hold": 10,
+      "wait": 3
+     },
+     "persistent": {
+      "n": 348,
+      "hold": 333,
+      "wait": 15
+     },
+     "not repeated": {
+      "n": 29,
+      "hold": 26,
+      "abstain": 1,
+      "wait": 1,
+      "clear": 1
+     }
+    }
+   },
+   "ca_2107": {
+    "with_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    },
+    "without_loss_check": {
+     "restored": {
+      "n": 23,
+      "hold": 4,
+      "clear": 18,
+      "abstain": 1
+     },
+     "persistent": {
+      "n": 7,
+      "hold": 7
+     }
+    }
+   }
+  }
+ },
+ "b_loss_check_days": {
+  "0": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "wait": 9,
+     "hold": 3
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 318,
+     "wait": 29,
+     "abstain": 1
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 21,
+     "abstain": 3,
+     "wait": 4,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "1": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "wait": 9,
+     "hold": 3
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 332,
+     "wait": 15,
+     "abstain": 1
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 22,
+     "abstain": 3,
+     "wait": 3,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "2": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "hold": 5,
+     "wait": 7
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 341,
+     "wait": 7
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 23,
+     "abstain": 2,
+     "wait": 3,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "3": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "hold": 7,
+     "wait": 5
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 343,
+     "wait": 5
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 24,
+     "abstain": 2,
+     "wait": 2,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "4": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "hold": 7,
+     "wait": 5
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 346,
+     "wait": 2
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 24,
+     "abstain": 2,
+     "wait": 2,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "5": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "hold": 8,
+     "wait": 4
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 346,
+     "wait": 2
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 24,
+     "abstain": 2,
+     "wait": 2,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "6": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "hold": 8,
+     "wait": 4
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 347,
+     "wait": 1
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 25,
+     "abstain": 1,
+     "wait": 2,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  },
+  "7": {
+   "md_canopy": {
+    "not observable": {
+     "n": 13,
+     "abstain": 1,
+     "hold": 8,
+     "wait": 4
+    },
+    "persistent": {
+     "n": 348,
+     "hold": 348
+    },
+    "not repeated": {
+     "n": 29,
+     "hold": 27,
+     "abstain": 1,
+     "clear": 1
+    }
+   },
+   "ca_2107": {
+    "restored": {
+     "n": 23,
+     "hold": 4,
+     "clear": 18,
+     "abstain": 1
+    },
+    "persistent": {
+     "n": 7,
+     "hold": 7
+    }
+   }
+  }
+ },
+ "c_alerts_without_any_model": {
+  "md_canopy": {
+   "persistent": {
+    "n": 359,
+    "hold": 359
+   },
+   "not repeated": {
+    "n": 31,
+    "hold": 29,
+    "abstain": 1,
+    "clear": 1
+   },
+   "not observable": {
+    "n": 13,
+    "abstain": 1,
+    "hold": 8,
+    "wait": 4
+   }
+  },
+  "ca_2107": {
+   "restored": {
+    "n": 23,
+    "hold": 4,
+    "clear": 18,
+    "abstain": 1
+   },
+   "persistent": {
+    "n": 7,
+    "hold": 7
+   }
+  }
+ },
+ "d_why_348_were_held": {
+  "loss": 284,
+  "retest-low": 64
+ }
+}

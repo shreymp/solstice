@@ -1,0 +1,67 @@
+{
+ "2105 Hawaii": {
+  "channels": 11,
+  "rows": 55444,
+  "first": "2019-03-25 09:30:00",
+  "last": "2023-11-15 11:00:00",
+  "clock": "as published",
+  "morning": [
+   0.95,
+   0.89,
+   1.0,
+   0.89,
+   1.15,
+   1.67,
+   1.11,
+   1.01,
+   0.98,
+   1.02,
+   0.89
+  ],
+  "afternoon": [
+   1.0,
+   1.0,
+   0.98,
+   1.0,
+   0.88,
+   1.77,
+   1.02,
+   0.93,
+   1.03,
+   1.03,
+   1.0
+  ],
+  "largest_morning_to_afternoon_change": 0.23,
+  "channels_changing_over_10pct": 4
+ },
+ "9068 Colorado": {
+  "channels": 8,
+  "rows": 215747,
+  "first": "2017-08-24 11:10:00",
+  "last": "2023-11-16 12:45:00",
+  "clock": "as published",
+  "morning": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "afternoon": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "largest_morning_to_afternoon_change": 0.0,
+  "channels_changing_over_10pct": 0,
+  "negative_or_missing_share": 0.045
+ }
+}

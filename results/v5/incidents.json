@@ -1,0 +1,199 @@
+{
+ "version": "v5-incidents-1",
+ "stop_runs": 11289,
+ "fresh_stops": 8046,
+ "starts_together": {
+  "real_share": 0.6344767586378325,
+  "chance_mean": 0.34855414698815146,
+  "chance_high_97_5": 0.367589485458613,
+  "chance_max": 0.376087496892866,
+  "draws": 300,
+  "share_if_all_runs_counted": 0.6812826645407033,
+  "test": "whole days moved within 30 days and within the same third of daily site output, per inverter"
+ },
+ "starts_together_same_day": {
+  "chance_mean": 0.4803869417515949,
+  "chance_high_97_5": 0.49101727566492664,
+  "chance_max": 0.49763857817549095,
+  "draws": 300,
+  "test": "same day, each inverter's stops moved together by 30 to 180 minutes"
+ },
+ "fresh_stops_by_size": {
+  "alone": 2941,
+  "2 to 5 together": 4490,
+  "6 or more together": 615
+ },
+ "signature": {
+  "2 to 5 together": {
+   "DC voltage also zero": 3752,
+   "DC voltage present": 332,
+   "in between": 0,
+   "no voltage channel": 406
+  },
+  "6 or more together": {
+   "DC voltage also zero": 461,
+   "DC voltage present": 108,
+   "in between": 0,
+   "no voltage channel": 46
+  },
+  "alone": {
+   "DC voltage also zero": 1792,
+   "DC voltage present": 1047,
+   "in between": 1,
+   "no voltage channel": 101
+  }
+ },
+ "warmer_than_nearby_days_C": {
+  "2 to 5 together": 0.67,
+  "6 or more together": -0.5,
+  "alone": 0.39
+ },
+ "start_hour_local": {
+  "6": 0,
+  "7": 0,
+  "8": 555,
+  "9": 929,
+  "10": 959,
+  "11": 1140,
+  "12": 1057,
+  "13": 962,
+  "14": 835,
+  "15": 722,
+  "16": 651,
+  "17": 235,
+  "18": 1,
+  "19": 0
+ },
+ "largest_incidents": [
+  {
+   "start": "2023-07-08 08:45",
+   "units": 18,
+   "hours": 9.1
+  },
+  {
+   "start": "2018-03-19 12:15",
+   "units": 18,
+   "hours": 2.1
+  },
+  {
+   "start": "2023-07-04 08:30",
+   "units": 17,
+   "hours": 9.0
+  },
+  {
+   "start": "2020-06-02 12:55",
+   "units": 17,
+   "hours": 0.2
+  },
+  {
+   "start": "2018-03-14 16:20",
+   "units": 17,
+   "hours": 0.8
+  }
+ ],
+ "one_day_watch_by_original_stop": {
+  "stopped alone": {
+   "earlier": {
+    "episodes": 334,
+    "closed": 147,
+    "quiet": 42,
+    "repeat": 105
+   },
+   "the 434": {
+    "episodes": 76,
+    "closed": 35,
+    "quiet": 18,
+    "repeat": 17
+   }
+  },
+  "2 to 5 stopped": {
+   "earlier": {
+    "episodes": 928,
+    "closed": 471,
+    "quiet": 124,
+    "repeat": 347
+   },
+   "the 434": {
+    "episodes": 272,
+    "closed": 137,
+    "quiet": 40,
+    "repeat": 97
+   }
+  },
+  "6 or more stopped": {
+   "earlier": {
+    "episodes": 72,
+    "closed": 51,
+    "quiet": 29,
+    "repeat": 22
+   },
+   "the 434": {
+    "episodes": 86,
+    "closed": 62,
+    "quiet": 29,
+    "repeat": 33
+   }
+  },
+  "DC voltage present": {
+   "earlier": {
+    "episodes": 631,
+    "closed": 294,
+    "quiet": 89,
+    "repeat": 205
+   },
+   "the 434": {
+    "episodes": 47,
+    "closed": 30,
+    "quiet": 23,
+    "repeat": 7
+   }
+  },
+  "DC voltage also zero": {
+   "earlier": {
+    "episodes": 650,
+    "closed": 365,
+    "quiet": 101,
+    "repeat": 264
+   },
+   "the 434": {
+    "episodes": 384,
+    "closed": 202,
+    "quiet": 63,
+    "repeat": 139
+   }
+  }
+ },
+ "meter": {
+  "rule": "share of the missing power that the site meter still recorded. Near 0: really lost. Near 1: only the reading was lost.",
+  "all_stops_of_45_minutes": {
+   "tested": 4354,
+   "median_share_seen": 0.134,
+   "meter_agrees_power_was_lost": 0.818
+  },
+  "dc_voltage_zero": {
+   "tested": 3012,
+   "median_share_seen": 0.18,
+   "meter_agrees_power_was_lost": 0.798
+  },
+  "dc_voltage_present": {
+   "tested": 1182,
+   "median_share_seen": 0.08,
+   "meter_agrees_power_was_lost": 0.882
+  },
+  "control_running_inverter_deleted": {
+   "tested": 1237,
+   "median_share_seen": 1.074,
+   "wrongly_called_lost": 0.198
+  },
+  "original_stops_in_the_434": {
+   "tested": 211,
+   "median_share_seen": 0.202,
+   "meter_agrees_power_was_lost": 0.924
+  },
+  "later_repeats_after_a_5_day_watch": {
+   "tested": 10,
+   "median_share_seen": 0.385,
+   "meter_agrees_power_was_lost": 1.0
+  }
+ }
+}

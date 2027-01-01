@@ -1,0 +1,1232 @@
+{
+ "California string outages": {
+  "kinds": {
+   "persistent": 41,
+   "restored": 24
+  },
+  "persistent": {
+   "clusters": 18,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 0.17073170731707318,
+     "count": 7,
+     "n": 41,
+     "ci": [
+      0.06519985974754558,
+      0.2857142857142857
+     ],
+     "difference_vs_combined": [
+      0.17073170731707318,
+      0.06519985974754558,
+      0.2857142857142857
+     ],
+     "median_hours_to_close": 52.0
+    },
+    "wait 24 hours": {
+     "false_reassurance": 0.04878048780487805,
+     "count": 2,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.11428571428571428
+     ],
+     "difference_vs_combined": [
+      0.04878048780487805,
+      0.0,
+      0.11428571428571428
+     ],
+     "median_hours_to_close": 101.20833333333333
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.04878048780487805,
+     "count": 2,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.12506648936170206
+     ],
+     "difference_vs_combined": [
+      0.04878048780487805,
+      0.0,
+      0.12506648936170206
+     ],
+     "median_hours_to_close": 64.79166666666666
+    },
+    "simple matching": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.2439024390243905,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": null
+    },
+    "expected-output model alone": {
+     "false_reassurance": 0.024390243902439025,
+     "count": 1,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.07317073170731707
+     ],
+     "difference_vs_combined": [
+      0.024390243902439025,
+      0.0,
+      0.07317073170731707
+     ],
+     "usable_days_of_7": 7.609756097560975,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 47.583333333333336
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.926829268292683,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": null
+    }
+   }
+  },
+  "restored": {
+   "clusters": 14,
+   "methods": {
+    "immediate acceptance": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.08333333333333333,
+      0.0,
+      0.18190235690235684
+     ],
+     "median_hours_to_close": 11.541666666666668
+    },
+    "wait 24 hours": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.08333333333333333,
+      0.0,
+      0.18190235690235684
+     ],
+     "median_hours_to_close": 35.625
+    },
+    "bright-light rule": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.08333333333333333,
+      0.0,
+      0.18190235690235684
+     ],
+     "median_hours_to_close": 11.875
+    },
+    "simple matching": {
+     "recognized": 0.9166666666666666,
+     "count": 22,
+     "n": 24,
+     "ci": [
+      0.8180976430976431,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.833333333333333,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 8.75,
+     "median_hours_to_close": 57.0
+    },
+    "expected-output model alone": {
+     "recognized": 0.9583333333333334,
+     "count": 23,
+     "n": 24,
+     "ci": [
+      0.8636363636363636,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.041666666666666664,
+      0.0,
+      0.125
+     ],
+     "usable_days_of_7": 6.958333333333333,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 8.875,
+     "median_hours_to_close": 56.083333333333336
+    },
+    "CloudProbe combined": {
+     "recognized": 0.9166666666666666,
+     "count": 22,
+     "n": 24,
+     "ci": [
+      0.8180976430976431,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.75,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 9.5,
+     "median_hours_to_close": 57.04166666666667
+    }
+   }
+  }
+ },
+ "California string outages, after training years": {
+  "kinds": {
+   "persistent": 19,
+   "restored": 8
+  },
+  "persistent": {
+   "clusters": 14,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 0.15789473684210525,
+     "count": 3,
+     "n": 19,
+     "ci": [
+      0.0,
+      0.3333333333333333
+     ],
+     "difference_vs_combined": [
+      0.15789473684210525,
+      0.0,
+      0.3333333333333333
+     ],
+     "median_hours_to_close": 47.916666666666664
+    },
+    "wait 24 hours": {
+     "false_reassurance": 0.10526315789473684,
+     "count": 2,
+     "n": 19,
+     "ci": [
+      0.0,
+      0.23809523809523808
+     ],
+     "difference_vs_combined": [
+      0.10526315789473684,
+      0.0,
+      0.23809523809523808
+     ],
+     "median_hours_to_close": 101.20833333333333
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 19,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": null
+    },
+    "simple matching": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 19,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.2631578947368425,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": null
+    },
+    "expected-output model alone": {
+     "false_reassurance": 0.05263157894736842,
+     "count": 1,
+     "n": 19,
+     "ci": [
+      0.0,
+      0.16666666666666666
+     ],
+     "difference_vs_combined": [
+      0.05263157894736842,
+      0.0,
+      0.16666666666666666
+     ],
+     "usable_days_of_7": 7.368421052631579,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 47.583333333333336
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 19,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.947368421052632,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": null
+    }
+   }
+  },
+  "restored": {
+   "clusters": 8,
+   "methods": {
+    "immediate acceptance": {
+     "recognized": 1.0,
+     "count": 8,
+     "n": 8,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 10.875
+    },
+    "wait 24 hours": {
+     "recognized": 1.0,
+     "count": 8,
+     "n": 8,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 34.958333333333336
+    },
+    "bright-light rule": {
+     "recognized": 1.0,
+     "count": 8,
+     "n": 8,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 11.125
+    },
+    "simple matching": {
+     "recognized": 0.875,
+     "count": 7,
+     "n": 8,
+     "ci": [
+      0.625,
+      1.0
+     ],
+     "difference_vs_combined": [
+      -0.125,
+      -0.375,
+      0.0
+     ],
+     "usable_days_of_7": 6.875,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 8.75,
+     "median_hours_to_close": 56.666666666666664
+    },
+    "expected-output model alone": {
+     "recognized": 1.0,
+     "count": 8,
+     "n": 8,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.0,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 9.041666666666668,
+     "median_hours_to_close": 56.08333333333333
+    },
+    "CloudProbe combined": {
+     "recognized": 1.0,
+     "count": 8,
+     "n": 8,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.625,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 9.583333333333334,
+     "median_hours_to_close": 57.375
+    }
+   }
+  }
+ },
+ "California, one qualifying day": {
+  "kinds": {
+   "persistent": 41,
+   "restored": 24
+  },
+  "persistent": {
+   "clusters": 18,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 0.17073170731707318,
+     "count": 7,
+     "n": 41,
+     "ci": [
+      0.06519985974754558,
+      0.2857142857142857
+     ],
+     "difference_vs_combined": [
+      0.17073170731707318,
+      0.06519985974754558,
+      0.2857142857142857
+     ],
+     "median_hours_to_close": 52.0
+    },
+    "wait 24 hours": {
+     "false_reassurance": 0.04878048780487805,
+     "count": 2,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.11428571428571428
+     ],
+     "difference_vs_combined": [
+      0.04878048780487805,
+      0.0,
+      0.11428571428571428
+     ],
+     "median_hours_to_close": 101.20833333333333
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.04878048780487805,
+     "count": 2,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.12506648936170206
+     ],
+     "difference_vs_combined": [
+      0.04878048780487805,
+      0.0,
+      0.12506648936170206
+     ],
+     "median_hours_to_close": 64.79166666666666
+    },
+    "simple matching": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.2439024390243905,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": null
+    },
+    "expected-output model alone": {
+     "false_reassurance": 0.024390243902439025,
+     "count": 1,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.07317073170731707
+     ],
+     "difference_vs_combined": [
+      0.024390243902439025,
+      0.0,
+      0.07317073170731707
+     ],
+     "usable_days_of_7": 7.609756097560975,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 23.5
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.0,
+     "count": 0,
+     "n": 41,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.926829268292683,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": null
+    }
+   }
+  },
+  "restored": {
+   "clusters": 14,
+   "methods": {
+    "immediate acceptance": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 11.541666666666668
+    },
+    "wait 24 hours": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 35.625
+    },
+    "bright-light rule": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 11.875
+    },
+    "simple matching": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.833333333333333,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 8.75,
+     "median_hours_to_close": 32.625
+    },
+    "expected-output model alone": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.958333333333333,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 8.875,
+     "median_hours_to_close": 32.166666666666664
+    },
+    "CloudProbe combined": {
+     "recognized": 1.0,
+     "count": 24,
+     "n": 24,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.75,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 9.5,
+     "median_hours_to_close": 33.25
+    }
+   }
+  }
+ },
+ "Maryland building shadow, beam from measured": {
+  "kinds": {
+   "persistent": 317,
+   "not repeated": 30,
+   "not observable": 18
+  },
+  "persistent": {
+   "clusters": 99,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9968454258675079,
+      0.9896533764367816,
+      1.0
+     ],
+     "median_hours_to_close": 14.5
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9968454258675079,
+      0.9896533764367816,
+      1.0
+     ],
+     "median_hours_to_close": 39.916666666666664
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9684542586750788,
+     "count": 307,
+     "n": 317,
+     "ci": [
+      0.932921701350041,
+      0.9965873209352
+     ],
+     "difference_vs_combined": [
+      0.9652996845425867,
+      0.9300804959891432,
+      0.9932001228585079
+     ],
+     "median_hours_to_close": 18.5
+    },
+    "simple matching": {
+     "false_reassurance": 0.0031545741324921135,
+     "count": 1,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.01034662356321839
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 4.34384858044164,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.01892744479495268,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 140.91666666666666
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9968454258675079,
+      0.9896533764367816,
+      1.0
+     ],
+     "usable_days_of_7": 7.804416403785489,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 40.583333333333336
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.0031545741324921135,
+     "count": 1,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.01034662356321839
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 4.977917981072555,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.01892744479495268,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 140.75
+    }
+   }
+  }
+ },
+ "Maryland building shadow, beam from model": {
+  "kinds": {
+   "persistent": 317,
+   "not repeated": 30,
+   "not observable": 18
+  },
+  "persistent": {
+   "clusters": 99,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9968454258675079,
+      0.9896533764367816,
+      1.0
+     ],
+     "median_hours_to_close": 14.5
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9968454258675079,
+      0.9896533764367816,
+      1.0
+     ],
+     "median_hours_to_close": 39.916666666666664
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9684542586750788,
+     "count": 307,
+     "n": 317,
+     "ci": [
+      0.932921701350041,
+      0.9965873209352
+     ],
+     "difference_vs_combined": [
+      0.9652996845425867,
+      0.9300804959891432,
+      0.9932001228585079
+     ],
+     "median_hours_to_close": 18.5
+    },
+    "simple matching": {
+     "false_reassurance": 0.0031545741324921135,
+     "count": 1,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.01034662356321839
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 4.34384858044164,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.01892744479495268,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 140.91666666666666
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9968454258675079,
+      0.9896533764367816,
+      1.0
+     ],
+     "usable_days_of_7": 7.804416403785489,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 40.583333333333336
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.0031545741324921135,
+     "count": 1,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.01034662356321839
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 3.9305993690851735,
+     "no_usable_day": 0.0031545741324921135,
+     "fewer_than_two": 0.050473186119873815,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 140.75
+    }
+   }
+  }
+ },
+ "Maryland building shadow, beam from brightness": {
+  "kinds": {
+   "persistent": 317,
+   "not repeated": 30,
+   "not observable": 18
+  },
+  "persistent": {
+   "clusters": 99,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.694006309148265,
+      0.6103111390120454,
+      0.7632582573866604
+     ],
+     "median_hours_to_close": 14.5
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.694006309148265,
+      0.6103111390120454,
+      0.7632582573866604
+     ],
+     "median_hours_to_close": 39.916666666666664
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9684542586750788,
+     "count": 307,
+     "n": 317,
+     "ci": [
+      0.932921701350041,
+      0.9965873209352
+     ],
+     "difference_vs_combined": [
+      0.6624605678233438,
+      0.574844121281247,
+      0.7370251623376624
+     ],
+     "median_hours_to_close": 18.5
+    },
+    "simple matching": {
+     "false_reassurance": 0.0031545741324921135,
+     "count": 1,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.01034662356321839
+     ],
+     "difference_vs_combined": [
+      -0.3028391167192429,
+      -0.3871977835849787,
+      -0.23350016593784167
+     ],
+     "usable_days_of_7": 4.34384858044164,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.01892744479495268,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 140.91666666666666
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.694006309148265,
+      0.6103111390120454,
+      0.7632582573866604
+     ],
+     "usable_days_of_7": 7.804416403785489,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 40.583333333333336
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.305993690851735,
+     "count": 97,
+     "n": 317,
+     "ci": [
+      0.23674174261333952,
+      0.3896888609879546
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 6.8107255520504735,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0031545741324921135,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 96.08333333333333
+    }
+   }
+  }
+ },
+ "Maryland building shadow, no sunlight reasoning (H1+H3)": {
+  "kinds": {
+   "persistent": 317,
+   "not repeated": 30,
+   "not observable": 18
+  },
+  "persistent": {
+   "clusters": 99,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 14.5
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_hours_to_close": 39.916666666666664
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9684542586750788,
+     "count": 307,
+     "n": 317,
+     "ci": [
+      0.932921701350041,
+      0.9965873209352
+     ],
+     "difference_vs_combined": [
+      -0.031545741324921134,
+      -0.06707829864995898,
+      -0.003412679064799982
+     ],
+     "median_hours_to_close": 18.5
+    },
+    "simple matching": {
+     "false_reassurance": 0.0031545741324921135,
+     "count": 1,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.01034662356321839
+     ],
+     "difference_vs_combined": [
+      -0.9968454258675079,
+      -1.0,
+      -0.9896533764367816
+     ],
+     "usable_days_of_7": 4.34384858044164,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.01892744479495268,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 140.91666666666666
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.804416403785489,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 40.583333333333336
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 7.586750788643533,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 40.75
+    }
+   }
+  }
+ },
+ "Maryland building shadow, one qualifying day": {
+  "kinds": {
+   "persistent": 317,
+   "not repeated": 30,
+   "not observable": 18
+  },
+  "persistent": {
+   "clusters": 99,
+   "methods": {
+    "immediate acceptance": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9936908517350158,
+      0.9793067528735632,
+      1.0
+     ],
+     "median_hours_to_close": 14.5
+    },
+    "wait 24 hours": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9936908517350158,
+      0.9793067528735632,
+      1.0
+     ],
+     "median_hours_to_close": 39.916666666666664
+    },
+    "bright-light rule": {
+     "false_reassurance": 0.9684542586750788,
+     "count": 307,
+     "n": 317,
+     "ci": [
+      0.932921701350041,
+      0.9965873209352
+     ],
+     "difference_vs_combined": [
+      0.9621451104100947,
+      0.9266033062696016,
+      0.9906839509259081
+     ],
+     "median_hours_to_close": 18.5
+    },
+    "simple matching": {
+     "false_reassurance": 0.10725552050473186,
+     "count": 34,
+     "n": 317,
+     "ci": [
+      0.05756948465547192,
+      0.16347834346504558
+     ],
+     "difference_vs_combined": [
+      0.10094637223974763,
+      0.050955414012738856,
+      0.15557291666666664
+     ],
+     "usable_days_of_7": 4.34384858044164,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.01892744479495268,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 120.125
+    },
+    "expected-output model alone": {
+     "false_reassurance": 1.0,
+     "count": 317,
+     "n": 317,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "difference_vs_combined": [
+      0.9936908517350158,
+      0.9793067528735632,
+      1.0
+     ],
+     "usable_days_of_7": 7.804416403785489,
+     "no_usable_day": 0.0,
+     "fewer_than_two": 0.0,
+     "median_hours_to_first_window": 0.5,
+     "median_hours_to_close": 16.333333333333332
+    },
+    "CloudProbe combined": {
+     "false_reassurance": 0.006309148264984227,
+     "count": 2,
+     "n": 317,
+     "ci": [
+      0.0,
+      0.02069324712643678
+     ],
+     "difference_vs_combined": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "usable_days_of_7": 3.9305993690851735,
+     "no_usable_day": 0.0031545741324921135,
+     "fewer_than_two": 0.050473186119873815,
+     "median_hours_to_first_window": 0.5833333333333334,
+     "median_hours_to_close": 141.33333333333334
+    }
+   }
+  }
+ }
+}

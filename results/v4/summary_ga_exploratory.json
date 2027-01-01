@@ -1,0 +1,175 @@
+{
+ "version": "v4-1",
+ "stage": "ga-exploratory",
+ "note": "Georgia informed the 30-day idea. Exploratory only, no tuning, no claim.",
+ "v4_definitions_scores": {
+  "immediate": {
+   "n": 1129,
+   "closed": 1129,
+   "repeat": 668,
+   "continued": 75,
+   "new_episode": 593,
+   "quiet": 449,
+   "unknown": 12,
+   "open": 0,
+   "quiet_per_100": 39.76970770593446,
+   "repeat_per_100": 59.1674047829938,
+   "repeat_share_of_known_closes": 0.5980304386750224,
+   "unknown_follow_up_share_of_closes": 0.010628875110717449,
+   "median_hours_to_close": 0.0,
+   "quiet_per_100_ci95": [
+    34.5742405376673,
+    46.20340894848979
+   ],
+   "repeat_per_100_ci95": [
+    52.16815711533484,
+    64.48457043436257
+   ]
+  },
+  "wait24": {
+   "n": 1129,
+   "closed": 1104,
+   "repeat": 673,
+   "continued": 71,
+   "new_episode": 602,
+   "quiet": 425,
+   "unknown": 6,
+   "open": 25,
+   "quiet_per_100": 37.643932683790965,
+   "repeat_per_100": 59.61027457927369,
+   "repeat_share_of_known_closes": 0.6129326047358834,
+   "unknown_follow_up_share_of_closes": 0.005434782608695652,
+   "median_hours_to_close": 24.5,
+   "quiet_per_100_ci95": [
+    32.42287715018716,
+    44.27465514922362
+   ],
+   "repeat_per_100_ci95": [
+    51.9025023599773,
+    65.5399224082668
+   ]
+  },
+  "ref": {
+   "n": 1129,
+   "closed": 276,
+   "repeat": 105,
+   "continued": 6,
+   "new_episode": 99,
+   "quiet": 170,
+   "unknown": 1,
+   "open": 853,
+   "quiet_per_100": 15.057573073516386,
+   "repeat_per_100": 9.300265721877768,
+   "repeat_share_of_known_closes": 0.38181818181818183,
+   "unknown_follow_up_share_of_closes": 0.0036231884057971015,
+   "median_hours_to_close": 70.0,
+   "quiet_per_100_ci95": [
+    11.352491711809835,
+    19.513231901713276
+   ],
+   "repeat_per_100_ci95": [
+    6.744038426598838,
+    11.553830305233854
+   ]
+  },
+  "free1_0.1": {
+   "n": 1129,
+   "closed": 135,
+   "repeat": 55,
+   "continued": 3,
+   "new_episode": 52,
+   "quiet": 80,
+   "unknown": 0,
+   "open": 994,
+   "quiet_per_100": 7.085916740478299,
+   "repeat_per_100": 4.871567759078831,
+   "repeat_share_of_known_closes": 0.4074074074074074,
+   "unknown_follow_up_share_of_closes": 0.0,
+   "median_hours_to_close": 46.916666666666664,
+   "quiet_per_100_ci95": [
+    5.420079050872017,
+    9.286191749427044
+   ],
+   "repeat_per_100_ci95": [
+    3.3417698686398025,
+    6.600932820554782
+   ]
+  },
+  "fixed0.05": {
+   "n": 1129,
+   "closed": 356,
+   "repeat": 96,
+   "continued": 4,
+   "new_episode": 92,
+   "quiet": 259,
+   "unknown": 1,
+   "open": 773,
+   "quiet_per_100": 22.940655447298493,
+   "repeat_per_100": 8.503100088573959,
+   "repeat_share_of_known_closes": 0.2704225352112676,
+   "unknown_follow_up_share_of_closes": 0.0028089887640449437,
+   "median_hours_to_close": 47.875,
+   "quiet_per_100_ci95": [
+    18.12172729778145,
+    28.90567583831607
+   ],
+   "repeat_per_100_ci95": [
+    5.301163178057854,
+    11.129791180864494
+   ]
+  },
+  "app": {
+   "n": 1129,
+   "closed": 305,
+   "repeat": 69,
+   "continued": 7,
+   "new_episode": 62,
+   "quiet": 235,
+   "unknown": 1,
+   "open": 824,
+   "quiet_per_100": 20.814880425155003,
+   "repeat_per_100": 6.111603188662533,
+   "repeat_share_of_known_closes": 0.22697368421052633,
+   "unknown_follow_up_share_of_closes": 0.003278688524590164,
+   "median_hours_to_close": 47.5,
+   "quiet_per_100_ci95": [
+    14.310248104473647,
+    27.93672200331348
+   ],
+   "repeat_per_100_ci95": [
+    4.095245552949404,
+    8.464082241551681
+   ]
+  }
+ },
+ "history_v4": {
+  "groups": {
+   "no prior alert within 30 days": {
+    "closes": 189,
+    "repeat": 15,
+    "quiet": 174,
+    "repeat_share": 0.07936507936507936
+   },
+   "prior alert within 30 days": {
+    "closes": 115,
+    "repeat": 54,
+    "quiet": 61,
+    "repeat_share": 0.46956521739130436
+   }
+  },
+  "leave_one_inverter_out_gap_points": [
+   34.89189189189189,
+   41.5183138940045
+  ]
+ },
+ "reproduced_frozen_table": {
+  "False": {
+   "closes": 159,
+   "repeat": 18
+  },
+  "True": {
+   "closes": 83,
+   "repeat": 22
+  }
+ }
+}

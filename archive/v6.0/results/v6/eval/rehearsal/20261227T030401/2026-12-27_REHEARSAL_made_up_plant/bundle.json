@@ -1,0 +1,91 @@
+{
+ "kind": "REHEARSAL",
+ "frozen_utc": "2026-12-27T03:04:01+00:00",
+ "site": "REHEARSAL made-up plant",
+ "facts": {
+  "lat": 40.0,
+  "lon": -75.0,
+  "tilt": 10,
+  "azimuth": 180,
+  "tz": "Etc/GMT+5",
+  "capacity_kw": [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0
+  ],
+  "strings_per_inverter": 6
+ },
+ "primary": "At this site, does the shipped rule detect more labelled lost strings within 7 days than a change detector whose sum is capped at its own limit, or detect them sooner, at matched false alarms per healthy inverter-day?",
+ "success": "Rates within a factor of 1.5, and the paired 95% interval (whole inverters) excludes zero for the detected share at 7 days, or for the median delay with the share no lower. Anything else is 'no advantage shown' or 'not matched'.",
+ "secondary": [
+  "False alarms per healthy inverter-day beside the operator's limit",
+  "The conventional alarm: 10% under neighbours for 15 minutes",
+  "The change detector first planned for v6, whose sum could climb to 20. Beating only this one is not a win"
+ ],
+ "methods": {
+  "capped_cusum": {
+   "score": "capped_cusum",
+   "slack": 0.06,
+   "threshold": 3.775774554358038,
+   "from_": "results/v6/challenge/rival_setting.json: all 24 California inverters before June 2021, both numbers together"
+  },
+  "shipped": {
+   "score": "median72",
+   "threshold": 0.097905,
+   "from_": "app/data/v6/detector.json, fa0.01"
+  },
+  "cusum": {
+   "score": "cusum",
+   "threshold": 18.997281760189946,
+   "from_": "median of the four California fold thresholds, fit period, slack 0.05"
+  },
+  "conventional": {
+   "score": "fixed",
+   "threshold": 0.1,
+   "from_": "fixed by definition"
+  }
+ },
+ "weights": "The shipped rule has no trained weights. Its window and threshold are above. Models A and B are not used.",
+ "data_rules": {
+  "step_s": 300,
+  "history_days": 60,
+  "scale": "Each inverter's power over its rating, divided by its median share of its neighbours in the history period. A loss that lasts the whole history period is therefore invisible.",
+  "label": "Daily median of the inverter's DC current over the median of all inverters, while that median is 15% to 85% of its own 99.5th percentile. A lost string is 8 or more days within -0.033 and +0.037 of (S-1)/S after 3 healthy days, as in California (S = 6). The detector never reads DC current."
+ },
+ "sample": {
+  "inverters": 6,
+  "inverters_that_must_differ_one_way": 3,
+  "expected_losses": "California had 19 losses in 24 inverters over 2.4 years: 0.33 per inverter-year. Another site can differ a lot.",
+  "warning": "With 6 inverters, at least 3 must differ in one direction before the interval can exclude zero. In California both methods found 19 of 19 and tied on delay (0.1 hours apart), so no win is expected. What this test can settle is whether the false alarm rate holds at a second site."
+ },
+ "margins": {
+  "most_false_alarms_per_inverter_year": null,
+  "fewest_days_sooner_that_matter": null,
+  "given_by": null,
+  "given_on": null,
+  "note": "Only an operator's own answers go here, before freezing. Blank margins make the result exploratory."
+ },
+ "witness": {
+  "name": null,
+  "holds_copy_since": null
+ },
+ "code": {
+  "app/data/v6/detector.json": "5d7012be9cc0e1bd78f611a69e9c1f347e3555c559d056968d78671503809d58",
+  "tools/v6_blind_runner.py": "9597e5323259cae5c7d72bf8990a012ef7db6dd273ab199778cea80f5aae869c",
+  "science/v6/detect_features.py": "e2b3643d604ffb83166997420bde109d6526e0f51f44ae2780e5ba437e668d41",
+  "science/v6/detect_rules.py": "0b216612d37e47231839d3f426c0204124ea2a823bbdd51ef65a965bf6a4f461",
+  "science/v6/eval_metrics.py": "0397e108b82748524704e1c7e8e02d9941ce834b878c362778c26d34c992efad",
+  "science/v6/common.py": "83ccca74aa4c4f54a6bddd83b46f142f0841bc949dfea5be6af00acdee0b9295",
+  "science/labels.py": "7e8f34cc9e724073cf439cd82a86ebeabe3e7196ed6c1e25d7c9471b60a52448",
+  "science/features.py": "e2d08d83a348dc27e009c5a0cf3046b715967ea1df26b3b3b91eb13e31a54888",
+  "science/solar.py": "34db48344be3f39cd669130e4e760845e9343293fe12559c9db5f079f94065d7",
+  "app/src/v6/lib/detect.js": "7e20727e50f26a4a3bb8562136f00be9d3fde8ef47c1dc44bc55a383bf623deb",
+  "docs/V6_PROTOCOL.md": "b6756b8c303dfa4d5ffa354ccd791d942a5173c7e0ec86f047fa0d457a6837dd"
+ },
+ "python": "3.12.16",
+ "numpy": "2.2.6",
+ "pandas": "2.3.3"
+}

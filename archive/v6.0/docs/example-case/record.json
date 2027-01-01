@@ -1,0 +1,127 @@
+{
+ "format": "cloudprobe-record-1",
+ "case_id": "md-shadow",
+ "source": {
+  "site": "NIST Canopy Array",
+  "data": "app/data/cases/md-shadow.json"
+ },
+ "time_zone": "Etc/GMT+5",
+ "units": {
+  "power": "kW",
+  "output": "fraction of rated power",
+  "ratio": "target / neighbor median"
+ },
+ "target": 1,
+ "neighbors": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "scaling": "published rated power",
+ "settings": null,
+ "alert": {
+  "from": "2018-03-09T20:58:00.000Z",
+  "search_starts": "2018-03-09T21:15:00.000Z",
+  "loss_seen_intervals": 3,
+  "median_loss": 0.4402
+ },
+ "method": {
+  "name": "SI range, four checks",
+  "version": "policy-3",
+  "expected_output_model": "B-pooled-1, run live",
+  "light": "model",
+  "days_needed": 2
+ },
+ "thresholds": {
+  "sun_within_deg": 5,
+  "neighbor_power_within": null,
+  "accept_ratio": null,
+  "trip_level_quantile": 0.25,
+  "readings_needed": "5 of 6",
+  "interval_s": 300,
+  "horizon_days": 7
+ },
+ "explanations": [
+  "A fixed share is missing",
+  "Something blocks the direct beam",
+  "The loss grows with output",
+  "It stops only above a power level"
+ ],
+ "chosen_retests": [
+  {
+   "from": "2018-03-10T20:30:00.000Z",
+   "to": "2018-03-10T21:00:00.000Z",
+   "local": "Sat, Mar 10, 3:30 PM",
+   "wait": "23 h 15 min"
+  },
+  {
+   "from": "2018-03-11T20:30:00.000Z",
+   "to": "2018-03-11T21:00:00.000Z",
+   "local": "Sun, Mar 11, 3:30 PM",
+   "wait": "1 d 23 h"
+  },
+  {
+   "from": "2018-03-16T20:35:00.000Z",
+   "to": "2018-03-16T21:05:00.000Z",
+   "local": "Fri, Mar 16, 3:35 PM",
+   "wait": "6 d 23 h"
+  }
+ ],
+ "chosen_before_reading": true,
+ "locked_at": "2026-12-23T00:00:00.000Z",
+ "readings": [
+  {
+   "from": "2018-03-10T20:30:00.000Z",
+   "to": "2018-03-10T21:00:00.000Z",
+   "local": "Sat, Mar 10, 3:30 PM",
+   "wait": "23 h 15 min",
+   "verdict": "low",
+   "observed": [
+    0.4047,
+    0.3462,
+    0.2972,
+    0.2584,
+    0.2249,
+    0.1978
+   ],
+   "neighbors": [
+    0.465,
+    0.4354,
+    0.415,
+    0.398,
+    0.3832,
+    0.3709
+   ],
+   "healthy_low": [
+    0.4514,
+    0.4052,
+    0.3973,
+    0.3802,
+    0.3634,
+    0.3509
+   ],
+   "healthy_high": [
+    0.4769,
+    0.4479,
+    0.4277,
+    0.4119,
+    0.3963,
+    0.3848
+   ]
+  }
+ ],
+ "quality_flags": [],
+ "finding": "Loss recurred",
+ "because": "At a retest able to show the original loss, the circuit was low again.",
+ "known_later": null,
+ "next_action": "Keep the case open. First check for known shade at this hour, then the inverter or combiner event log.",
+ "evaluation_mode": true,
+ "limitations": [
+  "This compares one circuit with its neighbors. It says nothing about single modules.",
+  "It never confirms a repair, closes a ticket or changes an alarm. A person decides.",
+  "This is a search through recorded data. The wait shown is what a live system would have waited."
+ ]
+}

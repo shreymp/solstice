@@ -1,0 +1,933 @@
+{
+ "as defined": {
+  "Plain 5-day watch": {
+   "n": 434,
+   "closed": 105,
+   "quiet": 73,
+   "repeat": 32,
+   "unknown": 0,
+   "repeat_share": 0.3047619047619048
+  },
+  "Plain 3-day watch": {
+   "n": 434,
+   "closed": 139,
+   "quiet": 77,
+   "repeat": 59,
+   "unknown": 3,
+   "repeat_share": 0.4338235294117647
+  },
+  "v4 app + stop check": {
+   "n": 434,
+   "closed": 118,
+   "quiet": 55,
+   "repeat": 63,
+   "unknown": 0,
+   "repeat_share": 0.5338983050847458
+  },
+  "Matching, no model": {
+   "n": 434,
+   "closed": 109,
+   "quiet": 62,
+   "repeat": 47,
+   "unknown": 0,
+   "repeat_share": 0.43119266055045874
+  },
+  "Four checks, fixed range": {
+   "n": 434,
+   "closed": 113,
+   "quiet": 67,
+   "repeat": 46,
+   "unknown": 0,
+   "repeat_share": 0.40707964601769914
+  },
+  "Proposed v5": {
+   "n": 434,
+   "closed": 102,
+   "quiet": 63,
+   "repeat": 39,
+   "unknown": 0,
+   "repeat_share": 0.38235294117647056
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -2.304147465437788,
+    "ci95": [
+     -4.98,
+     0.91
+    ]
+   },
+   "repeat": {
+    "diff": 1.6129032258064515,
+    "ci95": [
+     -2.06,
+     4.64
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 7.759103641456577,
+    "ci95": [
+     -4.1,
+     18.2
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 4.147465437788019,
+    "ci95": [
+     1.33,
+     11.02
+    ]
+   },
+   "repeat": {
+    "diff": -7.142857142857143,
+    "ci95": [
+     -13.01,
+     2.55
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -22.9136400322841,
+    "ci95": [
+     -35.7,
+     0.3
+    ]
+   }
+  }
+ },
+ "stop level 5%": {
+  "Plain 5-day watch": {
+   "n": 458,
+   "closed": 109,
+   "quiet": 74,
+   "repeat": 35,
+   "unknown": 0,
+   "repeat_share": 0.3211009174311927
+  },
+  "Plain 3-day watch": {
+   "n": 458,
+   "closed": 148,
+   "quiet": 78,
+   "repeat": 67,
+   "unknown": 3,
+   "repeat_share": 0.46206896551724136
+  },
+  "v4 app + stop check": {
+   "n": 458,
+   "closed": 124,
+   "quiet": 56,
+   "repeat": 68,
+   "unknown": 0,
+   "repeat_share": 0.5483870967741935
+  },
+  "Matching, no model": {
+   "n": 458,
+   "closed": 115,
+   "quiet": 63,
+   "repeat": 52,
+   "unknown": 0,
+   "repeat_share": 0.45217391304347826
+  },
+  "Four checks, fixed range": {
+   "n": 458,
+   "closed": 117,
+   "quiet": 68,
+   "repeat": 49,
+   "unknown": 0,
+   "repeat_share": 0.4188034188034188
+  },
+  "Proposed v5": {
+   "n": 458,
+   "closed": 102,
+   "quiet": 63,
+   "repeat": 39,
+   "unknown": 0,
+   "repeat_share": 0.38235294117647056
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -2.4017467248908297,
+    "ci95": [
+     -4.9,
+     0.59
+    ]
+   },
+   "repeat": {
+    "diff": 0.8733624454148472,
+    "ci95": [
+     -2.93,
+     3.89
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 6.125202374527788,
+    "ci95": [
+     -6.0,
+     16.9
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 3.930131004366812,
+    "ci95": [
+     1.31,
+     9.29
+    ]
+   },
+   "repeat": {
+    "diff": -7.205240174672489,
+    "ci95": [
+     -12.91,
+     1.86
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -22.728617934300082,
+    "ci95": [
+     -34.8,
+     -3.1
+    ]
+   }
+  }
+ },
+ "peers at 20%": {
+  "Plain 5-day watch": {
+   "n": 505,
+   "closed": 118,
+   "quiet": 78,
+   "repeat": 40,
+   "unknown": 0,
+   "repeat_share": 0.3389830508474576
+  },
+  "Plain 3-day watch": {
+   "n": 505,
+   "closed": 160,
+   "quiet": 81,
+   "repeat": 76,
+   "unknown": 3,
+   "repeat_share": 0.4840764331210191
+  },
+  "v4 app + stop check": {
+   "n": 505,
+   "closed": 129,
+   "quiet": 52,
+   "repeat": 77,
+   "unknown": 0,
+   "repeat_share": 0.5968992248062015
+  },
+  "Matching, no model": {
+   "n": 505,
+   "closed": 121,
+   "quiet": 62,
+   "repeat": 59,
+   "unknown": 0,
+   "repeat_share": 0.48760330578512395
+  },
+  "Four checks, fixed range": {
+   "n": 505,
+   "closed": 127,
+   "quiet": 72,
+   "repeat": 55,
+   "unknown": 0,
+   "repeat_share": 0.4330708661417323
+  },
+  "Proposed v5": {
+   "n": 505,
+   "closed": 109,
+   "quiet": 70,
+   "repeat": 39,
+   "unknown": 0,
+   "repeat_share": 0.3577981651376147
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -1.5841584158415842,
+    "ci95": [
+     -3.62,
+     0.9
+    ]
+   },
+   "repeat": {
+    "diff": -0.19801980198019803,
+    "ci95": [
+     -4.06,
+     2.93
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 1.8815114290157087,
+    "ci95": [
+     -9.9,
+     12.1
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 5.148514851485149,
+    "ci95": [
+     2.45,
+     11.07
+    ]
+   },
+   "repeat": {
+    "diff": -7.326732673267327,
+    "ci95": [
+     -12.85,
+     1.44
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -25.79161739587439,
+    "ci95": [
+     -35.9,
+     -5.7
+    ]
+   }
+  }
+ },
+ "peers at 40%": {
+  "Plain 5-day watch": {
+   "n": 358,
+   "closed": 102,
+   "quiet": 68,
+   "repeat": 34,
+   "unknown": 0,
+   "repeat_share": 0.3333333333333333
+  },
+  "Plain 3-day watch": {
+   "n": 358,
+   "closed": 135,
+   "quiet": 73,
+   "repeat": 60,
+   "unknown": 2,
+   "repeat_share": 0.45112781954887216
+  },
+  "v4 app + stop check": {
+   "n": 358,
+   "closed": 120,
+   "quiet": 59,
+   "repeat": 61,
+   "unknown": 0,
+   "repeat_share": 0.5083333333333333
+  },
+  "Matching, no model": {
+   "n": 358,
+   "closed": 105,
+   "quiet": 60,
+   "repeat": 45,
+   "unknown": 0,
+   "repeat_share": 0.42857142857142855
+  },
+  "Four checks, fixed range": {
+   "n": 358,
+   "closed": 94,
+   "quiet": 57,
+   "repeat": 37,
+   "unknown": 0,
+   "repeat_share": 0.39361702127659576
+  },
+  "Proposed v5": {
+   "n": 358,
+   "closed": 84,
+   "quiet": 56,
+   "repeat": 28,
+   "unknown": 0,
+   "repeat_share": 0.3333333333333333
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -3.35195530726257,
+    "ci95": [
+     -6.53,
+     0.47
+    ]
+   },
+   "repeat": {
+    "diff": -1.675977653631285,
+    "ci95": [
+     -8.07,
+     2.61
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 0.0,
+    "ci95": [
+     -14.7,
+     15.6
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 2.5139664804469275,
+    "ci95": [
+     0.29,
+     7.98
+    ]
+   },
+   "repeat": {
+    "diff": -7.5418994413407825,
+    "ci95": [
+     -13.47,
+     2.82
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -17.5,
+    "ci95": [
+     -31.4,
+     2.1
+    ]
+   }
+  }
+ },
+ "stop of 30 minutes": {
+  "Plain 5-day watch": {
+   "n": 231,
+   "closed": 67,
+   "quiet": 45,
+   "repeat": 22,
+   "unknown": 0,
+   "repeat_share": 0.3283582089552239
+  },
+  "Plain 3-day watch": {
+   "n": 231,
+   "closed": 99,
+   "quiet": 47,
+   "repeat": 50,
+   "unknown": 2,
+   "repeat_share": 0.5154639175257731
+  },
+  "v4 app + stop check": {
+   "n": 231,
+   "closed": 80,
+   "quiet": 35,
+   "repeat": 45,
+   "unknown": 0,
+   "repeat_share": 0.5625
+  },
+  "Matching, no model": {
+   "n": 231,
+   "closed": 65,
+   "quiet": 36,
+   "repeat": 29,
+   "unknown": 0,
+   "repeat_share": 0.4461538461538462
+  },
+  "Four checks, fixed range": {
+   "n": 231,
+   "closed": 70,
+   "quiet": 43,
+   "repeat": 27,
+   "unknown": 0,
+   "repeat_share": 0.38571428571428573
+  },
+  "Proposed v5": {
+   "n": 231,
+   "closed": 69,
+   "quiet": 43,
+   "repeat": 26,
+   "unknown": 0,
+   "repeat_share": 0.37681159420289856
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -0.8658008658008658,
+    "ci95": [
+     -4.19,
+     5.11
+    ]
+   },
+   "repeat": {
+    "diff": 1.7316017316017316,
+    "ci95": [
+     -5.7,
+     8.57
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 4.845338524767468,
+    "ci95": [
+     -11.1,
+     25.2
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 4.329004329004329,
+    "ci95": [
+     0.61,
+     13.34
+    ]
+   },
+   "repeat": {
+    "diff": -9.956709956709958,
+    "ci95": [
+     -19.05,
+     5.0
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -23.41417910447761,
+    "ci95": [
+     -40.3,
+     0.8
+    ]
+   }
+  }
+ },
+ "return at 90%": {
+  "Plain 5-day watch": {
+   "n": 431,
+   "closed": 109,
+   "quiet": 74,
+   "repeat": 35,
+   "unknown": 0,
+   "repeat_share": 0.3211009174311927
+  },
+  "Plain 3-day watch": {
+   "n": 431,
+   "closed": 148,
+   "quiet": 78,
+   "repeat": 67,
+   "unknown": 3,
+   "repeat_share": 0.46206896551724136
+  },
+  "v4 app + stop check": {
+   "n": 431,
+   "closed": 124,
+   "quiet": 56,
+   "repeat": 68,
+   "unknown": 0,
+   "repeat_share": 0.5483870967741935
+  },
+  "Matching, no model": {
+   "n": 431,
+   "closed": 115,
+   "quiet": 63,
+   "repeat": 52,
+   "unknown": 0,
+   "repeat_share": 0.45217391304347826
+  },
+  "Four checks, fixed range": {
+   "n": 431,
+   "closed": 117,
+   "quiet": 68,
+   "repeat": 49,
+   "unknown": 0,
+   "repeat_share": 0.4188034188034188
+  },
+  "Proposed v5": {
+   "n": 431,
+   "closed": 98,
+   "quiet": 60,
+   "repeat": 38,
+   "unknown": 0,
+   "repeat_share": 0.3877551020408163
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -3.2482598607888633,
+    "ci95": [
+     -5.66,
+     -0.51
+    ]
+   },
+   "repeat": {
+    "diff": 0.6960556844547564,
+    "ci95": [
+     -3.52,
+     3.67
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 6.665418460962363,
+    "ci95": [
+     -5.7,
+     17.4
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 4.176334106728539,
+    "ci95": [
+     1.39,
+     10.15
+    ]
+   },
+   "repeat": {
+    "diff": -7.65661252900232,
+    "ci95": [
+     -13.18,
+     1.87
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -22.728617934300082,
+    "ci95": [
+     -34.8,
+     -3.1
+    ]
+   }
+  }
+ },
+ "follow-up of 100 strong readings": {
+  "Plain 5-day watch": {
+   "n": 434,
+   "closed": 105,
+   "quiet": 73,
+   "repeat": 32,
+   "unknown": 0,
+   "repeat_share": 0.3047619047619048
+  },
+  "Plain 3-day watch": {
+   "n": 434,
+   "closed": 139,
+   "quiet": 77,
+   "repeat": 59,
+   "unknown": 3,
+   "repeat_share": 0.4338235294117647
+  },
+  "v4 app + stop check": {
+   "n": 434,
+   "closed": 118,
+   "quiet": 55,
+   "repeat": 63,
+   "unknown": 0,
+   "repeat_share": 0.5338983050847458
+  },
+  "Matching, no model": {
+   "n": 434,
+   "closed": 109,
+   "quiet": 62,
+   "repeat": 47,
+   "unknown": 0,
+   "repeat_share": 0.43119266055045874
+  },
+  "Four checks, fixed range": {
+   "n": 434,
+   "closed": 113,
+   "quiet": 67,
+   "repeat": 46,
+   "unknown": 0,
+   "repeat_share": 0.40707964601769914
+  },
+  "Proposed v5": {
+   "n": 434,
+   "closed": 102,
+   "quiet": 63,
+   "repeat": 39,
+   "unknown": 0,
+   "repeat_share": 0.38235294117647056
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -2.304147465437788,
+    "ci95": [
+     -5.02,
+     1.22
+    ]
+   },
+   "repeat": {
+    "diff": 1.6129032258064515,
+    "ci95": [
+     -2.04,
+     4.73
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 7.759103641456577,
+    "ci95": [
+     -3.7,
+     18.3
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 4.147465437788019,
+    "ci95": [
+     1.18,
+     10.73
+    ]
+   },
+   "repeat": {
+    "diff": -7.142857142857143,
+    "ci95": [
+     -12.64,
+     2.45
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -22.9136400322841,
+    "ci95": [
+     -36.3,
+     -1.7
+    ]
+   }
+  }
+ },
+ "history of 14 days": {
+  "Proposed v5": {
+   "n": 434,
+   "closed": 157,
+   "quiet": 74,
+   "repeat": 83,
+   "repeat_share": 0.5286624203821656
+  }
+ },
+ "history of 60 days": {
+  "Proposed v5": {
+   "n": 434,
+   "closed": 80,
+   "quiet": 56,
+   "repeat": 24,
+   "repeat_share": 0.3
+  }
+ },
+ "history of 90 days": {
+  "Proposed v5": {
+   "n": 434,
+   "closed": 73,
+   "quiet": 51,
+   "repeat": 22,
+   "repeat_share": 0.3013698630136986
+  }
+ },
+ "site-wide reference (check and label)": {
+  "Plain 5-day watch": {
+   "n": 434,
+   "closed": 85,
+   "quiet": 56,
+   "repeat": 29,
+   "unknown": 0,
+   "repeat_share": 0.3411764705882353
+  },
+  "Plain 3-day watch": {
+   "n": 434,
+   "closed": 110,
+   "quiet": 59,
+   "repeat": 50,
+   "unknown": 1,
+   "repeat_share": 0.45871559633027525
+  },
+  "v4 app + stop check": {
+   "n": 434,
+   "closed": 106,
+   "quiet": 40,
+   "repeat": 66,
+   "unknown": 0,
+   "repeat_share": 0.6226415094339622
+  },
+  "Matching, no model": {
+   "n": 434,
+   "closed": 85,
+   "quiet": 45,
+   "repeat": 40,
+   "unknown": 0,
+   "repeat_share": 0.47058823529411764
+  },
+  "Four checks, fixed range": {
+   "n": 434,
+   "closed": 87,
+   "quiet": 52,
+   "repeat": 35,
+   "unknown": 0,
+   "repeat_share": 0.40229885057471265
+  },
+  "Proposed v5": {
+   "n": 434,
+   "closed": 86,
+   "quiet": 50,
+   "repeat": 36,
+   "unknown": 0,
+   "repeat_share": 0.4186046511627907
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -1.3824884792626728,
+    "ci95": [
+     -3.46,
+     1.65
+    ]
+   },
+   "repeat": {
+    "diff": 1.6129032258064515,
+    "ci95": [
+     -2.23,
+     4.26
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 7.742818057455541,
+    "ci95": [
+     -5.9,
+     19.1
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 3.686635944700461,
+    "ci95": [
+     0.96,
+     9.85
+    ]
+   },
+   "repeat": {
+    "diff": -8.525345622119815,
+    "ci95": [
+     -13.67,
+     0.9
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -28.146503884572695,
+    "ci95": [
+     -40.1,
+     -7.3
+    ]
+   }
+  }
+ },
+ "hidden_stops_in_quiet_closes": {
+  "Plain 5-day watch": {
+   "quiet": 73,
+   "hidden_before": 11,
+   "hidden_after": 9
+  },
+  "Plain 3-day watch": {
+   "quiet": 77,
+   "hidden_before": 12,
+   "hidden_after": 13
+  },
+  "v4 app + stop check": {
+   "quiet": 55,
+   "hidden_before": 8,
+   "hidden_after": 11
+  },
+  "Matching, no model": {
+   "quiet": 62,
+   "hidden_before": 11,
+   "hidden_after": 10
+  },
+  "Four checks, fixed range": {
+   "quiet": 67,
+   "hidden_before": 9,
+   "hidden_after": 10
+  },
+  "Proposed v5": {
+   "quiet": 63,
+   "hidden_before": 7,
+   "hidden_after": 11
+  }
+ },
+ "Georgia, exploratory, nothing tuned": {
+  "Plain 5-day watch": {
+   "n": 1129,
+   "closed": 483,
+   "quiet": 386,
+   "repeat": 94,
+   "unknown": 3,
+   "repeat_share": 0.19583333333333333
+  },
+  "Plain 3-day watch": {
+   "n": 1129,
+   "closed": 539,
+   "quiet": 405,
+   "repeat": 131,
+   "unknown": 3,
+   "repeat_share": 0.24440298507462688
+  },
+  "v4 app + stop check": {
+   "n": 1129,
+   "closed": 280,
+   "quiet": 235,
+   "repeat": 44,
+   "unknown": 1,
+   "repeat_share": 0.15770609318996415
+  },
+  "Matching, no model": {
+   "n": 1129,
+   "closed": 259,
+   "quiet": 227,
+   "repeat": 30,
+   "unknown": 2,
+   "repeat_share": 0.11673151750972763
+  },
+  "Four checks, fixed range": {
+   "n": 1129,
+   "closed": 336,
+   "quiet": 284,
+   "repeat": 51,
+   "unknown": 1,
+   "repeat_share": 0.15223880597014924
+  },
+  "Proposed v5": {
+   "n": 1129,
+   "closed": 353,
+   "quiet": 291,
+   "repeat": 61,
+   "unknown": 1,
+   "repeat_share": 0.17329545454545456
+  },
+  "v5 minus plain 5-day": {
+   "quiet": {
+    "diff": -8.41452612931798,
+    "ci95": [
+     -10.16,
+     -7.02
+    ]
+   },
+   "repeat": {
+    "diff": -2.9229406554472983,
+    "ci95": [
+     -5.77,
+     0.11
+    ]
+   },
+   "repeat_share_points": {
+    "diff": -2.253787878787877,
+    "ci95": [
+     -6.9,
+     3.3
+    ]
+   }
+  },
+  "plain 5-day minus v4 app": {
+   "quiet": {
+    "diff": 13.37466784765279,
+    "ci95": [
+     10.48,
+     16.4
+    ]
+   },
+   "repeat": {
+    "diff": 4.428697962798937,
+    "ci95": [
+     0.66,
+     8.41
+    ]
+   },
+   "repeat_share_points": {
+    "diff": 3.8127240143369185,
+    "ci95": [
+     -3.7,
+     10.5
+    ]
+   }
+  },
+  "Exposure alone": {
+   "n": 1129,
+   "closed": 352,
+   "quiet": 269,
+   "repeat": 81,
+   "unknown": 2,
+   "repeat_share": 0.23142857142857143
+  }
+ }
+}

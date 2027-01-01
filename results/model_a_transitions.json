@@ -1,0 +1,48 @@
+{
+ "days": 354,
+ "intervals": 30664,
+ "real_changes": 838,
+ "real_share_of_intervals": 0.06391860161753196,
+ "3 a day": {
+  "Model A": {
+   "picks": 1043,
+   "real": 220,
+   "precision": 0.2109300095877277,
+   "real_changes_missed": 374,
+   "share_missed": 0.44630071599045346
+  },
+  "largest power swing": {
+   "picks": 1041,
+   "real": 243,
+   "precision": 0.2334293948126801,
+   "real_changes_missed": 361,
+   "share_missed": 0.4307875894988067
+  },
+  "extra_real_changes_found_by_Model_A": [
+   -23,
+   -45.0,
+   -1.9750000000001364
+  ]
+ },
+ "300 in the year": {
+  "Model A": {
+   "picks": 300,
+   "real": 146,
+   "precision": 0.4866666666666667,
+   "real_changes_missed": 578,
+   "share_missed": 0.6897374701670644
+  },
+  "largest power swing": {
+   "picks": 300,
+   "real": 128,
+   "precision": 0.4266666666666667,
+   "real_changes_missed": 569,
+   "share_missed": 0.6789976133651552
+  },
+  "extra_real_changes_found_by_Model_A": [
+   18,
+   -5.024999999999999,
+   40.0
+  ]
+ }
+}

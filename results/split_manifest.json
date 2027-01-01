@@ -1,0 +1,378 @@
+{
+ "frozen_protocol": "docs/PROTOCOL.md",
+ "freeze_ledger": "docs/freeze_log.json",
+ "gap_between_blocks_days": 7,
+ "sites": {
+  "md_ground": {
+   "name": "NIST Ground Array",
+   "state": "MD",
+   "circuits": 7,
+   "cadence": "1 minute, averaged to 5",
+   "first": "2015-01-01",
+   "last": "2018-12-31",
+   "days": 1461,
+   "daytime_circuit_readings": 1353786,
+   "missing_share": 0.0,
+   "role": "Model B train/tune/calibrate/test. Model A: 2015-2016 train, 2017 calibrate, 2018 test. HeatTrace.",
+   "capacity_kw": [
+    39.48,
+    39.48,
+    39.48,
+    39.48,
+    39.48,
+    39.48,
+    33.84
+   ],
+   "split": {
+    "train": {
+     "first": "2015-01-01",
+     "last": "2017-05-26",
+     "days": 877
+    },
+    "tune": {
+     "first": "2017-06-03",
+     "last": "2017-12-31",
+     "days": 212
+    },
+    "cal": {
+     "first": "2018-01-08",
+     "last": "2018-05-26",
+     "days": 139
+    },
+    "test": {
+     "first": "2018-06-03",
+     "last": "2018-12-31",
+     "days": 212
+    }
+   },
+   "files": {
+    "nist/Ground_1min_2015.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "b8d2ed17f796987dd5e7f3d67681263e017b7371fa8564b90890dd11eb6e5102",
+     "bytes": 56758477,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    },
+    "nist/Ground_1min_2016.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "f12498294ad3bec41150a9263ac28344563bc24896d907a8b05576d18ae1abf8",
+     "bytes": 61320076,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    },
+    "nist/Ground_1min_2017.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "9f96f1b9c709e6c5b1cfd4bb1a267c95a1dd27f9e7deaf83ab21445661d2146a",
+     "bytes": 62173921,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    },
+    "nist/Ground_1min_2018.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "e109e74c6b0ac66421914f6db69d25af15e0de4bbfbb0678c69793cdd6a9e3e2",
+     "bytes": 61730393,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    }
+   }
+  },
+  "md_canopy": {
+   "name": "NIST Canopy Array",
+   "state": "MD",
+   "circuits": 7,
+   "cadence": "1 minute, averaged to 5",
+   "first": "2015-01-01",
+   "last": "2018-12-31",
+   "days": 1461,
+   "daytime_circuit_readings": 1360562,
+   "missing_share": 0.0,
+   "role": "Never trains Model B. Retest policy: 2017-2018 development, 2015-2016 one confirmation run. Model A second-array test 2018.",
+   "capacity_kw": [
+    28.2,
+    39.48,
+    39.48,
+    39.48,
+    33.84,
+    33.84,
+    28.2
+   ],
+   "files": {
+    "nist/Canopy_1min_2015.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "67d707b38f701debf3bec20d6d47bf214a07f77a2ba836181aa41747c57bff79",
+     "bytes": 65593584,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    },
+    "nist/Canopy_1min_2016.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "c6042e9da4864a29b6506e138e13d72b959445b22e5f3db91ab0ec0dd54231c4",
+     "bytes": 67521467,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    },
+    "nist/Canopy_1min_2017.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "e77f2c4082032e5495a8aab343d3bdcc2300d9dd03968bc871aa555e82c80088",
+     "bytes": 66401714,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    },
+    "nist/Canopy_1min_2018.zip": {
+     "url": "https://doi.org/10.18434/M3S67G",
+     "sha256": "017b171bbbf74bcae6eb2753ef4eebc8fb5c949cd7b10da6892217a4c925fb6a",
+     "bytes": 62840541,
+     "license": "NIST public data",
+     "retrieved": "2026-12-22"
+    }
+   }
+  },
+  "ca_2107": {
+   "name": "Farm Solar Array",
+   "state": "CA",
+   "circuits": 24,
+   "cadence": "5 minutes",
+   "first": "2017-11-01",
+   "last": "2023-11-01",
+   "days": 2192,
+   "daytime_circuit_readings": 7018630,
+   "missing_share": 2.8495581475136464e-07,
+   "role": "Model B train/tune/calibrate/test. Retest policy development.",
+   "capacity_kw": [
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2,
+    37.2
+   ],
+   "split": {
+    "train": {
+     "first": "2017-11-01",
+     "last": "2021-06-07",
+     "days": 1315
+    },
+    "tune": {
+     "first": "2021-06-15",
+     "last": "2022-05-02",
+     "days": 322
+    },
+    "cal": {
+     "first": "2022-05-10",
+     "last": "2022-12-07",
+     "days": 212
+    },
+    "test": {
+     "first": "2022-12-15",
+     "last": "2023-11-01",
+     "days": 322
+    }
+   },
+   "files": {
+    "2107/2107_electrical_data.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data.csv",
+     "sha256": "c6d8402ee90ffbeb22cd32e5c371b66dbd0b3e5accaf5f4d83c4988fd91d74d8",
+     "bytes": 438569900,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "2107/2107_environment_data.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_environment_data.csv",
+     "sha256": "669f59c7bbcecc6d621788041188454986be1bf8a68c34ef544c2ef640404e06",
+     "bytes": 7700486,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "2107/2107_irradiance_data.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_irradiance_data.csv",
+     "sha256": "f3820b3c705eecabdc76a9a0363b576cae68bc77492891c5da91017d1489031f",
+     "bytes": 13990782,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "2107/2107_meter_15m_data.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_meter_15m_data.csv",
+     "sha256": "7f6c7cf80aae5dd8dd3687a7df95e35d03ffdc5bc0848256a1d76147bce9eb47",
+     "bytes": 6319525,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "2107/2107_system_metadata.json": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/metadata/2107_system_metadata.json",
+     "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5",
+     "bytes": 64652,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    }
+   }
+  },
+  "ga_9069": {
+   "name": "Simon Solar Farm",
+   "state": "GA",
+   "circuits": 40,
+   "cadence": "5 minutes",
+   "first": "2016-02-18",
+   "last": "2023-11-28",
+   "days": 2675,
+   "daytime_circuit_readings": 14320488,
+   "missing_share": 0.007099275595442796,
+   "role": "Held out. One frozen score. No fitting, tuning or calibration.",
+   "capacity_kw": [
+    965.77,
+    977.13,
+    965.77,
+    977.13,
+    965.77,
+    977.13,
+    977.13,
+    965.77,
+    977.13,
+    965.77,
+    965.77,
+    977.13,
+    965.77,
+    977.13,
+    999.86,
+    943.05,
+    965.77,
+    977.13,
+    965.77,
+    977.13,
+    965.77,
+    977.13,
+    965.77,
+    977.13,
+    977.13,
+    965.77,
+    954.41,
+    954.41,
+    954.41,
+    977.13,
+    954.41,
+    954.41,
+    954.41,
+    954.41,
+    954.41,
+    965.77,
+    965.77,
+    977.13,
+    977.13,
+    965.77
+   ],
+   "files": {
+    "9069/9069_electrical_ac.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_electrical_ac.csv",
+     "sha256": "a888a7730d8699e0cf4188de8a951682f098c6b4e40ba0ec9a28635903a20425",
+     "bytes": 1767155102,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-23"
+    },
+    "9069/9069_environment_data.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_environment_data.csv",
+     "sha256": "7a1bd1ff955a654e988fd274af9e0fb3aa22d5b844e1a6fc2a1f684d7191fb44",
+     "bytes": 487805890,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-23"
+    },
+    "9069/9069_irradiance_data.csv": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_irradiance_data.csv",
+     "sha256": "d41a8d0a6c4b050fe78ce2a38bdebc100d02f15aa00d3437a7c7eef59d91c369",
+     "bytes": 53289958,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-23"
+    },
+    "9069/9069_system_metadata.json": {
+     "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/metadata/9069_system_metadata.json",
+     "sha256": "e75e73e47025567bf31e578fbf0006b18f3baa020e0d9342fd98efae7b2e7bb8",
+     "bytes": 2245849,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-23"
+    }
+   }
+  },
+  "re_reunion": {
+   "name": "University of La Reunion",
+   "state": "outside the United States",
+   "circuits": 2,
+   "cadence": "1 second, averaged to 1 and 5 minutes",
+   "role": "Model A train/tune/calibrate/test. Controlled shading trials kept out of all fitting.",
+   "split": {
+    "train": {
+     "first": "2021-11-09",
+     "last": "2022-10-13",
+     "days": 237
+    },
+    "tune": {
+     "first": "2022-10-21",
+     "last": "2022-12-11",
+     "days": 52
+    },
+    "cal": {
+     "first": "2022-12-19",
+     "last": "2023-02-13",
+     "days": 33
+    },
+    "test": {
+     "first": "2023-02-21",
+     "last": "2023-04-13",
+     "days": 52
+    }
+   },
+   "exclusions": {
+    "sensor minutes": 150495,
+    "low light (<100 W/m2 or sun <10 deg)": 91509,
+    "impossible (diffuse > global)": 0,
+    "no reference power or history": 12490
+   },
+   "intervention_days_removed": 23,
+   "files": {
+    "reunion/00_metadata_variable.jpg": {
+     "url": "https://zenodo.org/api/records/7828879/files/00_metadata_variable.jpg/content",
+     "sha256": "45755d44e3bf77a6f0d6e0a44f3ccfaf738f83f3c75cc8f61b88f8601317bca6",
+     "bytes": 209622,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "reunion/dt1_solar_and_meteorological_measurement.csv": {
+     "url": "https://zenodo.org/api/records/7828879/files/dt1_solar_and_meteorological_measurement.csv/content",
+     "sha256": "ddcb51e725b0d41c87f4536ac9c1c609e9c927cbfe4a1f2aeca3835bcc7114ae",
+     "bytes": 2244383634,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "reunion/dt2_electrical_production_inverter_1_with_faults.csv": {
+     "url": "https://zenodo.org/api/records/7828879/files/dt2_electrical_production_inverter_1_with_faults.csv/content",
+     "sha256": "ba2e1f0b4f19663987138f585fce22f74b79b366b39b29e1655c2ee6dbe6a883",
+     "bytes": 202733474,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    },
+    "reunion/dt3_electrical_production_inverter_2.csv": {
+     "url": "https://zenodo.org/api/records/7828879/files/dt3_electrical_production_inverter_2.csv/content",
+     "sha256": "91e6ac2563e558b37f58b48c1e626c5bd5cfd3aaee02deaaf244eea44fa9ff77",
+     "bytes": 189397065,
+     "license": "CC-BY-4.0",
+     "retrieved": "2026-12-22"
+    }
+   }
+  }
+ }
+}

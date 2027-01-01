@@ -1,0 +1,160 @@
+{
+ "1 day": {
+  "alerts": 1184,
+  "inverters": 40,
+  "stopped_again_within_7_days_of_alert": 1124,
+  "methods": {
+   "immediate acceptance": {
+    "false": 244,
+    "right": 353,
+    "unresolved": 587,
+    "false_rate_of_alerts": 0.20608108108108109,
+    "ci": [
+     0.13535985692979488,
+     0.2985020608661284
+    ],
+    "false_share_of_closes": 0.40871021775544386,
+    "median_hours_to_right_close": 1.75
+   },
+   "wait 24 hours": {
+    "false": 208,
+    "right": 364,
+    "unresolved": 612,
+    "false_rate_of_alerts": 0.17567567567567569,
+    "ci": [
+     0.11258580083833139,
+     0.25513666544462094
+    ],
+    "false_share_of_closes": 0.36363636363636365,
+    "median_hours_to_right_close": 26.083333333333332
+   },
+   "bright-light rule": {
+    "false": 230,
+    "right": 349,
+    "unresolved": 605,
+    "false_rate_of_alerts": 0.19425675675675674,
+    "ci": [
+     0.12655250883163707,
+     0.28124193646082557
+    ],
+    "false_share_of_closes": 0.39723661485319517,
+    "median_hours_to_right_close": 3.0833333333333335
+   },
+   "simple matching": {
+    "false": 83,
+    "right": 240,
+    "unresolved": 861,
+    "false_rate_of_alerts": 0.07010135135135136,
+    "ci": [
+     0.03893053752096521,
+     0.10675787286193851
+    ],
+    "false_share_of_closes": 0.25696594427244585,
+    "median_hours_to_right_close": 50.20833333333333
+   },
+   "expected-output model alone": {
+    "false": 136,
+    "right": 337,
+    "unresolved": 711,
+    "false_rate_of_alerts": 0.11486486486486487,
+    "ci": [
+     0.07410124809186788,
+     0.16328752606570263
+    ],
+    "false_share_of_closes": 0.28752642706131076,
+    "median_hours_to_right_close": 23.333333333333332
+   },
+   "CloudProbe combined": {
+    "false": 109,
+    "right": 306,
+    "unresolved": 769,
+    "false_rate_of_alerts": 0.09206081081081081,
+    "ci": [
+     0.05739778939862134,
+     0.13241250450380265
+    ],
+    "false_share_of_closes": 0.26265060240963856,
+    "median_hours_to_right_close": 48.875
+   }
+  }
+ },
+ "2 day": {
+  "alerts": 1184,
+  "inverters": 40,
+  "stopped_again_within_7_days_of_alert": 1124,
+  "methods": {
+   "immediate acceptance": {
+    "false": 244,
+    "right": 353,
+    "unresolved": 587,
+    "false_rate_of_alerts": 0.20608108108108109,
+    "ci": [
+     0.13535985692979488,
+     0.2985020608661284
+    ],
+    "false_share_of_closes": 0.40871021775544386,
+    "median_hours_to_right_close": 1.75
+   },
+   "wait 24 hours": {
+    "false": 208,
+    "right": 364,
+    "unresolved": 612,
+    "false_rate_of_alerts": 0.17567567567567569,
+    "ci": [
+     0.11258580083833139,
+     0.25513666544462094
+    ],
+    "false_share_of_closes": 0.36363636363636365,
+    "median_hours_to_right_close": 26.083333333333332
+   },
+   "bright-light rule": {
+    "false": 230,
+    "right": 349,
+    "unresolved": 605,
+    "false_rate_of_alerts": 0.19425675675675674,
+    "ci": [
+     0.12655250883163707,
+     0.28124193646082557
+    ],
+    "false_share_of_closes": 0.39723661485319517,
+    "median_hours_to_right_close": 3.0833333333333335
+   },
+   "simple matching": {
+    "false": 33,
+    "right": 149,
+    "unresolved": 1002,
+    "false_rate_of_alerts": 0.02787162162162162,
+    "ci": [
+     0.014937715068202075,
+     0.0434870835686053
+    ],
+    "false_share_of_closes": 0.1813186813186813,
+    "median_hours_to_right_close": 74.5
+   },
+   "expected-output model alone": {
+    "false": 85,
+    "right": 289,
+    "unresolved": 810,
+    "false_rate_of_alerts": 0.07179054054054054,
+    "ci": [
+     0.04599434443547977,
+     0.1026022677710667
+    ],
+    "false_share_of_closes": 0.22727272727272727,
+    "median_hours_to_right_close": 47.5
+   },
+   "CloudProbe combined": {
+    "false": 40,
+    "right": 202,
+    "unresolved": 942,
+    "false_rate_of_alerts": 0.033783783783783786,
+    "ci": [
+     0.01779850725858504,
+     0.053161458643899755
+    ],
+    "false_share_of_closes": 0.1652892561983471,
+    "median_hours_to_right_close": 74.0
+   }
+  }
+ }
+}

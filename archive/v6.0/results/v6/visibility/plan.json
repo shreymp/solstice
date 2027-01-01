@@ -1,0 +1,112 @@
+{
+ "written": "2026-12-26T20:44:35-05:00",
+ "sha256": "104fc4955c50fdf7afe0d2de3a73ab6b8a72908d0b1fc68405ec7fa93d981567",
+ "plan": {
+  "already_seen": "results/v5/partial.json: learned range held 333 of 348 Maryland shadows, fixed 0.01 held 340 (review note), 0.02 held 302, W5|loss held 344. California restored 19 and 20 of 23. So no v6 band is picked because of those numbers.",
+  "bins": {
+   "light": [
+    0,
+    0.3,
+    0.6,
+    0.85,
+    1.0001
+   ],
+   "output": [
+    0,
+    0.05,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.78,
+    1.2
+   ],
+   "seen": [
+    0,
+    0.15,
+    0.2,
+    1.01
+   ]
+  },
+  "why_bins": "0.05 and 0.20 are the rules' own cut-offs. 0.78 isolates the inverter ceiling at 0.805, where a missing string may be masked.",
+  "support": {
+   "intervals": 100,
+   "devices": 5,
+   "days": 10
+  },
+  "denominator": "Every daylight interval (sun over 5 degrees, 3 or more neighbours) with a reading, on a day whose own DC-current ratio is at the 5/6 level, strictly inside the episode. Dim intervals where the rule is off by design stay in. Whole-inverter stops (output under 2% while neighbours make 30% or more) are another fault: left out and counted. Missing readings are counted apart.",
+  "severity": "Median loss in intervals where the rule fired on the previous 7 local days, today excluded. 'none' when it has not fired. Never the DC label.",
+  "detectors": {
+   "conventional": "y/ref <= 0.9, ref >= 0.2, three in a row",
+   "evidence": "conventional and below Model B's low edge"
+  },
+  "split": {
+   "fit_before": "2021-06-01",
+   "score_from": "2021-06-15",
+   "folds": "unit % 4",
+   "purged": "episodes that straddle the cut"
+  },
+  "model": {
+   "candidates": [
+    "base rate",
+    "physical rule",
+    "table",
+    "logistic",
+    "boosted"
+   ],
+   "keep": "A model replaces the table only if the paired 95% interval of its Brier score minus the table's, inverters resampled whole, lies below zero on unseen inverters after 2021-06-15.",
+   "bootstrap": 2000
+  },
+  "recovery": {
+   "horizon_days": 7,
+   "one_window_per_local_day": true,
+   "passes": 2,
+   "equal_budgets": [
+    1,
+    2,
+    3
+   ],
+   "v6": {
+    "band": "Model B learned range (as v5). Fixed bands are rivals.",
+    "evidence": "v5 evidence before clearing, without full stops (output under 20% of neighbours)",
+    "route": "any partial-loss evidence: fair retests. Only stops: v5's five-day watch",
+    "window": "all four v5 explanations must be testable, and Model D must not say that a string loss is seen less than half the time in a supported cell",
+    "watch": "a visible 15-minute loss after clearing holds the case at any time",
+    "abstain": "neighbours missing or under 2% of rating with the sun over 15 degrees for more than 20% of that time since the alert"
+   },
+   "methods": [
+    "W0",
+    "bright",
+    "match2_0.1",
+    "W5|loss",
+    "fixed0.005",
+    "fixed0.01",
+    "fixed0.02",
+    "learned",
+    "v5_router",
+    "v6",
+    "v6 fixed0.005",
+    "v6 fixed0.01",
+    "v6 fixed0.02",
+    "v6 no Model A",
+    "v6 no Model D",
+    "v6 no loss watch",
+    "v6 any window",
+    "v6 no models"
+   ]
+  },
+  "selectors": {
+   "v6": "first half hour a day that passes the v6 window rule",
+   "v5": "first half hour a day that passes the four explanations",
+   "swing": "first half hour a day whose neighbour power range reaches the 75th percentile of the previous 7 days",
+   "bright": "first half hour a day with neighbours at 50% or more",
+   "same_sun": "first half hour a day within 2 degrees and 10% power of a sighting",
+   "random": "a clock slot drawn from the previous day's usable slots, 20 draws",
+   "disagreement": "first half hour a day whose disagreement score reaches the 75th percentile of the previous 7 days",
+   "verdict": "the same for all: low if 5 of 6 readings are under Model B's low edge, back if 5 of 6 are at or above it",
+   "hindsight": "best score in the whole week, reported apart, not usable in real time"
+  },
+  "diagnosis": "Disagreement score: largest minus smallest output predicted by the explanations that say anything, over half the band width. Reading: Gaussian with the band as its 90% range. Truth: proportional for California strings, shadow for Maryland. Resistance and trip responses are not validated, so no information gain is claimed among the four. Information gain is computed only for string loss against healthy.",
+  "seed": 20261226
+ }
+}

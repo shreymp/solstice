@@ -1,0 +1,102 @@
+{
+ "model_b": {
+  "shipped features": {
+   "features": [
+    "m",
+    "iqr",
+    "lo",
+    "hi",
+    "d5",
+    "d10",
+    "d15",
+    "sd30",
+    "rng30"
+   ],
+   "md_ground": {
+    "interval_score": 0.0683,
+    "mae": 0.0157,
+    "coverage": 0.9244,
+    "width": 0.0559
+   },
+   "ca_2107": {
+    "interval_score": 0.0908,
+    "mae": 0.0079,
+    "coverage": 0.884,
+    "width": 0.0375
+   }
+  },
+  "refit": {
+   "fit_seconds": 8.4,
+   "rows": 1200000,
+   "largest_difference_from_shipped": 0.0,
+   "conformal_difference": 0.0,
+   "microseconds_per_prediction": 1.06
+  },
+  "without neighbor spread": {
+   "features": [
+    "m",
+    "d5",
+    "d10",
+    "d15",
+    "sd30",
+    "rng30"
+   ],
+   "md_ground": {
+    "interval_score": 0.1194,
+    "mae": 0.0144,
+    "coverage": 0.5981,
+    "width": 0.0359
+   },
+   "ca_2107": {
+    "interval_score": 0.1053,
+    "mae": 0.0082,
+    "coverage": 0.8909,
+    "width": 0.0399
+   }
+  },
+  "without recent change": {
+   "features": [
+    "m",
+    "iqr",
+    "lo",
+    "hi"
+   ],
+   "md_ground": {
+    "interval_score": 0.0668,
+    "mae": 0.0158,
+    "coverage": 0.9452,
+    "width": 0.0577
+   },
+   "ca_2107": {
+    "interval_score": 0.1012,
+    "mae": 0.0079,
+    "coverage": 0.8888,
+    "width": 0.0485
+   }
+  },
+  "neighbor level only": {
+   "features": [
+    "m"
+   ],
+   "md_ground": {
+    "interval_score": 0.126,
+    "mae": 0.0144,
+    "coverage": 0.6844,
+    "width": 0.0294
+   },
+   "ca_2107": {
+    "interval_score": 0.0986,
+    "mae": 0.0082,
+    "coverage": 0.9053,
+    "width": 0.0289
+   }
+  }
+ },
+ "model_a_mae_points_maryland_2018": {
+  "shipped features": 9.96,
+  "without recent change": 11.32,
+  "without sun position": 10.81,
+  "without power level": 21.66
+ },
+ "peak_memory_gb": 3.3
+}

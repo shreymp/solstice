@@ -1,0 +1,46 @@
+{
+ "re_reunion": {
+  "trials": 23,
+  "electrical_name_given": 0
+ },
+ "ca_2107": {
+  "streams": 24,
+  "with_alarm": 10,
+  "electrical_name_given": 0
+ },
+ "md_canopy": {
+  "streams": 7,
+  "with_alarm": 4,
+  "electrical_name_given": 0
+ },
+ "md_ground": {
+  "streams": 7,
+  "with_alarm": 1,
+  "electrical_name_given": 0
+ },
+ "reunion_shading_minutes_if_not_gated": {
+  "minutes": 4654,
+  "rule": {
+   "short_circuit": 2934,
+   "series_resistance": 743,
+   "none": 578,
+   "open_circuit": 399
+  },
+  "logistic": {
+   "series_resistance": 3438,
+   "short_circuit": 969,
+   "open_circuit": 166,
+   "healthy": 81
+  },
+  "boosted": {
+   "series_resistance": 2046,
+   "open_circuit": 1377,
+   "short_circuit": 1152,
+   "healthy": 79
+  }
+ },
+ "california_if_missing_channels_were_filled": {
+  "logistic": "series_resistance",
+  "boosted": "short_circuit"
+ }
+}

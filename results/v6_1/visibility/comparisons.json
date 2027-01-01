@@ -1,0 +1,1550 @@
+{
+ "note": "Development data. Choices came from the fit period only. Every score-period number is descriptive, and many were added after the scores were seen.",
+ "loss_detection_is_separate": "Found or missed losses (19) count latched alarms. Map shares count readings. The two are never added or compared.",
+ "rows": [
+  {
+   "group": "recovery",
+   "comparison": "v6, no models (ships)",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 no models",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 4,
+     "undecided": 1,
+     "median_days_to_close": 0.9027777777777778
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "v6 with learned band and map",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 4,
+     "undecided": 1,
+     "median_days_to_close": 0.9131944444444444
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Accept at the clearing",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > accept at clearance",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 348,
+     "held": 0,
+     "undecided": 0,
+     "median_days_to_close": 0.0
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 7,
+     "held": 0,
+     "undecided": 0,
+     "median_days_to_close": 0.0
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 23,
+     "held": 0,
+     "undecided": 0,
+     "median_days_to_close": 0.0
+    }
+   },
+   "note": "Closes everything at once, so it closes every loss that continues."
+  },
+  {
+   "group": "recovery",
+   "comparison": "Bright light",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > bright-light check",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 309,
+     "held": 2,
+     "undecided": 37,
+     "median_days_to_close": 1.5729166666666667
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 20,
+     "held": 3,
+     "undecided": 0,
+     "median_days_to_close": 0.9375
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Same sun and power, strict match with the alert's own sightings",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > match2_0.1",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 280,
+     "undecided": 68,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 19,
+     "held": 3,
+     "undecided": 1,
+     "median_days_to_close": 0.8958333333333334
+    }
+   },
+   "note": "2 degrees, 10% power."
+  },
+  {
+   "group": "recovery",
+   "comparison": "Historical matching, loose match with earlier sightings",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > match5_0.2",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 296,
+     "undecided": 52,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 19,
+     "held": 2,
+     "undecided": 2,
+     "median_days_to_close": 0.8541666666666666
+    }
+   },
+   "note": "5 degrees, 20% power. History means this alert's own earlier readings. Matching with other seasons was never built."
+  },
+  {
+   "group": "recovery",
+   "comparison": "Fixed band 0.005",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 fixed0.005",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 17,
+     "held": 5,
+     "undecided": 1,
+     "median_days_to_close": 0.90625
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Fixed band 0.01",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 fixed0.01",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 4,
+     "undecided": 1,
+     "median_days_to_close": 0.9027777777777778
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Fixed band 0.02",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 fixed0.02",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 4,
+     "undecided": 1,
+     "median_days_to_close": 0.9027777777777778
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "v5",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > app router",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 333,
+     "undecided": 15,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 20,
+     "held": 3,
+     "undecided": 0,
+     "median_days_to_close": 1.015625
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W0, v5's rule: 30 minutes of return",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W0",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 348,
+     "held": 0,
+     "undecided": 0,
+     "median_days_to_close": 0.08506944444444445
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 2,
+     "held": 1,
+     "undecided": 4,
+     "median_days_to_close": 3.654513888888889
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 23,
+     "held": 0,
+     "undecided": 0,
+     "median_days_to_close": 0.010416666666666666
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W1, wait 1 day",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W1",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 348,
+     "held": 0,
+     "undecided": 0,
+     "median_days_to_close": 1.0590277777777777
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 2,
+     "held": 1,
+     "undecided": 4,
+     "median_days_to_close": 4.152777777777778
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 22,
+     "held": 1,
+     "undecided": 0,
+     "median_days_to_close": 1.0104166666666667
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W1, wait 1 day and watch for a 10% loss",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W1|loss",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 111,
+     "held": 237,
+     "undecided": 0,
+     "median_days_to_close": 1.1006944444444444
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 19,
+     "held": 4,
+     "undecided": 0,
+     "median_days_to_close": 1.0104166666666667
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W2, wait 2 days",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W2",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 347,
+     "held": 0,
+     "undecided": 1,
+     "median_days_to_close": 2.0590277777777777
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 2,
+     "held": 1,
+     "undecided": 4,
+     "median_days_to_close": 6.152777777777778
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 22,
+     "held": 1,
+     "undecided": 0,
+     "median_days_to_close": 2.0104166666666665
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W2, wait 2 days and watch for a 10% loss",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W2|loss",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 50,
+     "held": 298,
+     "undecided": 0,
+     "median_days_to_close": 2.111111111111111
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 19,
+     "held": 4,
+     "undecided": 0,
+     "median_days_to_close": 2.0104166666666665
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W3, wait 3 days",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W3",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 344,
+     "held": 0,
+     "undecided": 4,
+     "median_days_to_close": 3.0659722222222223
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 2,
+     "held": 1,
+     "undecided": 4,
+     "median_days_to_close": 6.152777777777778
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 22,
+     "held": 1,
+     "undecided": 0,
+     "median_days_to_close": 3.0104166666666665
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W3, wait 3 days and watch for a 10% loss",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W3|loss",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 19,
+     "held": 329,
+     "undecided": 0,
+     "median_days_to_close": 3.263888888888889
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 5,
+     "undecided": 0,
+     "median_days_to_close": 3.0104166666666665
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W5, wait 5 days",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W5",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 332,
+     "held": 0,
+     "undecided": 16,
+     "median_days_to_close": 5.0625
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 2,
+     "held": 1,
+     "undecided": 4,
+     "median_days_to_close": 6.152777777777778
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 22,
+     "held": 1,
+     "undecided": 0,
+     "median_days_to_close": 5.010416666666667
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W5, wait 5 days and watch for a 10% loss",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W5|loss",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 4,
+     "held": 344,
+     "undecided": 0,
+     "median_days_to_close": 5.123263888888889
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 5,
+     "undecided": 0,
+     "median_days_to_close": 5.010416666666667
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "W7, wait 7 days and two hours",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W7 and two hours",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 203,
+     "held": 0,
+     "undecided": 145,
+     "median_days_to_close": 7.034722222222222
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 2,
+     "held": 1,
+     "undecided": 4,
+     "median_days_to_close": 7.012152777777779
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 21,
+     "held": 1,
+     "undecided": 1,
+     "median_days_to_close": 7.010416666666667
+    }
+   },
+   "note": "Two hours past the seven-day limit, or it could never clear. Not on equal time."
+  },
+  {
+   "group": "recovery",
+   "comparison": "W7, wait 7 days and two hours and watch for a 10% loss",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > W7 and two hours|loss",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 17,
+     "held": 5,
+     "undecided": 1,
+     "median_days_to_close": 7.010416666666667
+    }
+   },
+   "note": "Two hours past the seven-day limit, or it could never clear. Not on equal time."
+  },
+  {
+   "group": "recovery",
+   "comparison": "Part removed: Model A",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 no Model A",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 4,
+     "undecided": 1,
+     "median_days_to_close": 0.9131944444444444
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Part removed: the map in the veto (table, not the boosted forecast)",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 no Model D",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 348,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 18,
+     "held": 4,
+     "undecided": 1,
+     "median_days_to_close": 0.9131944444444444
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Part removed: the 10% loss watch",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 no loss watch",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 0,
+     "held": 331,
+     "undecided": 17,
+     "median_days_to_close": null
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 19,
+     "held": 3,
+     "undecided": 1,
+     "median_days_to_close": 0.9201388888888888
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "recovery",
+   "comparison": "Part removed: choosing when to look",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_2_recovery > tables > (site) > v6 any window",
+   "values": {
+    "md_canopy, persistent": {
+     "n": 348,
+     "closed": 100,
+     "held": 245,
+     "undecided": 3,
+     "median_days_to_close": 1.1076388888888888
+    },
+    "ca_2107, persistent": {
+     "n": 7,
+     "closed": 0,
+     "held": 7,
+     "undecided": 0,
+     "median_days_to_close": null
+    },
+    "ca_2107, restored": {
+     "n": 23,
+     "closed": 17,
+     "held": 5,
+     "undecided": 1,
+     "median_days_to_close": 0.8645833333333334
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "Window chosen by: the four explanations",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > v6 > 1",
+   "values": {
+    "low": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "all_back": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "right": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wrong": [
+     0.02,
+     0.0,
+     0.0526
+    ]
+   },
+   "note": "low: the loss showed. right: the cause was named."
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "Window chosen by: same sun and power",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > same_sun > 1",
+   "values": {
+    "low": [
+     0.82,
+     0.7187,
+     0.9091
+    ],
+    "all_back": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "right": [
+     0.04,
+     0.0,
+     0.1053
+    ],
+    "wrong": [
+     0.06,
+     0.0,
+     0.125
+    ]
+   },
+   "note": "low: the loss showed. right: the cause was named."
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "Window chosen by: bright light",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > bright > 1",
+   "values": {
+    "low": [
+     0.9,
+     0.8158,
+     0.9767
+    ],
+    "all_back": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "right": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wrong": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "note": "low: the loss showed. right: the cause was named."
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "Window chosen by: random slot",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > random > 1",
+   "values": {
+    "low": [
+     0.933,
+     0.8983,
+     0.9558
+    ],
+    "all_back": [
+     0.008,
+     0.0016,
+     0.0155
+    ],
+    "right": [
+     0.125,
+     0.0577,
+     0.1688
+    ],
+    "wrong": [
+     0.029,
+     0.0122,
+     0.05
+    ]
+   },
+   "note": "low: the loss showed. right: the cause was named."
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "Window chosen by: largest swing",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > swing > 1",
+   "values": {
+    "low": [
+     0.72,
+     0.5675,
+     0.8333
+    ],
+    "all_back": [
+     0.12,
+     0.0238,
+     0.25
+    ],
+    "right": [
+     0.1,
+     0.0238,
+     0.1765
+    ],
+    "wrong": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "note": "low: the loss showed. right: the cause was named."
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "FAILED: windows chosen to tell the causes apart",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > disagreement > 1",
+   "values": {
+    "low": [
+     0.86,
+     0.7777,
+     0.9412
+    ],
+    "all_back": [
+     0.04,
+     0.0,
+     0.1
+    ],
+    "right": [
+     0.1,
+     0.025,
+     0.1667
+    ],
+    "wrong": [
+     0.04,
+     0.0,
+     0.1137
+    ]
+   },
+   "note": "It named the missing string about as rarely as a random slot did. The claim was withdrawn."
+  },
+  {
+   "group": "one look at a known loss, 50 of 52",
+   "comparison": "FAILED: windows chosen to tell the causes apart, repaired afterwards",
+   "status": "reported",
+   "file": "results/v6_1/recovery/selection.json",
+   "key": "ca_2107|register losses > selectors > disagreement_all > 1",
+   "values": {
+    "low": [
+     0.86,
+     0.75,
+     0.95
+    ],
+    "all_back": [
+     0.04,
+     0.0,
+     0.1
+    ],
+    "right": [
+     0.12,
+     0.025,
+     0.2128
+    ],
+    "wrong": [
+     0.06,
+     0.0,
+     0.15
+    ]
+   },
+   "note": "It named the missing string about as rarely as a random slot did. The claim was withdrawn."
+  },
+  {
+   "group": "detection",
+   "comparison": "v6 rule, limits from other inverters",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > rule @ fa0.01",
+   "values": {
+    "false_alarms": 22,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.4444444444444444
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Ordinary alarm, 10% for 15 minutes",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > conventional @ native",
+   "values": {
+    "false_alarms": 1462,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.3541666666666667
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Ordinary alarm, stops ignored",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > fixed_running @ fa0.01",
+   "values": {
+    "false_alarms": 95,
+    "healthy_days": 17093,
+    "detected_7d": 2,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 14.0
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Daily energy",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > daily_energy @ native",
+   "values": {
+    "false_alarms": 467,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 1.0034722222222223
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Original change detector",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > cusum @ fa0.01",
+   "values": {
+    "false_alarms": 21,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 1.46875
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Part changed: own past share, 36 readings",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > median36_self_calibrated @ fa0.01",
+   "values": {
+    "false_alarms": 26,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.3888888888888889
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Part changed: full stops kept, 36 readings",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > median36_with_stops @ fa0.01",
+   "values": {
+    "false_alarms": 67,
+    "healthy_days": 17093,
+    "detected_7d": 7,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 14.0
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Logistic",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > logistic @ fa0.01",
+   "values": {
+    "false_alarms": 16,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.4861111111111111
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Boosted trees",
+   "status": "reported",
+   "file": "results/v6_1/eval/scores.json",
+   "key": "primary_1_california > methods > boosted @ fa0.01",
+   "values": {
+    "false_alarms": 36,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.3993055555555556
+   },
+   "note": "Score period, development data. Descriptive."
+  },
+  {
+   "group": "detection",
+   "comparison": "Capped change detector, settings from other inverters",
+   "status": "reported",
+   "file": "results/v6_1/challenge/rivals.json",
+   "key": "A_fit_tuned > cusum cap=h, wide gate > 0.01",
+   "values": {
+    "false_alarms": 30,
+    "found": 19,
+    "median_delay_h": 10.583333333333334,
+    "rule_minus_this_median_h": 0.0833333333333317,
+    "ci95_h": [
+     -0.1666666666666674,
+     0.5833333333333339
+    ]
+   },
+   "note": "Fitted on fit data, added after the scores were seen. The strongest rival. No advantage for v6 is shown."
+  },
+  {
+   "group": "detection",
+   "comparison": "Capped change detector, one frozen setting",
+   "status": "reported",
+   "file": "results/v6_1/challenge/rival_setting.json",
+   "key": "",
+   "values": {
+    "slack": 0.06,
+    "limit": 3.775774554358038,
+    "fit": {
+     "false_alarms": 225,
+     "healthy_days": 23599,
+     "losses": 31,
+     "found": 31,
+     "mean_capped_delay_h": 12.088709677
+    }
+   },
+   "note": "Fit period. This is what the blind runner freezes."
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "36 readings, peer-spread guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > spread_guard, 36 readings",
+   "values": {
+    "false_alarms": 165,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 9.916666666666666,
+    "mean_capped_h": 16.68279569892473
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "36 readings, no guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > no_guard, 36 readings",
+   "values": {
+    "false_alarms": 155,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 9.916666666666666,
+    "mean_capped_h": 16.639784946236556
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "36 readings, neighbour-swing guard instead",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > swing_guard, 36 readings",
+   "values": {
+    "false_alarms": 243,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 10.166666666666666,
+    "mean_capped_h": 16.400537634408604
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "36 readings, both guards",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > both_guards, 36 readings",
+   "values": {
+    "false_alarms": 234,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 10.166666666666666,
+    "mean_capped_h": 16.413978494623656
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "72 readings, peer-spread guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > spread_guard, 72 readings",
+   "values": {
+    "false_alarms": 209,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 10.666666666666666,
+    "mean_capped_h": 16.39516129032258
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "72 readings, no guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > no_guard, 72 readings",
+   "values": {
+    "false_alarms": 254,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 10.666666666666666,
+    "mean_capped_h": 16.346774193548388
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "72 readings, neighbour-swing guard instead",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > swing_guard, 72 readings",
+   "values": {
+    "false_alarms": 236,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 11.583333333333334,
+    "mean_capped_h": 17.95430107526882
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, fit period",
+   "comparison": "72 readings, both guards",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "fit_period > both_guards, 72 readings",
+   "values": {
+    "false_alarms": 200,
+    "healthy_days": 23599,
+    "detected": 30,
+    "episodes": 31,
+    "median_delay_h": 11.583333333333334,
+    "mean_capped_h": 17.96236559139785
+   },
+   "note": ""
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "36 readings, peer-spread guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > spread_guard, 36 readings",
+   "values": {
+    "false_alarms": 27,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.3888888888888889
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "36 readings, no guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > no_guard, 36 readings",
+   "values": {
+    "false_alarms": 38,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.3888888888888889
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "36 readings, neighbour-swing guard instead",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > swing_guard, 36 readings",
+   "values": {
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.40625
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "36 readings, both guards",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > both_guards, 36 readings",
+   "values": {
+    "false_alarms": 21,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.40625
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "72 readings, peer-spread guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > spread_guard, 72 readings",
+   "values": {
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.4479166666666667
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "72 readings, no guard",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > no_guard, 72 readings",
+   "values": {
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.4479166666666667
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "72 readings, neighbour-swing guard instead",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > swing_guard, 72 readings",
+   "values": {
+    "false_alarms": 23,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.4722222222222222
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "guard, like windows, later, post hoc",
+   "comparison": "72 readings, both guards",
+   "status": "reported",
+   "file": "results/v6_1/visibility/guard.json",
+   "key": "score_period_post_hoc > methods > both_guards, 72 readings",
+   "values": {
+    "false_alarms": 24,
+    "healthy_days": 17093,
+    "detected_7d": 19,
+    "episodes": 19,
+    "median_delay_days_missed_as_14": 0.4722222222222222
+   },
+   "note": "Descriptive. Chooses nothing."
+  },
+  {
+   "group": "visibility forecast",
+   "comparison": "table against the table, ordinary alarm",
+   "status": "reported",
+   "file": "results/v6_1/visibility/model_d.json",
+   "key": "conventional > all_levels > models > all > table",
+   "values": {
+    "brier": [
+     0.04788310413183136,
+     0.041676131336092354,
+     0.054977370444644666
+    ],
+    "brier_minus_table": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "calibration_error": 0.008194720564678962
+   },
+   "note": ""
+  },
+  {
+   "group": "visibility forecast",
+   "comparison": "boosted against the table, ordinary alarm",
+   "status": "reported",
+   "file": "results/v6_1/visibility/model_d.json",
+   "key": "conventional > all_levels > models > all > boosted",
+   "values": {
+    "brier": [
+     0.036614453815922245,
+     0.031808019273357246,
+     0.04163790802722113
+    ],
+    "brier_minus_table": [
+     -0.011268650315909129,
+     -0.013906631192835322,
+     -0.008965670132933812
+    ],
+    "calibration_error": 0.005474211433868457
+   },
+   "note": ""
+  },
+  {
+   "group": "visibility forecast",
+   "comparison": "table against the table, v6 alarm",
+   "status": "reported",
+   "file": "results/v6_1/visibility/model_d.json",
+   "key": "model_c > all_levels > models > all > table",
+   "values": {
+    "brier": [
+     0.0197217251755691,
+     0.010467550026946191,
+     0.03000968831051607
+    ],
+    "brier_minus_table": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "calibration_error": 0.017227865514251723
+   },
+   "note": "Mostly the alarm's own on and off switch learned again: it was on at every reading it judged."
+  },
+  {
+   "group": "visibility forecast",
+   "comparison": "boosted against the table, v6 alarm",
+   "status": "reported",
+   "file": "results/v6_1/visibility/model_d.json",
+   "key": "model_c > all_levels > models > all > boosted",
+   "values": {
+    "brier": [
+     0.007634095710328214,
+     0.0033507362904555173,
+     0.013624505288636
+    ],
+    "brier_minus_table": [
+     -0.012087629465240885,
+     -0.023002074380594494,
+     -0.004984276157499201
+    ],
+    "calibration_error": 0.017840184703558446
+   },
+   "note": "Mostly the alarm's own on and off switch learned again: it was on at every reading it judged."
+  },
+  {
+   "group": "visibility forecast",
+   "comparison": "Boosted, table or no map in the retest",
+   "status": "reported",
+   "file": "results/v6_1/visibility/map_decisions.json",
+   "key": "",
+   "values": {
+    "answer": "12 alerts on 10 inverters began after the training data. No map changed a decision there. With 12 alerts the true share of changed decisions could still be as high as 26%, so neither a benefit nor its absence is shown. In 5 of the 12 the decision came before the first window had ended, so no map could have changed it. For the 7 that could change, the limit is 41%. The same holds for 21 of 21 register losses, so their unchanged decisions are not evidence. Wording to use: trained offline, compared on 12 later alerts, decision benefit not shown."
+   },
+   "note": "Same alerts, watch and looks."
+  },
+  {
+   "group": "not supported",
+   "comparison": "Temperature history (HeatTrace)",
+   "status": "unsupported",
+   "why": "Kept out of every decision. On the Brazilian trials power alone already separates every trial, so nothing could be added. Heat history alone scored an AUC of 0.55, near chance. On four Maryland circuits it added 0.000 to 0.002.",
+   "see": "results/v6_1/data/heat.json > utfpr_detection. docs/V6_DATA.md"
+  },
+  {
+   "group": "not supported",
+   "comparison": "PVPRO",
+   "status": "unsupported",
+   "why": "Not run. The package is not installed, new packages were not allowed, and ten-minute trials at one light level cannot fit its model. The stand-in in this project is not PVPRO and says nothing about it.",
+   "see": "docs/V6_EVALUATION.md"
+  },
+  {
+   "group": "not supported",
+   "comparison": "A map for resistance, shorts, open circuits or shade",
+   "status": "unsupported",
+   "why": "One device each, so the support rule gives no number. The Brazilian trials are all in strong sun."
+  },
+  {
+   "group": "not supported",
+   "comparison": "A map for two or more missing strings",
+   "status": "unsupported",
+   "why": "Too few inverters."
+  },
+  {
+   "group": "not supported",
+   "comparison": "Matching with other seasons or other years",
+   "status": "unsupported",
+   "why": "Never built."
+  },
+  {
+   "group": "not supported",
+   "comparison": "W7 on equal time",
+   "status": "unsupported",
+   "why": "Seven full days plus three normal readings end after the seven-day limit. The W7 rows get two more hours."
+  },
+  {
+   "group": "not supported",
+   "comparison": "Physical defects from power alone",
+   "status": "unsupported",
+   "why": "A power file shows an output loss. It cannot say which part failed."
+  }
+ ]
+}

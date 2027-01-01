@@ -1,0 +1,72 @@
+{
+ "2.0": {
+  "simple matching": {
+   "ca_false": 0,
+   "ca_recognized": 23,
+   "shade_false_model_beam": 0,
+   "shade_false_measured_beam": 0
+  },
+  "CloudProbe combined": {
+   "ca_false": 0,
+   "ca_recognized": 23,
+   "shade_false_model_beam": 1,
+   "shade_false_measured_beam": 1
+  }
+ },
+ "3.0": {
+  "simple matching": {
+   "ca_false": 0,
+   "ca_recognized": 23,
+   "shade_false_model_beam": 0,
+   "shade_false_measured_beam": 0
+  },
+  "CloudProbe combined": {
+   "ca_false": 0,
+   "ca_recognized": 22,
+   "shade_false_model_beam": 1,
+   "shade_false_measured_beam": 1
+  }
+ },
+ "4.0": {
+  "simple matching": {
+   "ca_false": 0,
+   "ca_recognized": 23,
+   "shade_false_model_beam": 0,
+   "shade_false_measured_beam": 0
+  },
+  "CloudProbe combined": {
+   "ca_false": 0,
+   "ca_recognized": 22,
+   "shade_false_model_beam": 1,
+   "shade_false_measured_beam": 1
+  }
+ },
+ "5.0": {
+  "simple matching": {
+   "ca_false": 0,
+   "ca_recognized": 22,
+   "shade_false_model_beam": 1,
+   "shade_false_measured_beam": 1
+  },
+  "CloudProbe combined": {
+   "ca_false": 0,
+   "ca_recognized": 22,
+   "shade_false_model_beam": 1,
+   "shade_false_measured_beam": 1
+  }
+ },
+ "7.0": {
+  "simple matching": {
+   "ca_false": 0,
+   "ca_recognized": 22,
+   "shade_false_model_beam": 10,
+   "shade_false_measured_beam": 10
+  },
+  "CloudProbe combined": {
+   "ca_false": 0,
+   "ca_recognized": 22,
+   "shade_false_model_beam": 1,
+   "shade_false_measured_beam": 1
+  }
+ }
+}

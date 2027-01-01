@@ -1,0 +1,440 @@
+{
+ "2105/2105_environment_1_data.csv": {
+  "bytes": 4119591,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "b348c93319b63dda917cbdd3ab1e23fc3e474dd60e42c867de6f3e4811bcc6d8",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_environment_1_data.csv"
+ },
+ "2105/2105_environment_2_data.csv": {
+  "bytes": 4436332,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "6433a9035ca33e2710d4be3054ac7e04afb79b9f46d6b595d4ea2425c73a202e",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_environment_2_data.csv"
+ },
+ "2105/2105_inv01_data.csv": {
+  "bytes": 18700465,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "9fdc60abd676689bfc2b039dae6a99a3b099112c2968ec80ef06a4884bbced0c",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv01_data.csv"
+ },
+ "2105/2105_inv02_data.csv": {
+  "bytes": 22987685,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "48936642cb371fa39cd7adb86655507d6c5e130294d8b0ab8b4f3fb01c3b24be",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv02_data.csv"
+ },
+ "2105/2105_inv03_data.csv": {
+  "bytes": 15342637,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "2f34bfe2dfe5bfa4af9c772783d44b15b4e2765c26c6a217cc223ec32b53837b",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv03_data.csv"
+ },
+ "2105/2105_inv04_data.csv": {
+  "bytes": 18067456,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "099c8532dfedc869289b516ebaf120b1395a4dd3085497cd87db75d4aa046e17",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv04_data.csv"
+ },
+ "2105/2105_inv05_data.csv": {
+  "bytes": 17024325,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "96af7ce4539fcb170881708a3c7e9b5b5c371edbe5753fb5cfd0967c359eefc7",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv05_data.csv"
+ },
+ "2105/2105_inv06_data.csv": {
+  "bytes": 14548532,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "c584dccc12ac39ba1cbfd45c61a9befbf7ec0b40bbabe2bc7751b7499bd7f1ac",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv06_data.csv"
+ },
+ "2105/2105_inv07_data.csv": {
+  "bytes": 7501360,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "a46c3edf8a5d8645ed5ea681b6cc7fce5db75ff12cd9bd00b60157905b14203b",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv07_data.csv"
+ },
+ "2105/2105_inv08_data.csv": {
+  "bytes": 23971340,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "6f90cf0e1f75e39a32b0409e9774b362f812b03122409fc739821faf9d26c4af",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv08_data.csv"
+ },
+ "2105/2105_inv09_data.csv": {
+  "bytes": 15274117,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "8547d5b5bf8f4c20437bbb4eebf50d4b351e79827663bd0d1892ac0d29f6ff7e",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv09_data.csv"
+ },
+ "2105/2105_inv10_data.csv": {
+  "bytes": 18440793,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "5e8516ab3ced5765e11efa7e282f2fa940daddb9bc976f8482e8a81706df9ba9",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv10_data.csv"
+ },
+ "2105/2105_inv11_data.csv": {
+  "bytes": 18292530,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "52dc05549b9b98a09e324be80ada9cf4f66e1a22881fe836df3ef88a1ede2e8a",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_inv11_data.csv"
+ },
+ "2105/2105_irradiance_data.csv": {
+  "bytes": 4603234,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "baa6b0022788a53a9e490a850bf002b72aa7e519ea80ff72879f545763814e3a",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_irradiance_data.csv"
+ },
+ "2105/2105_meter_data.csv": {
+  "bytes": 4436340,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "55889585c724cc09a94da172c0ae444da4da69080537b2408e87bcfaa81ef5b6",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/data/2105_meter_data.csv"
+ },
+ "2105/2105_system_metadata.json": {
+  "bytes": 29936,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "ce02c2973a57531c66fb72a8bdc83cfaabcfca8b301369b75fad5d9df07f3d9f",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2105_OEDI/metadata/2105_system_metadata.json"
+ },
+ "2107/2107_electrical_data.csv": {
+  "bytes": 438569900,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "c6d8402ee90ffbeb22cd32e5c371b66dbd0b3e5accaf5f4d83c4988fd91d74d8",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data.csv"
+ },
+ "2107/2107_environment_data.csv": {
+  "bytes": 7700486,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "669f59c7bbcecc6d621788041188454986be1bf8a68c34ef544c2ef640404e06",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_environment_data.csv"
+ },
+ "2107/2107_irradiance_data.csv": {
+  "bytes": 13990782,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "f3820b3c705eecabdc76a9a0363b576cae68bc77492891c5da91017d1489031f",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_irradiance_data.csv"
+ },
+ "2107/2107_meter_15m_data.csv": {
+  "bytes": 6319525,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "7f6c7cf80aae5dd8dd3687a7df95e35d03ffdc5bc0848256a1d76147bce9eb47",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_meter_15m_data.csv"
+ },
+ "2107/2107_system_metadata.json": {
+  "bytes": 64652,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/metadata/2107_system_metadata.json"
+ },
+ "9068/9068_ac_power_data.csv": {
+  "bytes": 65002925,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "d0f7381abfaad9f53ae74fca7c6761aecbc344e595faf316406c3b081f0d1548",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9068_OEDI/data/9068_ac_power_data.csv"
+ },
+ "9068/9068_dc_combiner_data.csv": {
+  "bytes": 193028365,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "64013c122cb9419c761a64b96dfed80f77dabc5b1b110eff93da329e3396e67c",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9068_OEDI/data/9068_dc_combiner_data.csv"
+ },
+ "9068/9068_irradiance_data.csv": {
+  "bytes": 31130390,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "48a0b97014cba3f33ee8cc892c77e618f3995a2073d759672db3f809d351d5a9",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9068_OEDI/data/9068_irradiance_data.csv"
+ },
+ "9068/9068_system_metadata.json": {
+  "bytes": 186092,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "6861ae58145427dd790315257feef95b6ed5067fe5b5378dc5b2fa4acc23937f",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9068_OEDI/metadata/9068_system_metadata.json"
+ },
+ "9069/9069_electrical_ac.csv": {
+  "bytes": 1767155102,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-23",
+  "sha256": "a888a7730d8699e0cf4188de8a951682f098c6b4e40ba0ec9a28635903a20425",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_electrical_ac.csv"
+ },
+ "9069/9069_environment_data.csv": {
+  "bytes": 487805890,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-23",
+  "sha256": "7a1bd1ff955a654e988fd274af9e0fb3aa22d5b844e1a6fc2a1f684d7191fb44",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_environment_data.csv"
+ },
+ "9069/9069_irradiance_data.csv": {
+  "bytes": 53289958,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-23",
+  "sha256": "d41a8d0a6c4b050fe78ce2a38bdebc100d02f15aa00d3437a7c7eef59d91c369",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/data/9069_irradiance_data.csv"
+ },
+ "9069/9069_system_metadata.json": {
+  "bytes": 2245849,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-23",
+  "sha256": "e75e73e47025567bf31e578fbf0006b18f3baa020e0d9342fd98efae7b2e7bb8",
+  "url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/9069_OEDI/metadata/9069_system_metadata.json"
+ },
+ "nist/Canopy_1min_2015.zip": {
+  "box_file_id": "500736406024",
+  "bytes": 65593584,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Canopy-2015.zip",
+  "publisher_sha1": "cee89a9c5b73e11f95770354f6b8b583ebec83a1",
+  "retrieved": "2026-12-22",
+  "sha256": "67d707b38f701debf3bec20d6d47bf214a07f77a2ba836181aa41747c57bff79",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Canopy_1min_2016.zip": {
+  "box_file_id": "500731443484",
+  "bytes": 67521467,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Canopy-2016.zip",
+  "publisher_sha1": "3fd3ff74a9c98cb7dceabdff3cceeeee25b683c5",
+  "retrieved": "2026-12-22",
+  "sha256": "c6042e9da4864a29b6506e138e13d72b959445b22e5f3db91ab0ec0dd54231c4",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Canopy_1min_2017.zip": {
+  "box_file_id": "500732013613",
+  "bytes": 66401714,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Canopy-2017.zip",
+  "publisher_sha1": "220b9036de947f768bb876f273573728d4e01fc0",
+  "retrieved": "2026-12-22",
+  "sha256": "e77f2c4082032e5495a8aab343d3bdcc2300d9dd03968bc871aa555e82c80088",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Canopy_1min_2018.zip": {
+  "box_file_id": "501062722209",
+  "bytes": 62840541,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Canopy-2018.zip",
+  "publisher_sha1": "2259100c90b7c268affffd157e9c62a098b5f8d8",
+  "retrieved": "2026-12-22",
+  "sha256": "017b171bbbf74bcae6eb2753ef4eebc8fb5c949cd7b10da6892217a4c925fb6a",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Ground_1min_2015.zip": {
+  "box_file_id": "500736558308",
+  "bytes": 56758477,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Ground-2015.zip",
+  "publisher_sha1": "56567f8d0d812165ad8f4642623b89753cb61d58",
+  "retrieved": "2026-12-22",
+  "sha256": "b8d2ed17f796987dd5e7f3d67681263e017b7371fa8564b90890dd11eb6e5102",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Ground_1min_2016.zip": {
+  "box_file_id": "500741050416",
+  "bytes": 61320076,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Ground-2016.zip",
+  "publisher_sha1": "c7b657cbfe8751d5dfd217420c03b5e887490f3c",
+  "retrieved": "2026-12-22",
+  "sha256": "f12498294ad3bec41150a9263ac28344563bc24896d907a8b05576d18ae1abf8",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Ground_1min_2017.zip": {
+  "box_file_id": "500737992340",
+  "bytes": 62173921,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Ground-2017.zip",
+  "publisher_sha1": "9e28f5ab9451266dd1e3c6584208431f9c515ffb",
+  "retrieved": "2026-12-22",
+  "sha256": "9f96f1b9c709e6c5b1cfd4bb1a267c95a1dd27f9e7deaf83ab21445661d2146a",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Ground_1min_2018.zip": {
+  "box_file_id": "501051140107",
+  "bytes": 61730393,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Ground-2018.zip",
+  "publisher_sha1": "3e677246c26d072606a3ad009fbc7cad9a2ea7bd",
+  "retrieved": "2026-12-22",
+  "sha256": "e109e74c6b0ac66421914f6db69d25af15e0de4bbfbb0678c69793cdd6a9e3e2",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Roof_1min_2015.zip": {
+  "box_file_id": "500739219862",
+  "bytes": 84866642,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Roof-2015.zip",
+  "publisher_sha1": "dd5aae81b2a3598afcd19925f8c63ef079d17468",
+  "retrieved": "2026-12-22",
+  "sha256": "6de601a5614283c1cc8af2d21f55a195fe60a83d1e165497611fdbe98da9e671",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Roof_1min_2016.zip": {
+  "box_file_id": "500784101477",
+  "bytes": 84825966,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Roof-2016.zip",
+  "publisher_sha1": "cd979ac09d0ef1c82526db05b715c9823305b912",
+  "retrieved": "2026-12-22",
+  "sha256": "fb0aa0d3edcf2102a697a1e642903dc5d61816f7c5fcbf4dda55452d9981355f",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Roof_1min_2017.zip": {
+  "box_file_id": "500788882295",
+  "bytes": 83917270,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Roof-2017.zip",
+  "publisher_sha1": "1b30295906e06aa4119c8db1c82146ba260426ff",
+  "retrieved": "2026-12-22",
+  "sha256": "c025434dc625d257f6c31526ac9d29778c98c35d8f0c93936324df7aeda8ae66",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/Roof_1min_2018.zip": {
+  "box_file_id": "501060838594",
+  "bytes": 14366531,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-Roof-2018.zip",
+  "publisher_sha1": "5382e257bf3a2f92e0be6d86c135796c40877f3a",
+  "retrieved": "2026-12-22",
+  "sha256": "1779b97f77cd3ef28165a10d7c0968bca3d01856bb90657e428da2dd955cca31",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_1_1min_2015.zip": {
+  "box_file_id": "500789537272",
+  "bytes": 44153978,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_1-2015.zip",
+  "publisher_sha1": "8114c85d642e6fd2d118d6b6c802a074e0e6cb5b",
+  "retrieved": "2026-12-22",
+  "sha256": "9d5ae1b89f92b9e55b8128bd1193d4323268bd9154dd285c3f0797270cf16ce1",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_1_1min_2016.zip": {
+  "box_file_id": "500793863919",
+  "bytes": 44190015,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_1-2016.zip",
+  "publisher_sha1": "79d7e9415a307cbea9741d6ea736fced5333a800",
+  "retrieved": "2026-12-22",
+  "sha256": "fc63b434da6f86c0b8dfe96195f99ea15b4f7c0b34076d7407836652901efa1b",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_1_1min_2017.zip": {
+  "box_file_id": "500980515201",
+  "bytes": 43186461,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_1-2017.zip",
+  "publisher_sha1": "40ce118d22ce28e82f2cd0775efefdd69eeda067",
+  "retrieved": "2026-12-22",
+  "sha256": "1644b7e79ebc9289831bd7f2c31f1f2e5b97e24c4062e233f85421557a67cd9e",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_1_1min_2018.zip": {
+  "box_file_id": "501060753593",
+  "bytes": 42941428,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_1-2018.zip",
+  "publisher_sha1": "a829386faa2fd6be0dfde5ff3d2bc5d7c1158a9e",
+  "retrieved": "2026-12-22",
+  "sha256": "3f2d060b026b4980c17a66eebd9294ee55da507ad5af853e68e2347c08fa0e41",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_2_1min_2015.zip": {
+  "box_file_id": "501060741536",
+  "bytes": 50721110,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_2-2015.zip",
+  "publisher_sha1": "a18b1af79909b1b4e4dfb941d028dabd562d211c",
+  "retrieved": "2026-12-22",
+  "sha256": "f0f6a0a32d383aad5c7b1ed388ec8331ebd971f1b05f107846df59a633a4b2e9",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_2_1min_2016.zip": {
+  "box_file_id": "501062001432",
+  "bytes": 51348442,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_2-2016.zip",
+  "publisher_sha1": "057906596b4540205e6e8f9b697faa7fb3890bf1",
+  "retrieved": "2026-12-22",
+  "sha256": "49de8481f17af242be0c79f6b5513686fbb5d7be4baf975a00347444586c8375",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_2_1min_2017.zip": {
+  "box_file_id": "501057729529",
+  "bytes": 51381468,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_2-2017.zip",
+  "publisher_sha1": "6f55880acf5615aaa7949788788828cc5e97cf91",
+  "retrieved": "2026-12-22",
+  "sha256": "74843895f131e9d4dbc9ae65356d5d1d250234b49cce7ed5d1aedb51edc787e6",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "nist/WS_2_1min_2018.zip": {
+  "box_file_id": "501057810906",
+  "bytes": 51106174,
+  "license": "NIST public data",
+  "portal_file_name": "onemin-WS_2-2018.zip",
+  "publisher_sha1": "cc9eed9382ce2c610ccb88c969a3b94827799b1f",
+  "retrieved": "2026-12-22",
+  "sha256": "5ac03f003c739a742cf7c3e857fef665cb1fc3fa63e0ac6c5af9198d22d7a266",
+  "url": "https://doi.org/10.18434/M3S67G"
+ },
+ "reunion/00_metadata_variable.jpg": {
+  "bytes": 209622,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "45755d44e3bf77a6f0d6e0a44f3ccfaf738f83f3c75cc8f61b88f8601317bca6",
+  "url": "https://zenodo.org/api/records/7828879/files/00_metadata_variable.jpg/content"
+ },
+ "reunion/dt1_solar_and_meteorological_measurement.csv": {
+  "bytes": 2244383634,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "ddcb51e725b0d41c87f4536ac9c1c609e9c927cbfe4a1f2aeca3835bcc7114ae",
+  "url": "https://zenodo.org/api/records/7828879/files/dt1_solar_and_meteorological_measurement.csv/content"
+ },
+ "reunion/dt2_electrical_production_inverter_1_with_faults.csv": {
+  "bytes": 202733474,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "ba2e1f0b4f19663987138f585fce22f74b79b366b39b29e1655c2ee6dbe6a883",
+  "url": "https://zenodo.org/api/records/7828879/files/dt2_electrical_production_inverter_1_with_faults.csv/content"
+ },
+ "reunion/dt3_electrical_production_inverter_2.csv": {
+  "bytes": 189397065,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "91e6ac2563e558b37f58b48c1e626c5bd5cfd3aaee02deaaf244eea44fa9ff77",
+  "url": "https://zenodo.org/api/records/7828879/files/dt3_electrical_production_inverter_2.csv/content"
+ },
+ "tecnalia/TECNALIA.rar": {
+  "bytes": 5867421,
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-22",
+  "sha256": "2bdf42ae6a151048d3f233e49909ff8f418eb2df10ed7a4ce9b2da3549963ac0",
+  "url": "https://zenodo.org/api/records/18306410/files/TECNALIA.rar/content"
+ }
+}

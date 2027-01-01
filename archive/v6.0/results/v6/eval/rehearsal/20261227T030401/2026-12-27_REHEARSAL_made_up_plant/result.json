@@ -1,0 +1,566 @@
+{
+ "label": "REHEARSAL ON MADE-UP DATA. NOT A RESULT.",
+ "site": "REHEARSAL made-up plant",
+ "bundle_sha256": "67da78c3add37b7ff229ac0cfc9e130c195719012bb76543a3ea4fe8b63078c0",
+ "approval": "none: rehearsal on made-up data",
+ "witness": "none named: no outside witness",
+ "started_utc": "2026-12-27T03:04:02+00:00",
+ "status": "finished",
+ "data_sha256": {
+  "power.csv": "37b84cba1a8035af3e5676c1928eb90e083a99206bc407af508d2ef7784eccbe",
+  "dc_current.csv": "a846a70eb46954ac2a6ca6fc0d0f590be351f7bac2ef0cbd0c35ee4c5d8d8f63"
+ },
+ "result": {
+  "losses": 1,
+  "inverters_with_a_loss": 1,
+  "healthy_inverter_days": 500,
+  "unknown_inverter_days": 0,
+  "scored_from": "2030-04-30",
+  "scored_to": "2030-07-28",
+  "methods": {
+   "capped_cusum": {
+    "false_per_healthy_day": 0.0,
+    "false_alarms": 0,
+    "healthy_days": 500,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 0,
+    "episodes": 1,
+    "inverters": 1,
+    "detected_7d": 1,
+    "exact_ci95": [
+     0.025000000000000022,
+     1.0
+    ],
+    "detected": {
+     "1d": 1,
+     "3d": 1,
+     "7d": 1,
+     "14d": 1
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.40625,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 40,
+    "alarms_on_unknown_days": 0,
+    "unknown_days": 0,
+    "precision_known_days": 1.0,
+    "precision_if_unknown_all_false": 1.0,
+    "recall_7d": 1.0,
+    "alarms_to_review": 40
+   },
+   "shipped": {
+    "false_per_healthy_day": 0.002,
+    "false_alarms": 1,
+    "healthy_days": 500,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 0,
+    "episodes": 1,
+    "inverters": 1,
+    "detected_7d": 1,
+    "exact_ci95": [
+     0.025000000000000022,
+     1.0
+    ],
+    "detected": {
+     "1d": 1,
+     "3d": 1,
+     "7d": 1,
+     "14d": 1
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.4097222222222222,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 40,
+    "alarms_on_unknown_days": 0,
+    "unknown_days": 0,
+    "precision_known_days": 0.975609756097561,
+    "precision_if_unknown_all_false": 0.975609756097561,
+    "recall_7d": 1.0,
+    "alarms_to_review": 41
+   },
+   "cusum": {
+    "false_per_healthy_day": 0.0,
+    "false_alarms": 0,
+    "healthy_days": 500,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 0,
+    "episodes": 1,
+    "inverters": 1,
+    "detected_7d": 1,
+    "exact_ci95": [
+     0.025000000000000022,
+     1.0
+    ],
+    "detected": {
+     "1d": 0,
+     "3d": 1,
+     "7d": 1,
+     "14d": 1
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 1.3888888888888888,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 39,
+    "alarms_on_unknown_days": 0,
+    "unknown_days": 0,
+    "precision_known_days": 1.0,
+    "precision_if_unknown_all_false": 1.0,
+    "recall_7d": 1.0,
+    "alarms_to_review": 39
+   },
+   "conventional": {
+    "false_per_healthy_day": 0.0,
+    "false_alarms": 0,
+    "healthy_days": 500,
+    "false_with_full_stop": 0,
+    "false_day_before_onset": 0,
+    "episodes": 1,
+    "inverters": 1,
+    "detected_7d": 1,
+    "exact_ci95": [
+     0.025000000000000022,
+     1.0
+    ],
+    "detected": {
+     "1d": 1,
+     "3d": 1,
+     "7d": 1,
+     "14d": 1
+    },
+    "missed": 0,
+    "median_delay_days_missed_as_14": 0.3333333333333333,
+    "alarmed_in_the_week_before": 0,
+    "alarms_in_loss": 40,
+    "alarms_on_unknown_days": 0,
+    "unknown_days": 0,
+    "precision_known_days": 1.0,
+    "precision_if_unknown_all_false": 1.0,
+    "recall_7d": 1.0,
+    "alarms_to_review": 40
+   }
+  },
+  "primary": {
+   "matched": false,
+   "rates": [
+    0.002,
+    0.0
+   ],
+   "detected_7d_difference": {
+    "value": 0.0,
+    "ci95": null,
+    "groups": 1,
+    "note": "one group: no range can be given"
+   },
+   "median_delay_difference_days": {
+    "value": 0.00347222222222221,
+    "ci95": null,
+    "groups": 1,
+    "note": "one group: no range can be given"
+   },
+   "false_rate_difference": {
+    "value": 0.002,
+    "ci95": [
+     0.0,
+     0.007142857142857143
+    ],
+    "groups": 6,
+    "draws": 4000
+   },
+   "detected_7d_difference_other_groups": {},
+   "only_a": [],
+   "only_b": [],
+   "lead_days_where_both_alarmed": {
+    "n": 1,
+    "b_never": 0,
+    "median": -0.00347222222222221
+   },
+   "verdict": "not matched, curve only"
+  },
+  "against_first_planned_change_detector": {
+   "matched": false,
+   "rates": [
+    0.002,
+    0.0
+   ],
+   "detected_7d_difference": {
+    "value": 0.0,
+    "ci95": null,
+    "groups": 1,
+    "note": "one group: no range can be given"
+   },
+   "median_delay_difference_days": {
+    "value": -0.9791666666666666,
+    "ci95": null,
+    "groups": 1,
+    "note": "one group: no range can be given"
+   },
+   "false_rate_difference": {
+    "value": 0.002,
+    "ci95": [
+     0.0,
+     0.007142857142857143
+    ],
+    "groups": 6,
+    "draws": 4000
+   },
+   "detected_7d_difference_other_groups": {},
+   "only_a": [],
+   "only_b": [],
+   "lead_days_where_both_alarmed": {
+    "n": 1,
+    "b_never": 0,
+    "median": 0.9791666666666666
+   },
+   "verdict": "not matched, curve only"
+  },
+  "against_conventional": {
+   "matched": false,
+   "rates": [
+    0.002,
+    0.0
+   ],
+   "detected_7d_difference": {
+    "value": 0.0,
+    "ci95": null,
+    "groups": 1,
+    "note": "one group: no range can be given"
+   },
+   "median_delay_difference_days": {
+    "value": 0.0763888888888889,
+    "ci95": null,
+    "groups": 1,
+    "note": "one group: no range can be given"
+   },
+   "false_rate_difference": {
+    "value": 0.002,
+    "ci95": [
+     0.0,
+     0.007142857142857143
+    ],
+    "groups": 6,
+    "draws": 4000
+   },
+   "detected_7d_difference_other_groups": {},
+   "only_a": [],
+   "only_b": [],
+   "lead_days_where_both_alarmed": {
+    "n": 1,
+    "b_never": 0,
+    "median": -0.0763888888888889
+   },
+   "verdict": "not matched, curve only"
+  },
+  "every_loss": {
+   "capped_cusum": [
+    {
+     "id": "inv3:2030-05-30",
+     "unit": 2,
+     "delay": 0.40625,
+     "first": "2030-05-30 09:45:00-05:00"
+    }
+   ],
+   "shipped": [
+    {
+     "id": "inv3:2030-05-30",
+     "unit": 2,
+     "delay": 0.4097222222222222,
+     "first": "2030-05-30 09:50:00-05:00"
+    }
+   ],
+   "cusum": [
+    {
+     "id": "inv3:2030-05-30",
+     "unit": 2,
+     "delay": 1.3888888888888888,
+     "first": "2030-05-31 09:20:00-05:00"
+    }
+   ],
+   "conventional": [
+    {
+     "id": "inv3:2030-05-30",
+     "unit": 2,
+     "delay": 0.3333333333333333,
+     "first": "2030-05-30 08:00:00-05:00"
+    }
+   ]
+  },
+  "verdict": "not matched, curve only",
+  "false_alarms_per_inverter_year": 0.73,
+  "operator_limit_met": null,
+  "every_inverter": {
+   "capped_cusum": [
+    {
+     "unit": 0,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 1,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 2,
+     "false": 0,
+     "in_loss": 40,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 50,
+     "unknown_days": 0,
+     "loss_days": 40
+    },
+    {
+     "unit": 3,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 4,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 5,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    }
+   ],
+   "shipped": [
+    {
+     "unit": 0,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 1,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 2,
+     "false": 1,
+     "in_loss": 40,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 50,
+     "unknown_days": 0,
+     "loss_days": 40
+    },
+    {
+     "unit": 3,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 4,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 5,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    }
+   ],
+   "cusum": [
+    {
+     "unit": 0,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 1,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 2,
+     "false": 0,
+     "in_loss": 39,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 50,
+     "unknown_days": 0,
+     "loss_days": 40
+    },
+    {
+     "unit": 3,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 4,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 5,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    }
+   ],
+   "conventional": [
+    {
+     "unit": 0,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 1,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 2,
+     "false": 0,
+     "in_loss": 40,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 50,
+     "unknown_days": 0,
+     "loss_days": 40
+    },
+    {
+     "unit": 3,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 4,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    },
+    {
+     "unit": 5,
+     "false": 0,
+     "in_loss": 0,
+     "unknown": 0,
+     "false_with_full_stop": 0,
+     "false_day_before_onset": 0,
+     "healthy_days": 90,
+     "unknown_days": 0,
+     "loss_days": 0
+    }
+   ]
+  }
+ },
+ "ended_utc": "2026-12-27T03:04:03+00:00"
+}
